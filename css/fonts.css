@@ -1,0 +1,15 @@
+/* 本地字体：精简后的站酷快乐体与瘦金体；思源系列由 fs 分片 css 提供 */
+@font-face {
+  font-family: 'ZCOOL KuaiLe';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/zcool-kuaile/zcool-kuaile.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'QIJIC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/qijic/qijic.woff') format('woff');
+}

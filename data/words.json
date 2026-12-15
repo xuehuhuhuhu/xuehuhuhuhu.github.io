@@ -1,0 +1,5193 @@
+{
+ "meta": {
+  "storyCount": 120,
+  "wordCount": 572,
+  "generatedAt": "2026-12-14T14:50:54+00:00",
+  "source": "120 篇六级核心词原创故事"
+ },
+ "words": [
+  {
+   "word": "abrupt",
+   "phonetic": "/əˈbrʌpt/",
+   "meaning": "adj. 突然的；唐突的",
+   "storyIds": [
+    "story-055"
+   ],
+   "example": "A nurse explained that he had developed a mild dependency; quitting in an abrupt way can trigger withdrawal symptoms such as fatigue and poor concentration."
+  },
+  {
+   "word": "absence",
+   "phonetic": "/ˈæbsəns/",
+   "meaning": "n. 缺席；不在",
+   "storyIds": [
+    "story-025"
+   ],
+   "example": "When Leo finally visited two years later, their reunion at the airport felt completely natural, as if the absence had never happened."
+  },
+  {
+   "word": "absorb",
+   "phonetic": "/əbˈzɔːrb/",
+   "meaning": "v. 吸收；理解",
+   "storyIds": [
+    "story-103"
+   ],
+   "example": "The roots absorbed water that would otherwise have rushed into the street."
+  },
+  {
+   "word": "abstract",
+   "phonetic": "/ˈæbstrækt/",
+   "meaning": "adj. 抽象的；n. 摘要",
+   "storyIds": [
+    "story-020"
+   ],
+   "example": "Some wanted scenes of local history; others preferred abstract shapes in vibrant colors."
+  },
+  {
+   "word": "academic",
+   "phonetic": "/ˌækəˈdemɪk/",
+   "meaning": "adj. 学术的；学业的",
+   "storyIds": [
+    "story-111"
+   ],
+   "example": "From then on, she treated office hours as a normal part of an academic education, not a sign of weakness."
+  },
+  {
+   "word": "accent",
+   "phonetic": "/ˈæksent/",
+   "meaning": "n. 口音；重音",
+   "storyIds": [
+    "story-089"
+   ],
+   "example": "Some members argue that subtitles distract viewers from the images, while others say that dubbing destroys an actor's voice and accent."
+  },
+  {
+   "word": "accessible",
+   "phonetic": "/əkˈsesəbl/",
+   "meaning": "adj. 可获得的；可进入的",
+   "storyIds": [
+    "story-012"
+   ],
+   "example": "Its success shows that public spaces are not luxuries; they are essential for equality, because knowledge should be accessible to everyone, regardless of income."
+  },
+  {
+   "word": "accompany",
+   "phonetic": "/əˈkʌmpəni/",
+   "meaning": "v. 陪伴；伴随",
+   "storyIds": [
+    "story-087"
+   ],
+   "example": "His friend Sam promised to accompany him to the hospital."
+  },
+  {
+   "word": "accuracy",
+   "phonetic": "/ˈækjərəsi/",
+   "meaning": "n. 准确性；精确度",
+   "storyIds": [
+    "story-102"
+   ],
+   "example": "Accuracy, he discovered, is not just a matter of grammar."
+  },
+  {
+   "word": "acquaintance",
+   "phonetic": "/əˈkweɪntəns/",
+   "meaning": "n. 相识的人；熟人",
+   "storyIds": [
+    "story-076"
+   ],
+   "example": "By midnight, they had become something closer to acquaintances than strangers, sharing snacks and stories."
+  },
+  {
+   "word": "adapt",
+   "phonetic": "/əˈdæpt/",
+   "meaning": "v. 改编；适应",
+   "storyIds": [
+    "story-040",
+    "story-079"
+   ],
+   "example": "Her publisher praised her speed but often asked her to adapt difficult passages to suit impatient readers."
+  },
+  {
+   "word": "adviser",
+   "phonetic": "/ədˈvaɪzər/",
+   "meaning": "n. 顾问；导师",
+   "storyIds": [
+    "story-101"
+   ],
+   "example": "She could not graduate without the course, so she went to see her academic adviser."
+  },
+  {
+   "word": "advocate",
+   "phonetic": "/ˈædvəkeɪt/",
+   "meaning": "v. 提倡；主张",
+   "storyIds": [
+    "story-051"
+   ],
+   "example": "By the end of the week, forty students had signed up, including several who wanted to advocate for better captions on campus videos."
+  },
+  {
+   "word": "aesthetic",
+   "phonetic": "/esˈθetɪk/",
+   "meaning": "adj. 审美的；美学的",
+   "storyIds": [
+    "story-020"
+   ],
+   "example": "The artists argued that aesthetic choices can start a conversation about who a community is and hopes to become."
+  },
+  {
+   "word": "affordable",
+   "phonetic": "/əˈfɔːrdəbl/",
+   "meaning": "adj. 负担得起的；价格合理的",
+   "storyIds": [
+    "story-026"
+   ],
+   "example": "Fares remained affordable, and the route stayed open."
+  },
+  {
+   "word": "alert",
+   "phonetic": "/əˈlɜːrt/",
+   "meaning": "adj. 警觉的；清醒的",
+   "storyIds": [
+    "story-055"
+   ],
+   "example": "At first, the caffeine kept him alert for hours."
+  },
+  {
+   "word": "allergy",
+   "phonetic": "/ˈælərdʒi/",
+   "meaning": "n. 过敏（症）",
+   "storyIds": [
+    "story-114"
+   ],
+   "example": "He had always dismissed the idea of a food allergy."
+  },
+  {
+   "word": "alternative",
+   "phonetic": "/ɔːlˈtɜːrnətɪv/",
+   "meaning": "n. 替代选择；adj. 可供替代的",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "The council compromised: the ban would take effect after one year, and the city would help cafes install refill stations so that a cheap alternative would exist."
+  },
+  {
+   "word": "amateur",
+   "phonetic": "/ˈæmətər/",
+   "meaning": "adj. 业余的；n. 业余爱好者",
+   "storyIds": [
+    "story-022"
+   ],
+   "example": "Every clear Friday, a group of amateur stargazers met on the roof of the science building."
+  },
+  {
+   "word": "ambition",
+   "phonetic": "/æmˈbɪʃn/",
+   "meaning": "n. 抱负；雄心",
+   "storyIds": [
+    "story-100"
+   ],
+   "example": "Her ambition, she realized, had been borrowed from other people's expectations."
+  },
+  {
+   "word": "ancestral",
+   "phonetic": "/ænˈsestrəl/",
+   "meaning": "adj. 祖先的；祖传的",
+   "storyIds": [
+    "story-049"
+   ],
+   "example": "Some visitors argued that treasures should be shared globally; others insisted that a people has the right to keep its ancestral heritage."
+  },
+  {
+   "word": "ancient",
+   "phonetic": "/ˈeɪnʃənt/",
+   "meaning": "adj. 古代的；古老的",
+   "storyIds": [
+    "story-082"
+   ],
+   "example": "Each layer works like a page in a history book: thicker layers may indicate heavier snowfall, while trapped gases reveal the composition of the ancient atmosphere."
+  },
+  {
+   "word": "antibiotic",
+   "phonetic": "/ˌæntibaɪˈɑːtɪk/",
+   "meaning": "n. 抗生素",
+   "storyIds": [
+    "story-042"
+   ],
+   "example": "The result was a new antibiotic."
+  },
+  {
+   "word": "antique",
+   "phonetic": "/ænˈtiːk/",
+   "meaning": "n. 古董；adj. 古董的",
+   "storyIds": [
+    "story-086"
+   ],
+   "example": "In a narrow street in Istanbul, a shopkeeper invited Liam to buy an antique copper teapot."
+  },
+  {
+   "word": "anxious",
+   "phonetic": "/ˈæŋkʃəs/",
+   "meaning": "adj. 焦虑的；担忧的",
+   "storyIds": [
+    "story-087"
+   ],
+   "example": "Anxious himself, he simply sat beside Daniel and talked about their old school trips until the nurse called Daniel's name."
+  },
+  {
+   "word": "apologize",
+   "phonetic": "/əˈpɑːlədʒaɪz/",
+   "meaning": "v. 道歉；认错",
+   "storyIds": [
+    "story-096"
+   ],
+   "example": "One afternoon, Maya found a note in her locker: Nora admitted her carelessness, apologized without excuses, and asked for a walk."
+  },
+  {
+   "word": "apparatus",
+   "phonetic": "/ˌæpəˈrætəs/",
+   "meaning": "n. 仪器；装置",
+   "storyIds": [
+    "story-091"
+   ],
+   "example": "She changed the temperature, diluted each sample, and cleaned every piece of apparatus until it shone."
+  },
+  {
+   "word": "applause",
+   "phonetic": "/əˈplɔːz/",
+   "meaning": "n. 掌声；喝彩",
+   "storyIds": [
+    "story-001"
+   ],
+   "example": "When she finished, warm applause filled the hall."
+  },
+  {
+   "word": "appliance",
+   "phonetic": "/əˈplaɪəns/",
+   "meaning": "n. 家用电器；器具",
+   "storyIds": [
+    "story-068"
+   ],
+   "example": "Neighbors bring broken lamps, toasters, and other household appliances, and retired engineers volunteer to diagnose the problems."
+  },
+  {
+   "word": "appointment",
+   "phonetic": "/əˈpɔɪntmənt/",
+   "meaning": "n. 预约；约会",
+   "storyIds": [
+    "story-111"
+   ],
+   "example": "When a difficult assignment left her stuck, she finally made an appointment."
+  },
+  {
+   "word": "appreciation",
+   "phonetic": "/əˌpriːʃiˈeɪʃn/",
+   "meaning": "n. 欣赏；感激",
+   "storyIds": [
+    "story-010"
+   ],
+   "example": "Art, he had learned, does not require a grand stage; it only needs a listener willing to offer appreciation and a moment of attention."
+  },
+  {
+   "word": "apprehension",
+   "phonetic": "/ˌæprɪˈhenʃn/",
+   "meaning": "n. 忧虑；恐惧",
+   "storyIds": [
+    "story-001"
+   ],
+   "example": "Her hands trembled whenever she approached the podium, and a vague apprehension haunted her for weeks."
+  },
+  {
+   "word": "apprentice",
+   "phonetic": "/əˈprentɪs/",
+   "meaning": "n. 学徒；徒弟",
+   "storyIds": [
+    "story-039",
+    "story-059"
+   ],
+   "example": "One evening, the aging lead singer invited him to become her apprentice."
+  },
+  {
+   "word": "aptitude",
+   "phonetic": "/ˈæptɪtuːd/",
+   "meaning": "n. 天赋；才能",
+   "storyIds": [
+    "story-060"
+   ],
+   "example": "Daniel spent weekends volunteering at a nature reserve and discovered a real aptitude for explaining science to children."
+  },
+  {
+   "word": "archive",
+   "phonetic": "/ˈɑːrkaɪv/",
+   "meaning": "n. 档案；档案馆",
+   "storyIds": [
+    "story-014"
+   ],
+   "example": "Together they created an archive of recordings and picture books."
+  },
+  {
+   "word": "aroma",
+   "phonetic": "/əˈroʊmə/",
+   "meaning": "n. 香气；芳香",
+   "storyIds": [
+    "story-066"
+   ],
+   "example": "He found the unfamiliar custom challenging at first, but the warm aroma of soup and the family's generous laughter soon made him feel at home."
+  },
+  {
+   "word": "arrogant",
+   "phonetic": "/ˈærəɡənt/",
+   "meaning": "adj. 傲慢的；自大的",
+   "storyIds": [
+    "story-077"
+   ],
+   "example": "His coach told him that talent without humility is fragile, and that an arrogant player stops learning."
+  },
+  {
+   "word": "articulate",
+   "phonetic": "/ɑːrˈtɪkjələt/",
+   "meaning": "adj. 表达清晰的；善于表达的",
+   "storyIds": [
+    "story-031"
+   ],
+   "example": "Classmates nodded, and the professor praised him for being articulate."
+  },
+  {
+   "word": "artifact",
+   "phonetic": "/ˈɑːrtɪfækt/",
+   "meaning": "n. 人工制品；文物",
+   "storyIds": [
+    "story-049"
+   ],
+   "example": "The museum was negotiating with international lawyers to repatriate several artifacts."
+  },
+  {
+   "word": "artificial",
+   "phonetic": "/ˌɑːrtɪˈfɪʃl/",
+   "meaning": "adj. 人造的；虚假的",
+   "storyIds": [
+    "story-022",
+    "story-092"
+   ],
+   "example": "In the city center, artificial light can obscure all but the brightest objects, so the students compared their notes with those of a village school."
+  },
+  {
+   "word": "aspiration",
+   "phonetic": "/ˌæspəˈreɪʃn/",
+   "meaning": "n. 志向；渴望",
+   "storyIds": [
+    "story-041"
+   ],
+   "example": "Elena realized that the scholarship had recognized not just her past success but her aspiration to serve her hometown."
+  },
+  {
+   "word": "assertive",
+   "phonetic": "/əˈsɜːrtɪv/",
+   "meaning": "adj. 果断自信的；坚定主张的",
+   "storyIds": [
+    "story-030"
+   ],
+   "example": "Park was promoted to team leader, he worried that he was not assertive enough to command respect."
+  },
+  {
+   "word": "assist",
+   "phonetic": "/əˈsɪst/",
+   "meaning": "v. 帮助；协助",
+   "storyIds": [
+    "story-073"
+   ],
+   "example": "Engineers have designed a pair of smart glasses to assist people with visual impairments."
+  },
+  {
+   "word": "astronomy",
+   "phonetic": "/əˈstrɑːnəmi/",
+   "meaning": "n. 天文学",
+   "storyIds": [
+    "story-022"
+   ],
+   "example": "Their teacher, a retired professor of astronomy, taught them to identify each constellation and to record how bright the stars appeared."
+  },
+  {
+   "word": "atmosphere",
+   "phonetic": "/ˈætməsfɪr/",
+   "meaning": "n. 大气；气氛",
+   "storyIds": [
+    "story-082"
+   ],
+   "example": "Each layer works like a page in a history book: thicker layers may indicate heavier snowfall, while trapped gases reveal the composition of the ancient atmosphere."
+  },
+  {
+   "word": "attention",
+   "phonetic": "/əˈtenʃn/",
+   "meaning": "n. 注意力；关注",
+   "storyIds": [
+    "story-112"
+   ],
+   "example": "Attention, she discovered, grows stronger when temptation is out of reach."
+  },
+  {
+   "word": "authentic",
+   "phonetic": "/ɔːˈθentɪk/",
+   "meaning": "adj. 真正的；地道的",
+   "storyIds": [
+    "story-008"
+   ],
+   "example": "Mei left with a deeper appreciation for how ordinary habits can carry authentic cultural meaning across borders."
+  },
+  {
+   "word": "authentication",
+   "phonetic": "/ɔːˌθentɪˈkeɪʃn/",
+   "meaning": "n. 身份验证；认证",
+   "storyIds": [
+    "story-023"
+   ],
+   "example": "She helped him turn on two-factor authentication, which requires a second code from his phone."
+  },
+  {
+   "word": "autonomous",
+   "phonetic": "/ɔːˈtɑːnəməs/",
+   "meaning": "adj. 自主的；自治的",
+   "storyIds": [
+    "story-033"
+   ],
+   "example": "Engineers later studied the video to improve its autonomous decisions."
+  },
+  {
+   "word": "autonomy",
+   "phonetic": "/ɔːˈtɑːnəmi/",
+   "meaning": "n. 自主；自治",
+   "storyIds": [
+    "story-083"
+   ],
+   "example": "Care workers insist that technology must not replace human interaction, and that cameras and sensors should never threaten residents' privacy or autonomy."
+  },
+  {
+   "word": "awareness",
+   "phonetic": "/əˈwerənəs/",
+   "meaning": "n. 意识；认识",
+   "storyIds": [
+    "story-051"
+   ],
+   "example": "Her goal was not to recruit experts overnight but to raise awareness of a community too often ignored."
+  },
+  {
+   "word": "bacterium",
+   "phonetic": "/bækˈtɪriəm/",
+   "meaning": "n. 细菌（单数）",
+   "storyIds": [
+    "story-042"
+   ],
+   "example": "Around the mold, the bacterium she had been studying had vanished."
+  },
+  {
+   "word": "ban",
+   "phonetic": "/bæn/",
+   "meaning": "v. 禁止；n. 禁令",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "The seaside town council voted to ban disposable plastic bottles from its beaches and parks."
+  },
+  {
+   "word": "bankrupt",
+   "phonetic": "/ˈbæŋkrʌpt/",
+   "meaning": "adj. 破产的；v. 使破产",
+   "storyIds": [
+    "story-050"
+   ],
+   "example": "Within eighteen months, the company was bankrupt."
+  },
+  {
+   "word": "bargain",
+   "phonetic": "/ˈbɑːrɡən/",
+   "meaning": "v. 讨价还价；n. 便宜货",
+   "storyIds": [
+    "story-038"
+   ],
+   "example": "Mei tried to bargain for a bag of saffron, but the merchant only laughed and offered her tea."
+  },
+  {
+   "word": "barrier",
+   "phonetic": "/ˈbæriər/",
+   "meaning": "n. 障碍；屏障",
+   "storyIds": [
+    "story-017"
+   ],
+   "example": "At first, language was a barrier, and meals together felt awkward."
+  },
+  {
+   "word": "betray",
+   "phonetic": "/bɪˈtreɪ/",
+   "meaning": "v. 背叛；辜负",
+   "storyIds": [
+    "story-047"
+   ],
+   "example": "Maya felt betrayed."
+  },
+  {
+   "word": "beverage",
+   "phonetic": "/ˈbevərɪdʒ/",
+   "meaning": "n. 饮料",
+   "storyIds": [
+    "story-027"
+   ],
+   "example": "She rarely ate sweets, yet she drank two bottled beverages each afternoon and considered them harmless."
+  },
+  {
+   "word": "bias",
+   "phonetic": "/ˈbaɪəs/",
+   "meaning": "n. 偏见；偏向",
+   "storyIds": [
+    "story-013"
+   ],
+   "example": "The incident sparked a heated debate about surveillance and hidden bias."
+  },
+  {
+   "word": "biodiversity",
+   "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+   "meaning": "n. 生物多样性",
+   "storyIds": [
+    "story-024"
+   ],
+   "example": "The volunteers proved that biodiversity can recover in unlikely places when local people cooperate with scientists and act with patience."
+  },
+  {
+   "word": "blister",
+   "phonetic": "/ˈblɪstər/",
+   "meaning": "n. 水泡",
+   "storyIds": [
+    "story-067"
+   ],
+   "example": "Two hundred meters below the top, Leo slipped on loose rock and twisted his ankle; a blister from the long climb made every step worse."
+  },
+  {
+   "word": "bond",
+   "phonetic": "/bɑːnd/",
+   "meaning": "n. 纽带；联系",
+   "storyIds": [
+    "story-076"
+   ],
+   "example": "Mei realized that travel can create a brief but real bond among people who might never meet again."
+  },
+  {
+   "word": "border",
+   "phonetic": "/ˈbɔːrdər/",
+   "meaning": "n. 边界；国界",
+   "storyIds": [
+    "story-038"
+   ],
+   "example": "In a bustling market on the border, Mei discovered that two languages and three currencies circulated at once."
+  },
+  {
+   "word": "boundary",
+   "phonetic": "/ˈbaʊndri/",
+   "meaning": "n. 界限；边界",
+   "storyIds": [
+    "story-071"
+   ],
+   "example": "They set a clear boundary: no loud music after ten o'clock, and each person would wash their own dishes."
+  },
+  {
+   "word": "breach",
+   "phonetic": "/briːtʃ/",
+   "meaning": "n. 漏洞；违反；v. 突破",
+   "storyIds": [
+    "story-023"
+   ],
+   "example": "Because many people reuse the same login details, one security breach can expose several accounts."
+  },
+  {
+   "word": "breakthrough",
+   "phonetic": "/ˈbreɪkθruː/",
+   "meaning": "n. 突破；重大进展",
+   "storyIds": [
+    "story-042"
+   ],
+   "example": "Nora later admitted that luck played a part, yet only a prepared mind could turn a contaminated dish into a medical breakthrough."
+  },
+  {
+   "word": "brisk",
+   "phonetic": "/brɪsk/",
+   "meaning": "adj. 轻快的；清爽的",
+   "storyIds": [
+    "story-015"
+   ],
+   "example": "To his surprise, the brisk walk cleared his mind and eased the stiffness in his shoulders."
+  },
+  {
+   "word": "bubble",
+   "phonetic": "/ˈbʌbl/",
+   "meaning": "n. 气泡；泡沫",
+   "storyIds": [
+    "story-082"
+   ],
+   "example": "High on a polar glacier, scientists drill deep cylinders of ice that preserve air bubbles from hundreds of thousands of years ago."
+  },
+  {
+   "word": "bureaucracy",
+   "phonetic": "/bjʊˈrɑːkrəsi/",
+   "meaning": "n. 官僚程序；官僚制度",
+   "storyIds": [
+    "story-056"
+   ],
+   "example": "The paperwork was slow and full of bureaucracy, but a sympathetic clerk arranged a temporary travel document."
+  },
+  {
+   "word": "burnout",
+   "phonetic": "/ˈbɜːrnaʊt/",
+   "meaning": "n. 倦怠；精疲力竭",
+   "storyIds": [
+    "story-070"
+   ],
+   "example": "He warned her that silence about struggles often leads to burnout."
+  },
+  {
+   "word": "caffeine",
+   "phonetic": "/ˈkæfiːn/",
+   "meaning": "n. 咖啡因",
+   "storyIds": [
+    "story-055"
+   ],
+   "example": "At first, the caffeine kept him alert for hours."
+  },
+  {
+   "word": "calibration",
+   "phonetic": "/ˌkælɪˈbreɪʃn/",
+   "meaning": "n. 校准；标定",
+   "storyIds": [
+    "story-043"
+   ],
+   "example": "Ravi discovered that one sensor had drifted out of calibration and was giving false readings."
+  },
+  {
+   "word": "calligraphy",
+   "phonetic": "/kəˈlɪɡrəfi/",
+   "meaning": "n. 书法",
+   "storyIds": [
+    "story-098"
+   ],
+   "example": "Yusuf, a visiting student from Kenya, signed up for a calligraphy class because he wanted to understand Chinese characters."
+  },
+  {
+   "word": "candid",
+   "phonetic": "/ˈkændɪd/",
+   "meaning": "adj. 坦率的；直言不讳的",
+   "storyIds": [
+    "story-006"
+   ],
+   "example": "Finally, Carlos spoke in a candid way about his hurt, and Ben, ashamed, admitted that pride had made him selfish."
+  },
+  {
+   "word": "candidate",
+   "phonetic": "/ˈkændɪdət/",
+   "meaning": "n. 候选人；应试者",
+   "storyIds": [
+    "story-019"
+   ],
+   "example": "She met every qualification and was clearly competent, yet the vacancy went to another candidate."
+  },
+  {
+   "word": "canvas",
+   "phonetic": "/ˈkænvəs/",
+   "meaning": "n. 画布；油画",
+   "storyIds": [
+    "story-099"
+   ],
+   "example": "When a critic visited her studio, he stopped in front of the canvas and called it the most honest work she had produced."
+  },
+  {
+   "word": "carbohydrate",
+   "phonetic": "/ˌkɑːrboʊˈhaɪdreɪt/",
+   "meaning": "n. 碳水化合物；糖类",
+   "storyIds": [
+    "story-075"
+   ],
+   "example": "Hana also tried to reduce her intake of refined carbohydrate and to keep a steady sleep schedule."
+  },
+  {
+   "word": "carbon",
+   "phonetic": "/ˈkɑːrbən/",
+   "meaning": "n. 碳",
+   "storyIds": [
+    "story-074"
+   ],
+   "example": "A grocery chain began printing a small carbon label on selected food packages."
+  },
+  {
+   "word": "caution",
+   "phonetic": "/ˈkɔːʃn/",
+   "meaning": "n. 谨慎；警告",
+   "storyIds": [
+    "story-095"
+   ],
+   "example": "Since then, he has carried a paper map and treated caution as part of adventure, not an enemy of it."
+  },
+  {
+   "word": "certificate",
+   "phonetic": "/sərˈtɪfɪkət/",
+   "meaning": "n. 证书；证明",
+   "storyIds": [
+    "story-086"
+   ],
+   "example": "The price was high, and the object came with a handwritten certificate claiming it was two hundred years old."
+  },
+  {
+   "word": "cherish",
+   "phonetic": "/ˈtʃerɪʃ/",
+   "meaning": "v. 珍惜；珍爱",
+   "storyIds": [
+    "story-025"
+   ],
+   "example": "Leo learned that friendship is not sustained by proximity but by the choice to cherish someone even from a distance."
+  },
+  {
+   "word": "chore",
+   "phonetic": "/tʃɔːr/",
+   "meaning": "n. 家务杂事；例行工作",
+   "storyIds": [
+    "story-071"
+   ],
+   "example": "At the start of the semester, three roommates agreed to share household chores."
+  },
+  {
+   "word": "circulation",
+   "phonetic": "/ˌsɜːrkjəˈleɪʃn/",
+   "meaning": "n. 血液循环；流通",
+   "storyIds": [
+    "story-015"
+   ],
+   "example": "His doctor later explained that regular movement can improve circulation, support digestion, and even reduce the risk of heart disease."
+  },
+  {
+   "word": "civic",
+   "phonetic": "/ˈsɪvɪk/",
+   "meaning": "adj. 公民的；市政的",
+   "storyIds": [
+    "story-058"
+   ],
+   "example": "The episode showed that civic life depends less on strict rules than on consideration for others and a willingness to negotiate."
+  },
+  {
+   "word": "clarify",
+   "phonetic": "/ˈklærəfaɪ/",
+   "meaning": "v. 澄清；阐明",
+   "storyIds": [
+    "story-111"
+   ],
+   "example": "The professor welcomed her, asked where her confusion had begun, and drew a diagram to clarify the concept."
+  },
+  {
+   "word": "client",
+   "phonetic": "/ˈklaɪənt/",
+   "meaning": "n. 客户；委托人",
+   "storyIds": [
+    "story-090"
+   ],
+   "example": "He built an online portfolio and waited for clients to write."
+  },
+  {
+   "word": "clone",
+   "phonetic": "/kloʊn/",
+   "meaning": "v. 克隆；复制",
+   "storyIds": [
+    "story-093"
+   ],
+   "example": "Later, the family learned that scammers had cloned his voice from a short video posted online."
+  },
+  {
+   "word": "clumsy",
+   "phonetic": "/ˈklʌmzi/",
+   "meaning": "adj. 笨手笨脚的；笨拙的",
+   "storyIds": [
+    "story-035"
+   ],
+   "example": "He apologized, offered to pay for the repair, and admitted how clumsy he had been."
+  },
+  {
+   "word": "collaborate",
+   "phonetic": "/kəˈlæbəreɪt/",
+   "meaning": "v. 合作；协作",
+   "storyIds": [
+    "story-017"
+   ],
+   "example": "When Professor Lin assigned a group presentation, the exchange students were told to collaborate with local classmates."
+  },
+  {
+   "word": "collaborative",
+   "phonetic": "/kəˈlæbərətɪv/",
+   "meaning": "adj. 合作的；协作的",
+   "storyIds": [
+    "story-081"
+   ],
+   "example": "The collaborative sessions were not always efficient; sometimes one member explained a concept incorrectly, and the group had to check the source."
+  },
+  {
+   "word": "colleague",
+   "phonetic": "/ˈkɑːliːɡ/",
+   "meaning": "n. 同事；同行",
+   "storyIds": [
+    "story-109"
+   ],
+   "example": "A colleague noticed her worry and said, quietly, that one hidden error in accounting rarely stays small."
+  },
+  {
+   "word": "colony",
+   "phonetic": "/ˈkɑːləni/",
+   "meaning": "n. 群体；聚居地；殖民地",
+   "storyIds": [
+    "story-062"
+   ],
+   "example": "At a depth of thousands of meters beneath the ocean surface, where sunlight never reaches, scientists discovered a colony of strange organisms around a volcanic vent."
+  },
+  {
+   "word": "comfort",
+   "phonetic": "/ˈkʌmfərt/",
+   "meaning": "n. 安慰；舒适；v. 安慰",
+   "storyIds": [
+    "story-087"
+   ],
+   "example": "On the morning of the procedure, Sam arrived early with Daniel's favorite music and a soft blanket for comfort, then stayed in the waiting room for four hours."
+  },
+  {
+   "word": "commitment",
+   "phonetic": "/kəˈmɪtmənt/",
+   "meaning": "n. 承诺；投入",
+   "storyIds": [
+    "story-025"
+   ],
+   "example": "The commitment felt small at first, yet it kept them connected through new jobs, failures, and celebrations."
+  },
+  {
+   "word": "committee",
+   "phonetic": "/kəˈmɪti/",
+   "meaning": "n. 委员会；评审组",
+   "storyIds": [
+    "story-061"
+   ],
+   "example": "She imagined the committee tearing her dissertation apart."
+  },
+  {
+   "word": "commute",
+   "phonetic": "/kəˈmjuːt/",
+   "meaning": "n. 通勤；v. 通勤",
+   "storyIds": [
+    "story-088"
+   ],
+   "example": "Parents also noticed that the daily commute gave them time to talk, and that less pollution and more exercise benefited everyone."
+  },
+  {
+   "word": "companion",
+   "phonetic": "/kəmˈpæniən/",
+   "meaning": "n. 同伴；伴侣",
+   "storyIds": [
+    "story-067"
+   ],
+   "example": "Ben was tempted, but he refused to leave his companion alone on the cold slope."
+  },
+  {
+   "word": "companionship",
+   "phonetic": "/kəmˈpænjənʃɪp/",
+   "meaning": "n. 陪伴；友谊",
+   "storyIds": [
+    "story-065",
+    "story-116"
+   ],
+   "example": "Singing with others gave him a sense of companionship and purpose."
+  },
+  {
+   "word": "compartment",
+   "phonetic": "/kəmˈpɑːrtmənt/",
+   "meaning": "n. 隔间；车厢",
+   "storyIds": [
+    "story-076"
+   ],
+   "example": "On an overnight train through the mountains, Mei shared a sleeping compartment with three strangers from diverse backgrounds: an old musician, a young mother, and a quiet engineer."
+  },
+  {
+   "word": "compensation",
+   "phonetic": "/ˌkɑːmpenˈseɪʃn/",
+   "meaning": "n. 补偿；赔偿金",
+   "storyIds": [
+    "story-064"
+   ],
+   "example": "The project leaders promised compensation for any losses and agreed to monitor water levels closely."
+  },
+  {
+   "word": "competent",
+   "phonetic": "/ˈkɑːmpɪtənt/",
+   "meaning": "adj. 有能力的；胜任的",
+   "storyIds": [
+    "story-019"
+   ],
+   "example": "She met every qualification and was clearly competent, yet the vacancy went to another candidate."
+  },
+  {
+   "word": "compost",
+   "phonetic": "/ˈkɑːmpoʊst/",
+   "meaning": "n. 堆肥；混合肥料",
+   "storyIds": [
+    "story-054"
+   ],
+   "example": "They built raised beds, collected rainwater, and turned kitchen scraps into compost."
+  },
+  {
+   "word": "composure",
+   "phonetic": "/kəmˈpoʊʒər/",
+   "meaning": "n. 镇静；沉着",
+   "storyIds": [
+    "story-061"
+   ],
+   "example": "The panel praised her confidence and composure."
+  },
+  {
+   "word": "compound",
+   "phonetic": "/ˈkɑːmpaʊnd/",
+   "meaning": "n. 化合物；复合物",
+   "storyIds": [
+    "story-091"
+   ],
+   "example": "The residue contained an unexpected compound."
+  },
+  {
+   "word": "comprehend",
+   "phonetic": "/ˌkɑːmprɪˈhend/",
+   "meaning": "v. 理解；领悟",
+   "storyIds": [
+    "story-031"
+   ],
+   "example": "Kevin was diligent and comprehended the readings well, yet he remained reluctant to speak."
+  },
+  {
+   "word": "comprehension",
+   "phonetic": "/ˌkɑːmprɪˈhenʃn/",
+   "meaning": "n. 理解；理解力",
+   "storyIds": [
+    "story-053"
+   ],
+   "example": "Some experiments found slightly better comprehension with printed pages, especially for long, complex texts; others showed no significant difference."
+  },
+  {
+   "word": "compromise",
+   "phonetic": "/ˈkɑːmprəmaɪz/",
+   "meaning": "n. 折中；妥协",
+   "storyIds": [
+    "story-058"
+   ],
+   "example": "An elderly woman proposed a compromise: the family could move to the end of the carriage, and the conductor would hand out free earplugs."
+  },
+  {
+   "word": "conceal",
+   "phonetic": "/kənˈsiːl/",
+   "meaning": "v. 隐藏；隐瞒",
+   "storyIds": [
+    "story-109"
+   ],
+   "example": "Her first instinct was to conceal the mistake and hope nobody would notice."
+  },
+  {
+   "word": "concise",
+   "phonetic": "/kənˈsaɪs/",
+   "meaning": "adj. 简洁的；简明的",
+   "storyIds": [
+    "story-061"
+   ],
+   "example": "The next morning, she answered each examiner's question in a concise, thoughtful way."
+  },
+  {
+   "word": "confess",
+   "phonetic": "/kənˈfes/",
+   "meaning": "v. 坦白；承认",
+   "storyIds": [
+    "story-035",
+    "story-057"
+   ],
+   "example": "Alex was tempted to blame the wind, but he chose to confess."
+  },
+  {
+   "word": "confide",
+   "phonetic": "/kənˈfaɪd/",
+   "meaning": "v. 吐露；倾诉",
+   "storyIds": [
+    "story-047"
+   ],
+   "example": "Maya chose to give her another chance, but she also learned to confide only after she was sure of someone's loyalty."
+  },
+  {
+   "word": "confidence",
+   "phonetic": "/ˈkɑːnfɪdəns/",
+   "meaning": "n. 信心；信任",
+   "storyIds": [
+    "story-017"
+   ],
+   "example": "That simple change gave the quieter members confidence."
+  },
+  {
+   "word": "conflict",
+   "phonetic": "/ˈkɑːnflɪkt/",
+   "meaning": "n. 冲突；矛盾",
+   "storyIds": [
+    "story-058"
+   ],
+   "example": "The conflict disturbed everyone."
+  },
+  {
+   "word": "confront",
+   "phonetic": "/kənˈfrʌnt/",
+   "meaning": "v. 当面对质；面对",
+   "storyIds": [
+    "story-047"
+   ],
+   "example": "She confronted her roommate, who admitted to sharing the rumor without thinking."
+  },
+  {
+   "word": "confusion",
+   "phonetic": "/kənˈfjuːʒn/",
+   "meaning": "n. 困惑；混淆",
+   "storyIds": [
+    "story-111"
+   ],
+   "example": "The professor welcomed her, asked where her confusion had begun, and drew a diagram to clarify the concept."
+  },
+  {
+   "word": "congestion",
+   "phonetic": "/kənˈdʒestʃən/",
+   "meaning": "n. 拥堵；堵塞",
+   "storyIds": [
+    "story-088"
+   ],
+   "example": "Every morning, hundreds of parents drove their children to the elementary school, creating congestion that filled the surrounding streets."
+  },
+  {
+   "word": "congratulate",
+   "phonetic": "/kənˈɡrætʃuleɪt/",
+   "meaning": "v. 祝贺；道贺",
+   "storyIds": [
+    "story-057"
+   ],
+   "example": "Nina realized that rivalry between friends is natural, but it becomes destructive only when we refuse to congratulate each other."
+  },
+  {
+   "word": "consensus",
+   "phonetic": "/kənˈsensəs/",
+   "meaning": "n. 共识；一致意见",
+   "storyIds": [
+    "story-120"
+   ],
+   "example": "After a thoughtful debate, the team reached a consensus and agreed to implement a trial of her idea."
+  },
+  {
+   "word": "conserve",
+   "phonetic": "/kənˈsɜːrv/",
+   "meaning": "v. 节约；保护",
+   "storyIds": [
+    "story-018"
+   ],
+   "example": "Families were asked to conserve water by fixing leaks and shortening showers."
+  },
+  {
+   "word": "considerate",
+   "phonetic": "/kənˈsɪdərət/",
+   "meaning": "adj. 体贴的；考虑周到的",
+   "storyIds": [
+    "story-071"
+   ],
+   "example": "The agreement was not a perfect solution, but it was considerate and realistic."
+  },
+  {
+   "word": "consideration",
+   "phonetic": "/kənˌsɪdəˈreɪʃn/",
+   "meaning": "n. 体谅；考虑",
+   "storyIds": [
+    "story-058"
+   ],
+   "example": "The episode showed that civic life depends less on strict rules than on consideration for others and a willingness to negotiate."
+  },
+  {
+   "word": "consistent",
+   "phonetic": "/kənˈsɪstənt/",
+   "meaning": "adj. 持续的；一贯的",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "The initiative did more than clean a beach; it convinced the town that small, consistent efforts can protect the environment."
+  },
+  {
+   "word": "consolidate",
+   "phonetic": "/kənˈsɑːlɪdeɪt/",
+   "meaning": "v. 巩固；合并",
+   "storyIds": [
+    "story-032"
+   ],
+   "example": "Their teacher explained that sleep helps the brain consolidate new information, although the result was only a modest piece of evidence for her hypothesis."
+  },
+  {
+   "word": "constellation",
+   "phonetic": "/ˌkɑːnstəˈleɪʃn/",
+   "meaning": "n. 星座",
+   "storyIds": [
+    "story-022"
+   ],
+   "example": "Their teacher, a retired professor of astronomy, taught them to identify each constellation and to record how bright the stars appeared."
+  },
+  {
+   "word": "consult",
+   "phonetic": "/kənˈsʌlt/",
+   "meaning": "v. 咨询；请教",
+   "storyIds": [
+    "story-085"
+   ],
+   "example": "She asked to consult a second specialist, who reviewed her scans and noticed that the original diagnosis had overlooked a minor muscle imbalance."
+  },
+  {
+   "word": "consume",
+   "phonetic": "/kənˈsuːm/",
+   "meaning": "v. 消费；消耗",
+   "storyIds": [
+    "story-074"
+   ],
+   "example": "Some shoppers ignored the numbers, but others changed what they chose to consume."
+  },
+  {
+   "word": "consumerism",
+   "phonetic": "/kənˈsuːmərɪzəm/",
+   "meaning": "n. 消费主义",
+   "storyIds": [
+    "story-068"
+   ],
+   "example": "Organizers say the goal is not just to save money but to challenge consumerism."
+  },
+  {
+   "word": "contaminate",
+   "phonetic": "/kənˈtæmɪneɪt/",
+   "meaning": "v. 污染；弄脏",
+   "storyIds": [
+    "story-007"
+   ],
+   "example": "She suspected that a careless touch had managed to contaminate the specimen by the edge of the dish."
+  },
+  {
+   "word": "contemporary",
+   "phonetic": "/kənˈtempəreri/",
+   "meaning": "adj. 当代的；同时代的",
+   "storyIds": [
+    "story-069"
+   ],
+   "example": "Instead, she cut the fabric into contemporary jackets and coats that young people could wear to work."
+  },
+  {
+   "word": "context",
+   "phonetic": "/ˈkɑːntekst/",
+   "meaning": "n. 语境；背景",
+   "storyIds": [
+    "story-102"
+   ],
+   "example": "The app had translated a word too literally and ignored the context."
+  },
+  {
+   "word": "controversial",
+   "phonetic": "/ˌkɑːntrəˈvɜːrʃl/",
+   "meaning": "adj. 有争议的",
+   "storyIds": [
+    "story-020"
+   ],
+   "example": "Not everyone loves the result, and the design remains controversial."
+  },
+  {
+   "word": "costume",
+   "phonetic": "/ˈkɑːstuːm/",
+   "meaning": "n. 服装；戏服",
+   "storyIds": [
+    "story-118"
+   ],
+   "example": "But they practiced twice a week, borrowing traditional costumes from a forgotten chest."
+  },
+  {
+   "word": "courtesy",
+   "phonetic": "/ˈkɜːrtəsi/",
+   "meaning": "n. 礼貌；谦恭",
+   "storyIds": [
+    "story-058",
+    "story-106"
+   ],
+   "example": "The businessman apologized for his harsh tone, and the parents thanked the woman for her courtesy."
+  },
+  {
+   "word": "craft",
+   "phonetic": "/kræft/",
+   "meaning": "n. 手艺；工艺",
+   "storyIds": [
+    "story-086"
+   ],
+   "example": "The shopkeeper smiled and admitted that the teapot was actually made by a local craft workshop using traditional methods."
+  },
+  {
+   "word": "craftsmanship",
+   "phonetic": "/ˈkræftsmənʃɪp/",
+   "meaning": "n. 工艺；工匠精神",
+   "storyIds": [
+    "story-059"
+   ],
+   "example": "Each lantern takes him two days, and every frame reflects decades of craftsmanship."
+  },
+  {
+   "word": "crave",
+   "phonetic": "/kreɪv/",
+   "meaning": "v. 渴望；很想吃",
+   "storyIds": [
+    "story-075"
+   ],
+   "example": "She craved sweet foods and found it hard to wake up in the morning."
+  },
+  {
+   "word": "creature",
+   "phonetic": "/ˈkriːtʃər/",
+   "meaning": "n. 生物；动物",
+   "storyIds": [
+    "story-062"
+   ],
+   "example": "Tube worms, pale crabs, and other creatures flourished in complete darkness."
+  },
+  {
+   "word": "critique",
+   "phonetic": "/krɪˈtiːk/",
+   "meaning": "n. 批评；评论",
+   "storyIds": [
+    "story-009"
+   ],
+   "example": "Hannah felt embarrassed, but she chose to see the critique as a gift."
+  },
+  {
+   "word": "cuisine",
+   "phonetic": "/kwɪˈziːn/",
+   "meaning": "n. 烹饪风格；菜肴",
+   "storyIds": [
+    "story-029"
+   ],
+   "example": "Some dishes belonged to the cuisine of her childhood village; others had been invented after she decided to emigrate."
+  },
+  {
+   "word": "culinary",
+   "phonetic": "/ˈkʌlɪneri/",
+   "meaning": "adj. 烹饪的；食物的",
+   "storyIds": [
+    "story-029"
+   ],
+   "example": "The project turned grief into a shared ritual and showed Lina that a family's culinary heritage lives not only in old cookbooks but in the hands that keep cooking."
+  },
+  {
+   "word": "curator",
+   "phonetic": "/ˈkjʊreɪtər/",
+   "meaning": "n. 策展人；馆长",
+   "storyIds": [
+    "story-049"
+   ],
+   "example": "A young curator explained that the mask had been taken during the colonial era and that its original community had formally requested its return."
+  },
+  {
+   "word": "currency",
+   "phonetic": "/ˈkɜːrənsi/",
+   "meaning": "n. 货币；通货",
+   "storyIds": [
+    "story-038"
+   ],
+   "example": "In a bustling market on the border, Mei discovered that two languages and three currencies circulated at once."
+  },
+  {
+   "word": "custom",
+   "phonetic": "/ˈkʌstəm/",
+   "meaning": "n. 习俗；惯例",
+   "storyIds": [
+    "story-066"
+   ],
+   "example": "He found the unfamiliar custom challenging at first, but the warm aroma of soup and the family's generous laughter soon made him feel at home."
+  },
+  {
+   "word": "database",
+   "phonetic": "/ˈdeɪtəbeɪs/",
+   "meaning": "n. 数据库",
+   "storyIds": [
+    "story-052"
+   ],
+   "example": "A young ecologist digitized the records and built a public database."
+  },
+  {
+   "word": "daylight",
+   "phonetic": "/ˈdeɪlaɪt/",
+   "meaning": "n. 日光；白昼",
+   "storyIds": [
+    "story-075"
+   ],
+   "example": "Every November, as daylight grew shorter, Hana began to feel sluggish and sad."
+  },
+  {
+   "word": "debris",
+   "phonetic": "/dəˈbriː/",
+   "meaning": "n. 碎片；垃圾；残骸",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "At first, the residents felt overwhelmed; the debris seemed endless."
+  },
+  {
+   "word": "decibel",
+   "phonetic": "/ˈdesɪbel/",
+   "meaning": "n. 分贝",
+   "storyIds": [
+    "story-045"
+   ],
+   "example": "The audiologist explained that prolonged exposure to sounds above eighty-five decibels can damage delicate cells in the inner ear, and the loss may be permanent."
+  },
+  {
+   "word": "deck",
+   "phonetic": "/dek/",
+   "meaning": "n. 甲板；层面",
+   "storyIds": [
+    "story-105"
+   ],
+   "example": "Within an hour, the waves grew rough, and the deck pitched so sharply that several passengers turned pale."
+  },
+  {
+   "word": "decline",
+   "phonetic": "/dɪˈklaɪn/",
+   "meaning": "n. 下降；衰退；v. 拒绝",
+   "storyIds": [
+    "story-024",
+    "story-113"
+   ],
+   "example": "Scientists had warned that intensive farming and widespread pesticide use were causing a decline in insects that pollinate crops, threatening food supplies."
+  },
+  {
+   "word": "dedicate",
+   "phonetic": "/ˈdedɪkeɪt/",
+   "meaning": "v. 把……奉献给；致力于",
+   "storyIds": [
+    "story-039"
+   ],
+   "example": "Jun sometimes wondered why he should dedicate his youth to an art that few young people watched."
+  },
+  {
+   "word": "defeat",
+   "phonetic": "/dɪˈfiːt/",
+   "meaning": "v. 击败；n. 失败",
+   "storyIds": [
+    "story-077"
+   ],
+   "example": "Instead, Eli defeated him in twenty moves."
+  },
+  {
+   "word": "delegate",
+   "phonetic": "/ˈdelɪɡeɪt/",
+   "meaning": "v. 委派；授权",
+   "storyIds": [
+    "story-030"
+   ],
+   "example": "He learned to delegate tasks according to people's strengths and to motivate them with clear goals rather than fear."
+  },
+  {
+   "word": "dementia",
+   "phonetic": "/dɪˈmenʃə/",
+   "meaning": "n. 失智症；痴呆",
+   "storyIds": [
+    "story-083"
+   ],
+   "example": "Staff members say the machine is useful for routine tasks, especially for residents with early dementia who benefit from gentle prompts."
+  },
+  {
+   "word": "dependency",
+   "phonetic": "/dɪˈpendənsi/",
+   "meaning": "n. 依赖；依靠",
+   "storyIds": [
+    "story-055"
+   ],
+   "example": "A nurse explained that he had developed a mild dependency; quitting in an abrupt way can trigger withdrawal symptoms such as fatigue and poor concentration."
+  },
+  {
+   "word": "depict",
+   "phonetic": "/dɪˈpɪkt/",
+   "meaning": "v. 描绘；描写",
+   "storyIds": [
+    "story-020"
+   ],
+   "example": "The final wall depicts workers, children, and birds rising above the chimneys, while bold curves suggest the river nearby."
+  },
+  {
+   "word": "depression",
+   "phonetic": "/dɪˈpreʃn/",
+   "meaning": "n. 抑郁（症）；萧条",
+   "storyIds": [
+    "story-065"
+   ],
+   "example": "His doctor warned that social isolation could harm his health as much as smoking, raising the risk of depression and weakening his immune system."
+  },
+  {
+   "word": "depth",
+   "phonetic": "/depθ/",
+   "meaning": "n. 深度；深处",
+   "storyIds": [
+    "story-062"
+   ],
+   "example": "At a depth of thousands of meters beneath the ocean surface, where sunlight never reaches, scientists discovered a colony of strange organisms around a volcanic vent."
+  },
+  {
+   "word": "derive",
+   "phonetic": "/dɪˈraɪv/",
+   "meaning": "v. 源自；获得",
+   "storyIds": [
+    "story-079"
+   ],
+   "example": "The word \"salary\" derives from the Latin word for salt, once a valuable trading good."
+  },
+  {
+   "word": "descendant",
+   "phonetic": "/dɪˈsendənt/",
+   "meaning": "n. 后代；子孙",
+   "storyIds": [
+    "story-014"
+   ],
+   "example": "But her descendants, who had grown up speaking only the national language, wanted to understand their ancestors."
+  },
+  {
+   "word": "destructive",
+   "phonetic": "/dɪˈstrʌktɪv/",
+   "meaning": "adj. 破坏性的；有害的",
+   "storyIds": [
+    "story-057"
+   ],
+   "example": "Nina realized that rivalry between friends is natural, but it becomes destructive only when we refuse to congratulate each other."
+  },
+  {
+   "word": "deter",
+   "phonetic": "/dɪˈtɜːr/",
+   "meaning": "v. 阻止；威慑",
+   "storyIds": [
+    "story-097"
+   ],
+   "example": "They asked the municipal government to install brighter lamps, repair broken railings, trim the bushes that might hide thieves, and thereby deter crime."
+  },
+  {
+   "word": "detour",
+   "phonetic": "/ˈdiːtʊr/",
+   "meaning": "n. 绕路；迂回路线",
+   "storyIds": [
+    "story-005"
+   ],
+   "example": "Spontaneous detours, she learned, often offer the richest memories."
+  },
+  {
+   "word": "diagnose",
+   "phonetic": "/ˌdaɪəɡˈnoʊs/",
+   "meaning": "v. 诊断；判断",
+   "storyIds": [
+    "story-037"
+   ],
+   "example": "A sports doctor used an ultrasound to diagnose the injury as an inflamed tendon."
+  },
+  {
+   "word": "diagnosis",
+   "phonetic": "/ˌdaɪəɡˈnoʊsɪs/",
+   "meaning": "n. 诊断；判断",
+   "storyIds": [
+    "story-085"
+   ],
+   "example": "She asked to consult a second specialist, who reviewed her scans and noticed that the original diagnosis had overlooked a minor muscle imbalance."
+  },
+  {
+   "word": "dialogue",
+   "phonetic": "/ˈdaɪəlɔːɡ/",
+   "meaning": "n. 对话；对白",
+   "storyIds": [
+    "story-089",
+    "story-119"
+   ],
+   "example": "Every Friday, a campus film club screens a foreign movie with original dialogue and English subtitles."
+  },
+  {
+   "word": "diary",
+   "phonetic": "/ˈdaɪəri/",
+   "meaning": "n. 日记；日记本",
+   "storyIds": [
+    "story-114"
+   ],
+   "example": "His nutritionist suggested a simple experiment: keep a diary for two weeks, recording everything he ate and any symptom within two hours."
+  },
+  {
+   "word": "digestion",
+   "phonetic": "/daɪˈdʒestʃən/",
+   "meaning": "n. 消化；领悟",
+   "storyIds": [
+    "story-015"
+   ],
+   "example": "His doctor later explained that regular movement can improve circulation, support digestion, and even reduce the risk of heart disease."
+  },
+  {
+   "word": "dignity",
+   "phonetic": "/ˈdɪɡnəti/",
+   "meaning": "n. 尊严；庄重",
+   "storyIds": [
+    "story-026",
+    "story-106"
+   ],
+   "example": "The campaign reminded citizens that a decent city honors the dignity of every kind of labor."
+  },
+  {
+   "word": "diligent",
+   "phonetic": "/ˈdɪlɪdʒənt/",
+   "meaning": "adj. 勤奋的；用功的",
+   "storyIds": [
+    "story-031"
+   ],
+   "example": "Kevin was diligent and comprehended the readings well, yet he remained reluctant to speak."
+  },
+  {
+   "word": "dilute",
+   "phonetic": "/daɪˈluːt/",
+   "meaning": "v. 稀释；adj. 稀释的",
+   "storyIds": [
+    "story-091"
+   ],
+   "example": "She changed the temperature, diluted each sample, and cleaned every piece of apparatus until it shone."
+  },
+  {
+   "word": "diminish",
+   "phonetic": "/dɪˈmɪnɪʃ/",
+   "meaning": "v. 减少；削弱",
+   "storyIds": [
+    "story-004"
+   ],
+   "example": "A doctor explained that the blue light from screens could diminish the brain's production of melatonin."
+  },
+  {
+   "word": "discard",
+   "phonetic": "/dɪˈskɑːrd/",
+   "meaning": "v. 丢弃；抛弃",
+   "storyIds": [
+    "story-068"
+   ],
+   "example": "Too often, people discard a device because a single plastic part has failed, even though the rest is durable."
+  },
+  {
+   "word": "discern",
+   "phonetic": "/dɪˈsɜːrn/",
+   "meaning": "v. 辨别；看出",
+   "storyIds": [
+    "story-063"
+   ],
+   "example": "Such misinformation travels faster than corrections, and even experienced viewers can struggle to discern what is real."
+  },
+  {
+   "word": "discharge",
+   "phonetic": "/dɪsˈtʃɑːrdʒ/",
+   "meaning": "v. 排放；释放",
+   "storyIds": [
+    "story-084"
+   ],
+   "example": "Thirty years ago, factories along the river discharged untreated waste into the water."
+  },
+  {
+   "word": "discipline",
+   "phonetic": "/ˈdɪsəplɪn/",
+   "meaning": "n. 自律；纪律",
+   "storyIds": [
+    "story-004",
+    "story-098"
+   ],
+   "example": "Gradually, his sleep improved, and he discovered that energy depends less on stimulants than on discipline in daily rest."
+  },
+  {
+   "word": "disclose",
+   "phonetic": "/dɪsˈkloʊz/",
+   "meaning": "v. 透露；公开",
+   "storyIds": [
+    "story-109"
+   ],
+   "example": "Integrity, she learned, is built by those who choose to disclose."
+  },
+  {
+   "word": "discount",
+   "phonetic": "/ˈdɪskaʊnt/",
+   "meaning": "n. 折扣；v. 打折",
+   "storyIds": [
+    "story-090"
+   ],
+   "example": "Leo learned that a low discount may win a single job, but a clear quote and consistent quality build a lasting reputation."
+  },
+  {
+   "word": "displace",
+   "phonetic": "/dɪsˈpleɪs/",
+   "meaning": "v. 使迁离；取代",
+   "storyIds": [
+    "story-078"
+   ],
+   "example": "When the city announced a new redevelopment plan, many vendors feared they would be displaced."
+  },
+  {
+   "word": "disposable",
+   "phonetic": "/dɪˈspoʊzəbl/",
+   "meaning": "adj. 一次性的；可丢弃的",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "The seaside town council voted to ban disposable plastic bottles from its beaches and parks."
+  },
+  {
+   "word": "dissatisfaction",
+   "phonetic": "/ˌdɪsˌsætɪsˈfækʃn/",
+   "meaning": "n. 不满；不满足",
+   "storyIds": [
+    "story-100"
+   ],
+   "example": "Her income grew more slowly than it might have in management, but her dissatisfaction vanished."
+  },
+  {
+   "word": "dissertation",
+   "phonetic": "/ˌdɪsərˈteɪʃn/",
+   "meaning": "n. 学位论文",
+   "storyIds": [
+    "story-061"
+   ],
+   "example": "She imagined the committee tearing her dissertation apart."
+  },
+  {
+   "word": "distraction",
+   "phonetic": "/dɪˈstrækʃn/",
+   "meaning": "n. 分心；干扰",
+   "storyIds": [
+    "story-081"
+   ],
+   "example": "They agreed to leave their phones in a bag to remove distraction."
+  },
+  {
+   "word": "diverse",
+   "phonetic": "/daɪˈvɜːrs/",
+   "meaning": "adj. 多样的；不同的",
+   "storyIds": [
+    "story-076"
+   ],
+   "example": "On an overnight train through the mountains, Mei shared a sleeping compartment with three strangers from diverse backgrounds: an old musician, a young mother, and a quiet engineer."
+  },
+  {
+   "word": "donate",
+   "phonetic": "/ˈdoʊneɪt/",
+   "meaning": "v. 捐赠；捐献",
+   "storyIds": [
+    "story-012"
+   ],
+   "example": "A young teacher started a petition, and a local charity donated shelves of books."
+  },
+  {
+   "word": "dormant",
+   "phonetic": "/ˈdɔːrmənt/",
+   "meaning": "adj. 休眠的；潜伏的",
+   "storyIds": [
+    "story-011"
+   ],
+   "example": "Some seeds had remained dormant in the ground, waiting for heat to crack their shells."
+  },
+  {
+   "word": "dough",
+   "phonetic": "/doʊ/",
+   "meaning": "n. 面团",
+   "storyIds": [
+    "story-115"
+   ],
+   "example": "The first task was to knead dough until it became smooth and elastic."
+  },
+  {
+   "word": "drought",
+   "phonetic": "/draʊt/",
+   "meaning": "n. 干旱；旱灾",
+   "storyIds": [
+    "story-018"
+   ],
+   "example": "A drought cannot be prevented by wishful thinking; it can be survived through shared responsibility."
+  },
+  {
+   "word": "durable",
+   "phonetic": "/ˈdʊrəbl/",
+   "meaning": "adj. 耐用的；持久的",
+   "storyIds": [
+    "story-068"
+   ],
+   "example": "Too often, people discard a device because a single plastic part has failed, even though the rest is durable."
+  },
+  {
+   "word": "ecosystem",
+   "phonetic": "/ˈiːkoʊsɪstəm/",
+   "meaning": "n. 生态系统",
+   "storyIds": [
+    "story-062",
+    "story-113"
+   ],
+   "example": "Researchers were puzzled: how could such an ecosystem survive without plants?"
+  },
+  {
+   "word": "edible",
+   "phonetic": "/ˈedəbl/",
+   "meaning": "adj. 可食用的",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "A volunteer explained the rules: all food had to be edible, properly wrapped, and far from its expire date, and dishes containing meat had to refrigerate quickly."
+  },
+  {
+   "word": "efficient",
+   "phonetic": "/ɪˈfɪʃnt/",
+   "meaning": "adj. 高效的；效率高的",
+   "storyIds": [
+    "story-034"
+   ],
+   "example": "The system was simple, inexpensive, and remarkably efficient: a single installation could collect hundreds of liters of water each week."
+  },
+  {
+   "word": "elaborate",
+   "phonetic": "/ɪˈlæbərət/",
+   "meaning": "adj. 精巧的；复杂的",
+   "storyIds": [
+    "story-039"
+   ],
+   "example": "He learned that every elaborate headdress and painted face carried a story, and that a single sleeve movement could take years to master."
+  },
+  {
+   "word": "elastic",
+   "phonetic": "/ɪˈlæstɪk/",
+   "meaning": "adj. 有弹性的；灵活的",
+   "storyIds": [
+    "story-115"
+   ],
+   "example": "The first task was to knead dough until it became smooth and elastic."
+  },
+  {
+   "word": "eliminate",
+   "phonetic": "/ɪˈlɪmɪneɪt/",
+   "meaning": "v. 消除；排除",
+   "storyIds": [
+    "story-114"
+   ],
+   "example": "Rather than eliminate every possible trigger at once, his doctor advised a careful test, removing one food group at a time."
+  },
+  {
+   "word": "eloquence",
+   "phonetic": "/ˈeləkwəns/",
+   "meaning": "n. 雄辩；口才",
+   "storyIds": [
+    "story-001"
+   ],
+   "example": "She realized that eloquence is not a gift but a habit built through courage and repetition."
+  },
+  {
+   "word": "embassy",
+   "phonetic": "/ˈembəsi/",
+   "meaning": "n. 大使馆",
+   "storyIds": [
+    "story-056"
+   ],
+   "example": "A waiter noticed her panic and helped her call the police, then walked with her to the embassy."
+  },
+  {
+   "word": "embroidery",
+   "phonetic": "/ɪmˈbrɔɪdəri/",
+   "meaning": "n. 刺绣；刺绣品",
+   "storyIds": [
+    "story-069"
+   ],
+   "example": "For her graduation collection, Aisha chose to work with the embroidery her grandmother had taught her."
+  },
+  {
+   "word": "emergency",
+   "phonetic": "/ɪˈmɜːrdʒənsi/",
+   "meaning": "n. 紧急情况；突发事件",
+   "storyIds": [
+    "story-117"
+   ],
+   "example": "They presented the map to the city and asked for emergency measures."
+  },
+  {
+   "word": "emigrate",
+   "phonetic": "/ˈemɪɡreɪt/",
+   "meaning": "v. 移居国外",
+   "storyIds": [
+    "story-029"
+   ],
+   "example": "Some dishes belonged to the cuisine of her childhood village; others had been invented after she decided to emigrate."
+  },
+  {
+   "word": "emission",
+   "phonetic": "/iˈmɪʃn/",
+   "meaning": "n. 排放；排放物",
+   "storyIds": [
+    "story-074"
+   ],
+   "example": "The label showed the greenhouse gas emissions produced by growing, processing, and transporting each item."
+  },
+  {
+   "word": "empathy",
+   "phonetic": "/ˈempəθi/",
+   "meaning": "n. 同理心；共情",
+   "storyIds": [
+    "story-030"
+   ],
+   "example": "His empathy surprised those who expected a harsh boss, and his strategy of open communication reduced turnover."
+  },
+  {
+   "word": "encrypt",
+   "phonetic": "/ɪnˈkrɪpt/",
+   "meaning": "v. 加密",
+   "storyIds": [
+    "story-023"
+   ],
+   "example": "She also advised him to encrypt important files and to update his software regularly, since outdated programs are vulnerable to attacks."
+  },
+  {
+   "word": "endangered",
+   "phonetic": "/ɪnˈdeɪndʒərd/",
+   "meaning": "adj. 濒危的；受到威胁的",
+   "storyIds": [
+    "story-014"
+   ],
+   "example": "The language is still endangered, yet the project gave the family a new bridge to its past and reminded the researcher that preservation begins with respect."
+  },
+  {
+   "word": "endurance",
+   "phonetic": "/ɪnˈdʊrəns/",
+   "meaning": "n. 耐力；忍耐力",
+   "storyIds": [
+    "story-016"
+   ],
+   "example": "The journey tested his endurance, but the farmer's generosity reminded him that human warmth can appear exactly when plans fail."
+  },
+  {
+   "word": "enforce",
+   "phonetic": "/ɪnˈfɔːrs/",
+   "meaning": "v. 执行；强制实施",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "Inspectors would enforce the rules with small fines."
+  },
+  {
+   "word": "enhance",
+   "phonetic": "/ɪnˈhæns/",
+   "meaning": "v. 增强；提高",
+   "storyIds": [
+    "story-073"
+   ],
+   "example": "The device cannot restore sight, but it can enhance independence during daily tasks such as shopping or crossing a street."
+  },
+  {
+   "word": "enterprise",
+   "phonetic": "/ˈentərpraɪz/",
+   "meaning": "n. 企业；事业",
+   "storyIds": [
+    "story-050"
+   ],
+   "example": "After college, Sam founded a small enterprise that delivered home-cooked meals to busy families."
+  },
+  {
+   "word": "equip",
+   "phonetic": "/ɪˈkwɪp/",
+   "meaning": "v. 装备；使具备",
+   "storyIds": [
+    "story-048"
+   ],
+   "example": "The teacher reminded her students that generosity should not replace government support, but that a community can still equip its children with hope in the meantime."
+  },
+  {
+   "word": "essential",
+   "phonetic": "/ɪˈsenʃl/",
+   "meaning": "adj. 必不可少的；本质的",
+   "storyIds": [
+    "story-012"
+   ],
+   "example": "Its success shows that public spaces are not luxuries; they are essential for equality, because knowledge should be accessible to everyone, regardless of income."
+  },
+  {
+   "word": "ethical",
+   "phonetic": "/ˈeθɪkl/",
+   "meaning": "adj. 伦理的；道德的",
+   "storyIds": [
+    "story-013"
+   ],
+   "example": "Technology, the student remarked, should serve justice, not replace ethical judgment."
+  },
+  {
+   "word": "etiquette",
+   "phonetic": "/ˈetɪket/",
+   "meaning": "n. 礼仪；礼节",
+   "storyIds": [
+    "story-008"
+   ],
+   "example": "At first, Mei thought the etiquette was unnecessarily strict, but as she tasted the tea, she understood its purpose."
+  },
+  {
+   "word": "evolution",
+   "phonetic": "/ˌiːvəˈluːʃn/",
+   "meaning": "n. 演变；进化",
+   "storyIds": [
+    "story-079"
+   ],
+   "example": "The evolution of English, a language full of immigrant words, is proof enough."
+  },
+  {
+   "word": "examiner",
+   "phonetic": "/ɪɡˈzæmɪnər/",
+   "meaning": "n. 考官；审查员",
+   "storyIds": [
+    "story-061"
+   ],
+   "example": "The next morning, she answered each examiner's question in a concise, thoughtful way."
+  },
+  {
+   "word": "excessive",
+   "phonetic": "/ɪkˈsesɪv/",
+   "meaning": "adj. 过度的；过多的",
+   "storyIds": [
+    "story-027"
+   ],
+   "example": "Excessive sugar intake may disturb metabolism and increase the risk of fatty liver disease."
+  },
+  {
+   "word": "exhibit",
+   "phonetic": "/ɪɡˈzɪbɪt/",
+   "meaning": "n. 展览；展品；v. 展出",
+   "storyIds": [
+    "story-049",
+    "story-099"
+   ],
+   "example": "The exhibit invited people not only to admire beautiful objects but also to ask who truly owns the past."
+  },
+  {
+   "word": "expectation",
+   "phonetic": "/ˌekspekˈteɪʃn/",
+   "meaning": "n. 预期；期望",
+   "storyIds": [
+    "story-072"
+   ],
+   "example": "Researchers explained that expectation alone can change how the brain processes pain, though the effect varies widely among individuals."
+  },
+  {
+   "word": "expel",
+   "phonetic": "/ɪkˈspel/",
+   "meaning": "v. 开除；驱逐",
+   "storyIds": [
+    "story-106"
+   ],
+   "example": "A few classmates had heard a rumor that he had been expelled from his old school, though nobody knew the source."
+  },
+  {
+   "word": "expertise",
+   "phonetic": "/ˌekspɜːrˈtiːz/",
+   "meaning": "n. 专业知识；专长",
+   "storyIds": [
+    "story-086"
+   ],
+   "example": "Liam had no expertise in metalwork, so he asked how the owner knew its age."
+  },
+  {
+   "word": "expire",
+   "phonetic": "/ɪkˈspaɪər/",
+   "meaning": "v. 到期；失效",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "A volunteer explained the rules: all food had to be edible, properly wrapped, and far from its expire date, and dishes containing meat had to refrigerate quickly."
+  },
+  {
+   "word": "exposure",
+   "phonetic": "/ɪkˈspoʊʒər/",
+   "meaning": "n. 暴露；接触",
+   "storyIds": [
+    "story-045",
+    "story-075"
+   ],
+   "example": "The audiologist explained that prolonged exposure to sounds above eighty-five decibels can damage delicate cells in the inner ear, and the loss may be permanent."
+  },
+  {
+   "word": "extinction",
+   "phonetic": "/ɪkˈstɪŋkʃn/",
+   "meaning": "n. 灭绝；消亡",
+   "storyIds": [
+    "story-110"
+   ],
+   "example": "Their work is insurance against drought, disease, and the extinction of traditional crops."
+  },
+  {
+   "word": "fatigue",
+   "phonetic": "/fəˈtiːɡ/",
+   "meaning": "n. 疲劳；劳累",
+   "storyIds": [
+    "story-004"
+   ],
+   "example": "The habit left him with constant fatigue and an alarming insomnia that no coffee could disguise."
+  },
+  {
+   "word": "feedback",
+   "phonetic": "/ˈfiːdbæk/",
+   "meaning": "n. 反馈；反馈意见",
+   "storyIds": [
+    "story-070"
+   ],
+   "example": "Alvarez began asking students for feedback and taking ten minutes each evening to reflect on what to keep and what to change."
+  },
+  {
+   "word": "ferry",
+   "phonetic": "/ˈferi/",
+   "meaning": "n. 渡轮；v. 渡运",
+   "storyIds": [
+    "story-105"
+   ],
+   "example": "The ferry left the harbor under a gray sky, carrying farmers, students, and two nervous tourists."
+  },
+  {
+   "word": "fertile",
+   "phonetic": "/ˈfɜːrtl/",
+   "meaning": "adj. 肥沃的；能生育的",
+   "storyIds": [
+    "story-011"
+   ],
+   "example": "As ash slowly broke down, it returned nutrients to the fertile earth."
+  },
+  {
+   "word": "fertilizer",
+   "phonetic": "/ˈfɜːrtəlaɪzər/",
+   "meaning": "n. 肥料；化肥",
+   "storyIds": [
+    "story-054"
+   ],
+   "example": "No chemical fertilizer was allowed; instead, volunteers used compost and carefully rotated crops to keep the soil healthy."
+  },
+  {
+   "word": "fidelity",
+   "phonetic": "/fɪˈdeləti/",
+   "meaning": "n. 忠实；忠诚",
+   "storyIds": [
+    "story-040"
+   ],
+   "example": "She believed that fidelity to a text did not mean word-for-word copying; it meant preserving the author's rhythm, humor, and cultural nuance."
+  },
+  {
+   "word": "flock",
+   "phonetic": "/flɑːk/",
+   "meaning": "n. 鸟群；一群",
+   "storyIds": [
+    "story-092"
+   ],
+   "example": "Yet artificial lights from tall buildings confuse them, drawing flocks off course and causing deadly collisions."
+  },
+  {
+   "word": "flood",
+   "phonetic": "/flʌd/",
+   "meaning": "v. 淹没；n. 洪水",
+   "storyIds": [
+    "story-103"
+   ],
+   "example": "Each summer, heavy rain flooded the basketball court at a neighborhood school because water poured off the surrounding pavement."
+  },
+  {
+   "word": "flour",
+   "phonetic": "/ˈflaʊər/",
+   "meaning": "n. 面粉",
+   "storyIds": [
+    "story-115"
+   ],
+   "example": "Alison pressed too hard, adding too much flour, and the dough turned stiff."
+  },
+  {
+   "word": "fluent",
+   "phonetic": "/ˈfluːənt/",
+   "meaning": "adj. 流利的；流畅的",
+   "storyIds": [
+    "story-089"
+   ],
+   "example": "The debate has made them more fluent readers, more attentive listeners, and more thoughtful critics."
+  },
+  {
+   "word": "folk",
+   "phonetic": "/foʊk/",
+   "meaning": "adj. 民间的；民俗的；n. 人们",
+   "storyIds": [
+    "story-118"
+   ],
+   "example": "On summer evenings, a brass band plays in the town square and a group of elders performs a folk dance that younger residents have only seen in old photographs."
+  },
+  {
+   "word": "footage",
+   "phonetic": "/ˈfʊtɪdʒ/",
+   "meaning": "n. 视频片段；镜头",
+   "storyIds": [
+    "story-063"
+   ],
+   "example": "The mayor's office published the original footage and urged schools to teach media literacy."
+  },
+  {
+   "word": "footprint",
+   "phonetic": "/ˈfʊtprɪnt/",
+   "meaning": "n. 足迹；影响范围",
+   "storyIds": [
+    "story-074"
+   ],
+   "example": "Beef and imported cheese carried a heavier footprint than local beans and seasonal vegetables."
+  },
+  {
+   "word": "forecast",
+   "phonetic": "/ˈfɔːrkæst/",
+   "meaning": "n. 预报；预测",
+   "storyIds": [
+    "story-095"
+   ],
+   "example": "During a hiking holiday in Scotland, Jonah checked the forecast and decided the light rain would soon pass."
+  },
+  {
+   "word": "forgive",
+   "phonetic": "/fərˈɡɪv/",
+   "meaning": "v. 原谅；宽恕",
+   "storyIds": [
+    "story-035"
+   ],
+   "example": "She chose to forgive Alex because he had told the truth at once."
+  },
+  {
+   "word": "fragile",
+   "phonetic": "/ˈfrædʒl/",
+   "meaning": "adj. 易碎的；脆弱的",
+   "storyIds": [
+    "story-035"
+   ],
+   "example": "The lens cracked, and the camera, fragile with age, could not be repaired."
+  },
+  {
+   "word": "fragrant",
+   "phonetic": "/ˈfreɪɡrənt/",
+   "meaning": "adj. 芳香的；芬芳的",
+   "storyIds": [
+    "story-029"
+   ],
+   "example": "She learned that a humble ingredient such as dried orange peel could fill the whole house with a fragrant reminder of home."
+  },
+  {
+   "word": "fraud",
+   "phonetic": "/frɔːd/",
+   "meaning": "n. 诈骗；欺诈",
+   "storyIds": [
+    "story-093"
+   ],
+   "example": "Technology that imitates voices makes fraud easier, but a calm pause still defeats it."
+  },
+  {
+   "word": "freelance",
+   "phonetic": "/ˈfriːlæns/",
+   "meaning": "adj. 自由职业的；adv. 自由职业地",
+   "storyIds": [
+    "story-090"
+   ],
+   "example": "After three years at an advertising agency, Leo decided to work as a freelance illustrator."
+  },
+  {
+   "word": "garment",
+   "phonetic": "/ˈɡɑːrmənt/",
+   "meaning": "n. 衣服；服装",
+   "storyIds": [
+    "story-069"
+   ],
+   "example": "Each motif on the traditional garment once marked a family's history: the peacock for pride, the river for migration, and the pomegranate for abundance."
+  },
+  {
+   "word": "generation",
+   "phonetic": "/ˌdʒenəˈreɪʃn/",
+   "meaning": "n. 一代人；产生",
+   "storyIds": [
+    "story-118"
+   ],
+   "example": "The festival revived more than a dance; it reminded everyone that a tradition survives when a new generation claims it as a living legacy."
+  },
+  {
+   "word": "generosity",
+   "phonetic": "/ˌdʒenəˈrɑːsəti/",
+   "meaning": "n. 慷慨；宽宏大量",
+   "storyIds": [
+    "story-016",
+    "story-048"
+   ],
+   "example": "The journey tested his endurance, but the farmer's generosity reminded him that human warmth can appear exactly when plans fail."
+  },
+  {
+   "word": "generous",
+   "phonetic": "/ˈdʒenərəs/",
+   "meaning": "adj. 慷慨的；大方的",
+   "storyIds": [
+    "story-066"
+   ],
+   "example": "He found the unfamiliar custom challenging at first, but the warm aroma of soup and the family's generous laughter soon made him feel at home."
+  },
+  {
+   "word": "genuine",
+   "phonetic": "/ˈdʒenjuɪn/",
+   "meaning": "adj. 真诚的；真正的",
+   "storyIds": [
+    "story-005"
+   ],
+   "example": "When she finally reached her original destination, she felt genuine gratitude for the unexpected mistake that had enlarged her journey."
+  },
+  {
+   "word": "germinate",
+   "phonetic": "/ˈdʒɜːrmɪneɪt/",
+   "meaning": "v. 发芽；萌芽",
+   "storyIds": [
+    "story-110"
+   ],
+   "example": "Scientists work in pairs to test whether old seeds still germinate and to refresh supplies, because even frozen seeds eventually age."
+  },
+  {
+   "word": "gesture",
+   "phonetic": "/ˈdʒestʃər/",
+   "meaning": "n. 手势；姿态",
+   "storyIds": [
+    "story-051",
+    "story-108"
+   ],
+   "example": "Iris greeted passersby with a simple gesture and explained that everyone could learn to interpret basic conversations."
+  },
+  {
+   "word": "glacier",
+   "phonetic": "/ˈɡleɪʃər/",
+   "meaning": "n. 冰川",
+   "storyIds": [
+    "story-082"
+   ],
+   "example": "High on a polar glacier, scientists drill deep cylinders of ice that preserve air bubbles from hundreds of thousands of years ago."
+  },
+  {
+   "word": "gracious",
+   "phonetic": "/ˈɡreɪʃəs/",
+   "meaning": "adj. 大度的；和蔼的",
+   "storyIds": [
+    "story-057"
+   ],
+   "example": "When the judges awarded first prize to Tara, Nina tried to be gracious, yet that evening she admitted to herself that jealousy had replaced her joy."
+  },
+  {
+   "word": "gratitude",
+   "phonetic": "/ˈɡrætɪtuːd/",
+   "meaning": "n. 感激；感谢",
+   "storyIds": [
+    "story-005"
+   ],
+   "example": "When she finally reached her original destination, she felt genuine gratitude for the unexpected mistake that had enlarged her journey."
+  },
+  {
+   "word": "grid",
+   "phonetic": "/ɡrɪd/",
+   "meaning": "n. 电网；网格",
+   "storyIds": [
+    "story-117"
+   ],
+   "example": "The local power grid strained as air conditioners hummed all night."
+  },
+  {
+   "word": "grudge",
+   "phonetic": "/ɡrʌdʒ/",
+   "meaning": "n. 怨恨；积怨",
+   "storyIds": [
+    "story-096"
+   ],
+   "example": "Afterward, Maya realized that holding a grudge protected her pride but cost her friendship."
+  },
+  {
+   "word": "habitat",
+   "phonetic": "/ˈhæbɪtæt/",
+   "meaning": "n. 栖息地；生长环境",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "Marine biologists later explained that removing such waste could restore the habitat of nesting turtles."
+  },
+  {
+   "word": "handmade",
+   "phonetic": "/ˌhændˈmeɪd/",
+   "meaning": "adj. 手工制作的",
+   "storyIds": [
+    "story-059"
+   ],
+   "example": "A designer recently visited his workshop and ordered fifty handmade lamps for a boutique hotel."
+  },
+  {
+   "word": "harbor",
+   "phonetic": "/ˈhɑːrbər/",
+   "meaning": "n. 港口；v. 庇护",
+   "storyIds": [
+    "story-105"
+   ],
+   "example": "The ferry left the harbor under a gray sky, carrying farmers, students, and two nervous tourists."
+  },
+  {
+   "word": "harvest",
+   "phonetic": "/ˈhɑːrvɪst/",
+   "meaning": "v. 收获；n. 收成",
+   "storyIds": [
+    "story-054"
+   ],
+   "example": "Last summer, they harvested more than three hundred kilograms of organic vegetables, which were sold at low prices to nearby residents."
+  },
+  {
+   "word": "heritage",
+   "phonetic": "/ˈherɪtɪdʒ/",
+   "meaning": "n. 遗产；传统",
+   "storyIds": [
+    "story-008"
+   ],
+   "example": "On a rainy afternoon in London, Mei visited a small museum that celebrated the heritage of tea."
+  },
+  {
+   "word": "hesitate",
+   "phonetic": "/ˈhezɪteɪt/",
+   "meaning": "v. 犹豫；踌躇",
+   "storyIds": [
+    "story-096"
+   ],
+   "example": "Maya hesitated, then met her by the river."
+  },
+  {
+   "word": "hierarchy",
+   "phonetic": "/ˈhaɪərɑːrki/",
+   "meaning": "n. 等级制度；层级",
+   "storyIds": [
+    "story-120"
+   ],
+   "example": "She hesitated to speak, imagining that the company's hierarchy would silence a junior's opinion."
+  },
+  {
+   "word": "horizon",
+   "phonetic": "/həˈraɪzn/",
+   "meaning": "n. 地平线；眼界",
+   "storyIds": [
+    "story-046",
+    "story-105"
+   ],
+   "example": "The vast white plain stretched to the horizon without a single tree or building."
+  },
+  {
+   "word": "hospitality",
+   "phonetic": "/ˌhɑːspɪˈtæləti/",
+   "meaning": "n. 好客；殷勤款待",
+   "storyIds": [
+    "story-016"
+   ],
+   "example": "The farmer's hospitality reminded Omar that kindness does not depend on language."
+  },
+  {
+   "word": "humble",
+   "phonetic": "/ˈhʌmbl/",
+   "meaning": "adj. 卑微的；谦逊的",
+   "storyIds": [
+    "story-041",
+    "story-098"
+   ],
+   "example": "When she applied for a scholarship, she feared her humble background would make her seem unprepared."
+  },
+  {
+   "word": "humidity",
+   "phonetic": "/hjuːˈmɪdəti/",
+   "meaning": "n. 湿度",
+   "storyIds": [
+    "story-117"
+   ],
+   "example": "A neighborhood group used a simple thermometer and humidity readings to map streets where concrete held the heat and few trees offered shade."
+  },
+  {
+   "word": "humiliate",
+   "phonetic": "/hjuːˈmɪlieɪt/",
+   "meaning": "v. 使蒙羞；羞辱",
+   "storyIds": [
+    "story-077"
+   ],
+   "example": "The loss humiliated Marcus, and for days he avoided the chess room."
+  },
+  {
+   "word": "humility",
+   "phonetic": "/hjuːˈmɪləti/",
+   "meaning": "n. 谦逊；谦虚",
+   "storyIds": [
+    "story-006"
+   ],
+   "example": "Their decision to reconcile taught them that honesty can heal wounds that silence only deepens, and that true friendship requires humility."
+  },
+  {
+   "word": "hygiene",
+   "phonetic": "/ˈhaɪdʒiːn/",
+   "meaning": "n. 卫生；卫生学",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "Its success rested on trust, careful hygiene, and the quiet belief that a portion of abundance belongs to everyone."
+  },
+  {
+   "word": "hypertension",
+   "phonetic": "/ˌhaɪpərˈtenʃn/",
+   "meaning": "n. 高血压；过度紧张",
+   "storyIds": [
+    "story-094"
+   ],
+   "example": "Wu was surprised to hear that his blood pressure had crept upward, a sign of hypertension."
+  },
+  {
+   "word": "hypothesis",
+   "phonetic": "/haɪˈpɑːθəsɪs/",
+   "meaning": "n. 假说；假设",
+   "storyIds": [
+    "story-032"
+   ],
+   "example": "Their teacher explained that sleep helps the brain consolidate new information, although the result was only a modest piece of evidence for her hypothesis."
+  },
+  {
+   "word": "idiom",
+   "phonetic": "/ˈɪdiəm/",
+   "meaning": "n. 习语；成语",
+   "storyIds": [
+    "story-089"
+   ],
+   "example": "She also reminds students that an idiom in one language rarely has an exact equivalent in another, so a translation always involves choices."
+  },
+  {
+   "word": "illuminate",
+   "phonetic": "/ɪˈluːmɪneɪt/",
+   "meaning": "v. 照亮；阐明",
+   "storyIds": [
+    "story-097"
+   ],
+   "example": "Within a month, new lamps illuminated the passage, and thefts declined."
+  },
+  {
+   "word": "imitation",
+   "phonetic": "/ˌɪmɪˈteɪʃn/",
+   "meaning": "n. 仿制品；模仿",
+   "storyIds": [
+    "story-059"
+   ],
+   "example": "Tourists often buy cheap imitations from nearby stalls, yet he refuses to abandon his trade."
+  },
+  {
+   "word": "immune",
+   "phonetic": "/ɪˈmjuːn/",
+   "meaning": "adj. 免疫的；不受影响的",
+   "storyIds": [
+    "story-065"
+   ],
+   "example": "His doctor warned that social isolation could harm his health as much as smoking, raising the risk of depression and weakening his immune system."
+  },
+  {
+   "word": "impair",
+   "phonetic": "/ɪmˈper/",
+   "meaning": "v. 损害；削弱",
+   "storyIds": [
+    "story-045"
+   ],
+   "example": "A hearing test showed that his ability to hear high frequencies had been impaired."
+  },
+  {
+   "word": "implement",
+   "phonetic": "/ˈɪmplɪment/",
+   "meaning": "v. 实施；执行",
+   "storyIds": [
+    "story-120"
+   ],
+   "example": "After a thoughtful debate, the team reached a consensus and agreed to implement a trial of her idea."
+  },
+  {
+   "word": "improvise",
+   "phonetic": "/ˈɪmprəvaɪz/",
+   "meaning": "v. 即兴演奏；临时创作",
+   "storyIds": [
+    "story-010"
+   ],
+   "example": "She dropped a coin into his case and whispered, \"Thank you.\" The young man smiled and began to improvise a gentler tune just for her."
+  },
+  {
+   "word": "inclusive",
+   "phonetic": "/ɪnˈkluːsɪv/",
+   "meaning": "adj. 包容的；包括一切的",
+   "storyIds": [
+    "story-017"
+   ],
+   "example": "They also made the discussion inclusive by translating key terms and inviting questions in two languages."
+  },
+  {
+   "word": "independence",
+   "phonetic": "/ˌɪndɪˈpendəns/",
+   "meaning": "n. 独立；自主",
+   "storyIds": [
+    "story-073"
+   ],
+   "example": "The device cannot restore sight, but it can enhance independence during daily tasks such as shopping or crossing a street."
+  },
+  {
+   "word": "indifferent",
+   "phonetic": "/ɪnˈdɪfrənt/",
+   "meaning": "adj. 漠不关心的；冷淡的",
+   "storyIds": [
+    "story-010"
+   ],
+   "example": "Every morning, commuters hurried through the subway station, indifferent to the young violinist near the ticket gate."
+  },
+  {
+   "word": "indigenous",
+   "phonetic": "/ɪnˈdɪdʒənəs/",
+   "meaning": "adj. 本土的；土生土长的",
+   "storyIds": [
+    "story-014"
+   ],
+   "example": "In a remote valley, an elderly woman was one of the last speakers of an indigenous language."
+  },
+  {
+   "word": "infrastructure",
+   "phonetic": "/ˈɪnfrəstrʌktʃər/",
+   "meaning": "n. 基础设施",
+   "storyIds": [
+    "story-026",
+    "story-107"
+   ],
+   "example": "The council eventually agreed that reliable transport was essential infrastructure, not a luxury."
+  },
+  {
+   "word": "ingredient",
+   "phonetic": "/ɪnˈɡriːdiənt/",
+   "meaning": "n. 原料；成分",
+   "storyIds": [
+    "story-029"
+   ],
+   "example": "She learned that a humble ingredient such as dried orange peel could fill the whole house with a fragrant reminder of home."
+  },
+  {
+   "word": "inherit",
+   "phonetic": "/ɪnˈherɪt/",
+   "meaning": "v. 继承；遗传",
+   "storyIds": [
+    "story-039"
+   ],
+   "example": "At that moment, he understood: he was not merely learning skills but helping a community inherit its memory."
+  },
+  {
+   "word": "inhibit",
+   "phonetic": "/ɪnˈhɪbɪt/",
+   "meaning": "v. 抑制；阻止",
+   "storyIds": [
+    "story-042"
+   ],
+   "example": "She began to isolate the substance responsible and found that it could inhibit the growth of many dangerous bacteria."
+  },
+  {
+   "word": "initiative",
+   "phonetic": "/ɪˈnɪʃətɪv/",
+   "meaning": "n. 倡议；主动性",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "The initiative did more than clean a beach; it convinced the town that small, consistent efforts can protect the environment."
+  },
+  {
+   "word": "injury",
+   "phonetic": "/ˈɪndʒəri/",
+   "meaning": "n. 损伤；伤害",
+   "storyIds": [
+    "story-037"
+   ],
+   "example": "A sports doctor used an ultrasound to diagnose the injury as an inflamed tendon."
+  },
+  {
+   "word": "insomnia",
+   "phonetic": "/ɪnˈsɑːmniə/",
+   "meaning": "n. 失眠（症）",
+   "storyIds": [
+    "story-004"
+   ],
+   "example": "The habit left him with constant fatigue and an alarming insomnia that no coffee could disguise."
+  },
+  {
+   "word": "instinct",
+   "phonetic": "/ˈɪnstɪŋkt/",
+   "meaning": "n. 本能；直觉",
+   "storyIds": [
+    "story-092"
+   ],
+   "example": "On clear autumn nights, millions of birds travel south, using stars, landmarks, the earth's magnetic field, and instinct for navigation."
+  },
+  {
+   "word": "integrity",
+   "phonetic": "/ɪnˈteɡrəti/",
+   "meaning": "n. 诚信；正直",
+   "storyIds": [
+    "story-021",
+    "story-109"
+   ],
+   "example": "A tempting shortcut was to copy passages from an online article, but he knew that to plagiarize would violate academic integrity."
+  },
+  {
+   "word": "interaction",
+   "phonetic": "/ˌɪntərˈækʃn/",
+   "meaning": "n. 互动；相互作用",
+   "storyIds": [
+    "story-083"
+   ],
+   "example": "Care workers insist that technology must not replace human interaction, and that cameras and sensors should never threaten residents' privacy or autonomy."
+  },
+  {
+   "word": "internship",
+   "phonetic": "/ˈɪntɜːrnʃɪp/",
+   "meaning": "n. 实习；实习期",
+   "storyIds": [
+    "story-009"
+   ],
+   "example": "During her summer internship at an architecture firm, Hannah was asked to design a community library."
+  },
+  {
+   "word": "interpret",
+   "phonetic": "/ɪnˈtɜːrprət/",
+   "meaning": "v. 口译；解释",
+   "storyIds": [
+    "story-051"
+   ],
+   "example": "Iris greeted passersby with a simple gesture and explained that everyone could learn to interpret basic conversations."
+  },
+  {
+   "word": "interpretation",
+   "phonetic": "/ɪnˌtɜːrprəˈteɪʃn/",
+   "meaning": "n. 解释；阐释",
+   "storyIds": [
+    "story-040"
+   ],
+   "example": "When a young writer asked how to enter the profession, Claire advised him to read widely, listen closely, and accept that every translation is a careful interpretation."
+  },
+  {
+   "word": "intimidate",
+   "phonetic": "/ɪnˈtɪmɪdeɪt/",
+   "meaning": "v. 使畏惧；恐吓",
+   "storyIds": [
+    "story-111"
+   ],
+   "example": "During her first semester, Priya was too intimidated to visit her professor's office hours."
+  },
+  {
+   "word": "intricate",
+   "phonetic": "/ˈɪntrɪkət/",
+   "meaning": "adj. 错综复杂的；精细的",
+   "storyIds": [
+    "story-002"
+   ],
+   "example": "Most people would have thrown it away, but Leo admired its intricate dials and sturdy wooden casing."
+  },
+  {
+   "word": "investigate",
+   "phonetic": "/ɪnˈvestɪɡeɪt/",
+   "meaning": "v. 调查；研究",
+   "storyIds": [
+    "story-109"
+   ],
+   "example": "A month later, when a larger mistake surfaced elsewhere, the manager trusted Jenna to investigate it."
+  },
+  {
+   "word": "investor",
+   "phonetic": "/ɪnˈvestər/",
+   "meaning": "n. 投资者；投资人",
+   "storyIds": [
+    "story-050"
+   ],
+   "example": "The first year brought steady profit, so he accepted money from an eager investor and opened three new kitchens at once."
+  },
+  {
+   "word": "invisible",
+   "phonetic": "/ɪnˈvɪzəbl/",
+   "meaning": "adj. 看不见的；无形的",
+   "storyIds": [
+    "story-026"
+   ],
+   "example": "Their reports revealed how much the city depended on these invisible workers, whose night shifts kept hospitals and shops running."
+  },
+  {
+   "word": "irrigation",
+   "phonetic": "/ˌɪrɪˈɡeɪʃn/",
+   "meaning": "n. 灌溉",
+   "storyIds": [
+    "story-018"
+   ],
+   "example": "Farmers agreed to adopt drip irrigation, which delivers moisture directly to roots and wastes far less."
+  },
+  {
+   "word": "irritate",
+   "phonetic": "/ˈɪrɪteɪt/",
+   "meaning": "v. 使恼怒；刺激",
+   "storyIds": [
+    "story-071"
+   ],
+   "example": "Each person described which habits irritate them most and what they needed to study well."
+  },
+  {
+   "word": "isolate",
+   "phonetic": "/ˈaɪsəleɪt/",
+   "meaning": "v. 分离；隔离",
+   "storyIds": [
+    "story-042",
+    "story-116"
+   ],
+   "example": "She began to isolate the substance responsible and found that it could inhibit the growth of many dangerous bacteria."
+  },
+  {
+   "word": "isolation",
+   "phonetic": "/ˌaɪsəˈleɪʃn/",
+   "meaning": "n. 隔绝；孤立",
+   "storyIds": [
+    "story-065"
+   ],
+   "example": "His doctor warned that social isolation could harm his health as much as smoking, raising the risk of depression and weakening his immune system."
+  },
+  {
+   "word": "itinerary",
+   "phonetic": "/aɪˈtɪnəreri/",
+   "meaning": "n. 行程；旅行计划",
+   "storyIds": [
+    "story-005"
+   ],
+   "example": "Elena had planned every detail of her trip to a mountain village, from the itinerary to the restaurant reservations."
+  },
+  {
+   "word": "jealousy",
+   "phonetic": "/ˈdʒeləsi/",
+   "meaning": "n. 嫉妒；妒忌",
+   "storyIds": [
+    "story-057"
+   ],
+   "example": "When the judges awarded first prize to Tara, Nina tried to be gracious, yet that evening she admitted to herself that jealousy had replaced her joy."
+  },
+  {
+   "word": "knead",
+   "phonetic": "/niːd/",
+   "meaning": "v. 揉；捏",
+   "storyIds": [
+    "story-115"
+   ],
+   "example": "The first task was to knead dough until it became smooth and elastic."
+  },
+  {
+   "word": "label",
+   "phonetic": "/ˈleɪbl/",
+   "meaning": "n. 标签；v. 贴标签",
+   "storyIds": [
+    "story-094"
+   ],
+   "example": "A dietitian asked him to keep a food journal for a week and read the labels on everything he bought."
+  },
+  {
+   "word": "lane",
+   "phonetic": "/leɪn/",
+   "meaning": "n. 车道；小巷",
+   "storyIds": [
+    "story-107"
+   ],
+   "example": "Last year, the city painted a protected bicycle lane along Main Street."
+  },
+  {
+   "word": "legacy",
+   "phonetic": "/ˈleɡəsi/",
+   "meaning": "n. 遗产；遗留之物",
+   "storyIds": [
+    "story-118"
+   ],
+   "example": "The festival revived more than a dance; it reminded everyone that a tradition survives when a new generation claims it as a living legacy."
+  },
+  {
+   "word": "legend",
+   "phonetic": "/ˈledʒənd/",
+   "meaning": "n. 传说；传奇人物",
+   "storyIds": [
+    "story-028"
+   ],
+   "example": "A group of students turned the wait into a song contest, and an old storyteller shared legends about the mountain."
+  },
+  {
+   "word": "license",
+   "phonetic": "/ˈlaɪsns/",
+   "meaning": "n. 执照；许可证",
+   "storyIds": [
+    "story-078"
+   ],
+   "example": "Most had no formal license and could not afford rent in the new shopping center."
+  },
+  {
+   "word": "linguist",
+   "phonetic": "/ˈlɪŋɡwɪst/",
+   "meaning": "n. 语言学家",
+   "storyIds": [
+    "story-014"
+   ],
+   "example": "A young linguist arrived with a recorder and asked permission to document her songs and stories."
+  },
+  {
+   "word": "literacy",
+   "phonetic": "/ˈlɪtərəsi/",
+   "meaning": "n. 读写能力；扫盲",
+   "storyIds": [
+    "story-012"
+   ],
+   "example": "The new project offers literacy classes for adults and a quiet corner for job seekers."
+  },
+  {
+   "word": "literary",
+   "phonetic": "/ˈlɪtəreri/",
+   "meaning": "adj. 文学的；文学性的",
+   "storyIds": [
+    "story-040"
+   ],
+   "example": "Claire worked as a literary translator, turning novels from Spanish into English."
+  },
+  {
+   "word": "livelihood",
+   "phonetic": "/ˈlaɪvlihʊd/",
+   "meaning": "n. 生计；谋生手段",
+   "storyIds": [
+    "story-078"
+   ],
+   "example": "The vendors gained a secure livelihood, and the city learned that modernization does not have to erase the people who make a place lively."
+  },
+  {
+   "word": "livestock",
+   "phonetic": "/ˈlaɪvstɑːk/",
+   "meaning": "n. 家畜；牲畜",
+   "storyIds": [
+    "story-064"
+   ],
+   "example": "Unlike a predator, the beaver would not threaten their sheep, but it might flood fields or damage trees used as livestock shelter."
+  },
+  {
+   "word": "longevity",
+   "phonetic": "/lɔːnˈdʒevəti/",
+   "meaning": "n. 长寿；持久",
+   "storyIds": [
+    "story-065"
+   ],
+   "example": "Researchers who study longevity have found that strong relationships are one of the most reliable predictors of a long life."
+  },
+  {
+   "word": "loyalty",
+   "phonetic": "/ˈlɔɪəlti/",
+   "meaning": "n. 忠诚；忠心",
+   "storyIds": [
+    "story-047"
+   ],
+   "example": "Maya chose to give her another chance, but she also learned to confide only after she was sure of someone's loyalty."
+  },
+  {
+   "word": "maintenance",
+   "phonetic": "/ˈmeɪntənəns/",
+   "meaning": "n. 维护；保养",
+   "storyIds": [
+    "story-097"
+   ],
+   "example": "The council replied that maintenance budgets were tight."
+  },
+  {
+   "word": "malice",
+   "phonetic": "/ˈmælɪs/",
+   "meaning": "n. 恶意；怨恨",
+   "storyIds": [
+    "story-096"
+   ],
+   "example": "Maya had shared a secret, and Nora had repeated it, not out of malice but because she assumed it was already public."
+  },
+  {
+   "word": "management",
+   "phonetic": "/ˈmænɪdʒmənt/",
+   "meaning": "n. 管理；管理层",
+   "storyIds": [
+    "story-100"
+   ],
+   "example": "For months, Priya pursued a promotion to management because she assumed that was the only way to advance."
+  },
+  {
+   "word": "manipulate",
+   "phonetic": "/məˈnɪpjuleɪt/",
+   "meaning": "v. 操纵；篡改",
+   "storyIds": [
+    "story-063"
+   ],
+   "example": "Experts later confirmed that the clip had been manipulated using artificial intelligence."
+  },
+  {
+   "word": "manual",
+   "phonetic": "/ˈmænjuəl/",
+   "meaning": "adj. 手工的；手动的",
+   "storyIds": [
+    "story-043"
+   ],
+   "example": "Technology should support care, not replace it; if we overlook simple manual checks, even clever machines can quietly fail."
+  },
+  {
+   "word": "marine",
+   "phonetic": "/məˈriːn/",
+   "meaning": "adj. 海洋的；海生的",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "Marine biologists later explained that removing such waste could restore the habitat of nesting turtles."
+  },
+  {
+   "word": "meadow",
+   "phonetic": "/ˈmedoʊ/",
+   "meaning": "n. 草地；草甸",
+   "storyIds": [
+    "story-024"
+   ],
+   "example": "Along an old railway line, volunteers planted native wildflowers to create a narrow meadow through the city."
+  },
+  {
+   "word": "medium",
+   "phonetic": "/ˈmiːdiəm/",
+   "meaning": "n. 媒介；方法",
+   "storyIds": [
+    "story-053"
+   ],
+   "example": "Her results suggested that the medium mattered less than whether readers paused to take notes and reflect."
+  },
+  {
+   "word": "melody",
+   "phonetic": "/ˈmelədi/",
+   "meaning": "n. 旋律；曲调",
+   "storyIds": [
+    "story-010"
+   ],
+   "example": "Few stopped to listen as his melody floated above the noise."
+  },
+  {
+   "word": "mentor",
+   "phonetic": "/ˈmentɔːr/",
+   "meaning": "n. 导师；良师",
+   "storyIds": [
+    "story-100"
+   ],
+   "example": "Her mentor, a senior engineer, asked a simple question: What do you want your days to look like?"
+  },
+  {
+   "word": "merchant",
+   "phonetic": "/ˈmɜːrtʃənt/",
+   "meaning": "n. 商人；批发商",
+   "storyIds": [
+    "story-038"
+   ],
+   "example": "A spice merchant explained how prices changed depending on whether a customer paid in coins, paper notes, or fresh vegetables."
+  },
+  {
+   "word": "merit",
+   "phonetic": "/ˈmerɪt/",
+   "meaning": "n. 优点；功绩；价值",
+   "storyIds": [
+    "story-041"
+   ],
+   "example": "The judges were impressed by her honesty and her merit rather than by polished speeches."
+  },
+  {
+   "word": "mesh",
+   "phonetic": "/meʃ/",
+   "meaning": "n. 网；网状物",
+   "storyIds": [
+    "story-034"
+   ],
+   "example": "On a dry hillside where rain rarely fell, farmers hung large sheets of mesh between wooden poles."
+  },
+  {
+   "word": "metabolism",
+   "phonetic": "/məˈtæbəlɪzəm/",
+   "meaning": "n. 新陈代谢",
+   "storyIds": [
+    "story-027"
+   ],
+   "example": "Excessive sugar intake may disturb metabolism and increase the risk of fatty liver disease."
+  },
+  {
+   "word": "meticulous",
+   "phonetic": "/məˈtɪkjələs/",
+   "meaning": "adj. 一丝不苟的；细致的",
+   "storyIds": [
+    "story-007"
+   ],
+   "example": "Later, Priya became meticulous about labeling every bottle and recording each step."
+  },
+  {
+   "word": "migrate",
+   "phonetic": "/ˈmaɪɡreɪt/",
+   "meaning": "v. 迁徙；移居",
+   "storyIds": [
+    "story-052"
+   ],
+   "example": "The data revealed a clear pattern: many birds were beginning to migrate later each year, and some species had shifted their routes north."
+  },
+  {
+   "word": "misinformation",
+   "phonetic": "/ˌmɪsɪnfərˈmeɪʃn/",
+   "meaning": "n. 虚假信息；错误信息",
+   "storyIds": [
+    "story-063"
+   ],
+   "example": "Such misinformation travels faster than corrections, and even experienced viewers can struggle to discern what is real."
+  },
+  {
+   "word": "misunderstanding",
+   "phonetic": "/ˌmɪsʌndərˈstændɪŋ/",
+   "meaning": "n. 误会；误解",
+   "storyIds": [
+    "story-096"
+   ],
+   "example": "Maya and Nora had been close since primary school, until a small misunderstanding turned into a long silence."
+  },
+  {
+   "word": "moderate",
+   "phonetic": "/ˈmɑːdərət/",
+   "meaning": "adj. 适度的；温和的",
+   "storyIds": [
+    "story-094"
+   ],
+   "example": "The dietitian recommended a gradual reduction, more fresh vegetables, and moderate use of seasoning."
+  },
+  {
+   "word": "moderation",
+   "phonetic": "/ˌmɑːdəˈreɪʃn/",
+   "meaning": "n. 适度；节制",
+   "storyIds": [
+    "story-027"
+   ],
+   "example": "Instead, he advised her to choose water or unsweetened tea and to enjoy dessert in moderation."
+  },
+  {
+   "word": "moisture",
+   "phonetic": "/ˈmɔɪstʃər/",
+   "meaning": "n. 水分；湿气",
+   "storyIds": [
+    "story-034"
+   ],
+   "example": "The mesh caught the moisture carried by cool fog drifting in from the sea, and droplets slid into a trough below."
+  },
+  {
+   "word": "mold",
+   "phonetic": "/moʊld/",
+   "meaning": "n. 霉菌；模具",
+   "storyIds": [
+    "story-042"
+   ],
+   "example": "When biologist Nora returned from a short holiday, she found a strange mold growing in one of her culture dishes."
+  },
+  {
+   "word": "monitor",
+   "phonetic": "/ˈmɑːnɪtər/",
+   "meaning": "v. 监测；监控；n. 显示器",
+   "storyIds": [
+    "story-043"
+   ],
+   "example": "Sensors monitored the soil and released water whenever moisture fell below a set threshold."
+  },
+  {
+   "word": "motif",
+   "phonetic": "/moʊˈtiːf/",
+   "meaning": "n. 纹样；主题",
+   "storyIds": [
+    "story-069"
+   ],
+   "example": "Each motif on the traditional garment once marked a family's history: the peacock for pride, the river for migration, and the pomegranate for abundance."
+  },
+  {
+   "word": "motivate",
+   "phonetic": "/ˈmoʊtɪveɪt/",
+   "meaning": "v. 激励；激发",
+   "storyIds": [
+    "story-030"
+   ],
+   "example": "He learned to delegate tasks according to people's strengths and to motivate them with clear goals rather than fear."
+  },
+  {
+   "word": "motivation",
+   "phonetic": "/ˌmoʊtɪˈveɪʃn/",
+   "meaning": "n. 动力；积极性",
+   "storyIds": [
+    "story-081"
+   ],
+   "example": "Still, working at a steady pace kept their motivation high."
+  },
+  {
+   "word": "municipal",
+   "phonetic": "/mjuːˈnɪsɪpl/",
+   "meaning": "adj. 市政的；地方政府的",
+   "storyIds": [
+    "story-097"
+   ],
+   "example": "They asked the municipal government to install brighter lamps, repair broken railings, trim the bushes that might hide thieves, and thereby deter crime."
+  },
+  {
+   "word": "mutual",
+   "phonetic": "/ˈmjuːtʃuəl/",
+   "meaning": "adj. 相互的；共同的",
+   "storyIds": [
+    "story-006",
+    "story-116"
+   ],
+   "example": "They agreed that mutual respect mattered more than any trophy."
+  },
+  {
+   "word": "myth",
+   "phonetic": "/mɪθ/",
+   "meaning": "n. 迷思；神话",
+   "storyIds": [
+    "story-104"
+   ],
+   "example": "Dev wrote a short article, explained the evidence in plain language, and corrected three myths that had spread through social media."
+  },
+  {
+   "word": "narrative",
+   "phonetic": "/ˈnærətɪv/",
+   "meaning": "n. 故事；叙述",
+   "storyIds": [
+    "story-119"
+   ],
+   "example": "Aisha had discovered that a clear visual narrative can cross languages, and that silence can be the loudest part of a story."
+  },
+  {
+   "word": "native",
+   "phonetic": "/ˈneɪtɪv/",
+   "meaning": "adj. 本土的；本地的",
+   "storyIds": [
+    "story-103"
+   ],
+   "example": "Students dug a shallow basin at the edge of the yard, filled it with sandy soil, and planted native grasses and flowers."
+  },
+  {
+   "word": "navigate",
+   "phonetic": "/ˈnævɪɡeɪt/",
+   "meaning": "v. 导航；航行",
+   "storyIds": [
+    "story-033"
+   ],
+   "example": "Its sensors could detect an obstacle and navigate around it, but the machine had never met a flock of ducks."
+  },
+  {
+   "word": "navigation",
+   "phonetic": "/ˌnævɪˈɡeɪʃn/",
+   "meaning": "n. 导航；航行",
+   "storyIds": [
+    "story-092"
+   ],
+   "example": "On clear autumn nights, millions of birds travel south, using stars, landmarks, the earth's magnetic field, and instinct for navigation."
+  },
+  {
+   "word": "negotiate",
+   "phonetic": "/nɪˈɡoʊʃieɪt/",
+   "meaning": "v. 协商；谈判",
+   "storyIds": [
+    "story-071"
+   ],
+   "example": "They learned that living together requires roommates to negotiate rather than silently resent each other."
+  },
+  {
+   "word": "nocturnal",
+   "phonetic": "/nɑːkˈtɜːrnl/",
+   "meaning": "adj. 夜间的；夜行性的",
+   "storyIds": [
+    "story-092"
+   ],
+   "example": "Many species are nocturnal, flying high above cities while most people sleep."
+  },
+  {
+   "word": "notification",
+   "phonetic": "/ˌnoʊtɪfɪˈkeɪʃn/",
+   "meaning": "n. 通知；通告",
+   "storyIds": [
+    "story-112"
+   ],
+   "example": "She told friends she was taking a break and deleted the apps that kept sending notification after notification."
+  },
+  {
+   "word": "novice",
+   "phonetic": "/ˈnɑːvɪs/",
+   "meaning": "n. 新手；初学者",
+   "storyIds": [
+    "story-070"
+   ],
+   "example": "Alvarez felt like a novice all over again, even though she had worked in publishing for a decade."
+  },
+  {
+   "word": "nuance",
+   "phonetic": "/ˈnuːɑːns/",
+   "meaning": "n. 细微差别",
+   "storyIds": [
+    "story-040"
+   ],
+   "example": "She believed that fidelity to a text did not mean word-for-word copying; it meant preserving the author's rhythm, humor, and cultural nuance."
+  },
+  {
+   "word": "nutrient",
+   "phonetic": "/ˈnuːtriənt/",
+   "meaning": "n. 营养物；养分",
+   "storyIds": [
+    "story-011"
+   ],
+   "example": "As ash slowly broke down, it returned nutrients to the fertile earth."
+  },
+  {
+   "word": "nutrition",
+   "phonetic": "/nuˈtrɪʃn/",
+   "meaning": "n. 营养；营养学",
+   "storyIds": [
+    "story-027"
+   ],
+   "example": "Chen showed her the nutrition label, explaining that a single bottle could contain more sugar than her body needed for an entire day."
+  },
+  {
+   "word": "obesity",
+   "phonetic": "/oʊˈbiːsəti/",
+   "meaning": "n. 肥胖（症）",
+   "storyIds": [
+    "story-088"
+   ],
+   "example": "Doctors had warned that childhood obesity was rising, in part because children walked so little."
+  },
+  {
+   "word": "obscure",
+   "phonetic": "/əbˈskjʊr/",
+   "meaning": "v. 遮蔽；使模糊",
+   "storyIds": [
+    "story-022"
+   ],
+   "example": "In the city center, artificial light can obscure all but the brightest objects, so the students compared their notes with those of a village school."
+  },
+  {
+   "word": "obsolete",
+   "phonetic": "/ˌɑːbsəˈliːt/",
+   "meaning": "adj. 过时的；淘汰的",
+   "storyIds": [
+    "story-002"
+   ],
+   "example": "While cleaning the attic, Leo found his grandfather's obsolete radio buried under dusty magazines."
+  },
+  {
+   "word": "obstacle",
+   "phonetic": "/ˈɑːbstəkl/",
+   "meaning": "n. 障碍；阻碍",
+   "storyIds": [
+    "story-033"
+   ],
+   "example": "Its sensors could detect an obstacle and navigate around it, but the machine had never met a flock of ducks."
+  },
+  {
+   "word": "offline",
+   "phonetic": "/ˌɔːfˈlaɪn/",
+   "meaning": "adj. 离线的；adv. 离线地",
+   "storyIds": [
+    "story-102"
+   ],
+   "example": "The app worked offline and produced a phrase that seemed clear, so he repeated it to a shopkeeper."
+  },
+  {
+   "word": "offset",
+   "phonetic": "/ˌɔːfˈset/",
+   "meaning": "v. 抵消；弥补",
+   "storyIds": [
+    "story-074"
+   ],
+   "example": "The company also promised to offset part of its delivery emissions by planting trees."
+  },
+  {
+   "word": "opponent",
+   "phonetic": "/əˈpoʊnənt/",
+   "meaning": "n. 对手；反对者",
+   "storyIds": [
+    "story-116"
+   ],
+   "example": "Friendship does not always begin with conversation; sometimes it begins with an opponent across a board."
+  },
+  {
+   "word": "ordeal",
+   "phonetic": "/ɔːrˈdiːl/",
+   "meaning": "n. 煎熬；严峻考验",
+   "storyIds": [
+    "story-056"
+   ],
+   "example": "She later wrote to the embassy, thanking the staff for guiding her through the ordeal."
+  },
+  {
+   "word": "organic",
+   "phonetic": "/ɔːrˈɡænɪk/",
+   "meaning": "adj. 有机的；有机物的",
+   "storyIds": [
+    "story-054"
+   ],
+   "example": "Last summer, they harvested more than three hundred kilograms of organic vegetables, which were sold at low prices to nearby residents."
+  },
+  {
+   "word": "organism",
+   "phonetic": "/ˈɔːrɡənɪzəm/",
+   "meaning": "n. 生物；有机体",
+   "storyIds": [
+    "story-062"
+   ],
+   "example": "At a depth of thousands of meters beneath the ocean surface, where sunlight never reaches, scientists discovered a colony of strange organisms around a volcanic vent."
+  },
+  {
+   "word": "origin",
+   "phonetic": "/ˈɔːrɪdʒɪn/",
+   "meaning": "n. 起源；出身",
+   "storyIds": [
+    "story-079"
+   ],
+   "example": "Many English words have surprising origins."
+  },
+  {
+   "word": "outbreak",
+   "phonetic": "/ˈaʊtbreɪk/",
+   "meaning": "n. 爆发；疫情",
+   "storyIds": [
+    "story-104"
+   ],
+   "example": "The clinic was also tracking an early outbreak in nearby schools."
+  },
+  {
+   "word": "outcome",
+   "phonetic": "/ˈaʊtkʌm/",
+   "meaning": "n. 结果；成果",
+   "storyIds": [
+    "story-085"
+   ],
+   "example": "The experience taught her that patients are partners in their own care: asking careful questions and seeking another opinion can sometimes lead to a better outcome, and even avoid unnecessary surgery."
+  },
+  {
+   "word": "overgraze",
+   "phonetic": "/ˌoʊvərˈɡreɪz/",
+   "meaning": "v. 过度放牧；过度啃食",
+   "storyIds": [
+    "story-113"
+   ],
+   "example": "Their numbers rose, and they overgrazed young trees along the streams."
+  },
+  {
+   "word": "overlook",
+   "phonetic": "/ˌoʊvərˈlʊk/",
+   "meaning": "v. 忽视；俯瞰",
+   "storyIds": [
+    "story-043"
+   ],
+   "example": "Technology should support care, not replace it; if we overlook simple manual checks, even clever machines can quietly fail."
+  },
+  {
+   "word": "overtime",
+   "phonetic": "/ˈoʊvərtaɪm/",
+   "meaning": "n. 加班；加班时间",
+   "storyIds": [
+    "story-080"
+   ],
+   "example": "After six months at her first office job, Priya realized she was answering emails at midnight and doing unpaid overtime most weekends."
+  },
+  {
+   "word": "oxygen",
+   "phonetic": "/ˈɑːksɪdʒən/",
+   "meaning": "n. 氧；氧气",
+   "storyIds": [
+    "story-084"
+   ],
+   "example": "Slowly, oxygen levels rose and insects returned."
+  },
+  {
+   "word": "pace",
+   "phonetic": "/peɪs/",
+   "meaning": "n. 节奏；步伐",
+   "storyIds": [
+    "story-081"
+   ],
+   "example": "Still, working at a steady pace kept their motivation high."
+  },
+  {
+   "word": "paraphrase",
+   "phonetic": "/ˈpærəfreɪz/",
+   "meaning": "v. 转述；意译",
+   "storyIds": [
+    "story-021"
+   ],
+   "example": "Instead, he chose to paraphrase each source carefully and add his own analysis."
+  },
+  {
+   "word": "parcel",
+   "phonetic": "/ˈpɑːrsl/",
+   "meaning": "n. 包裹；v. 分装",
+   "storyIds": [
+    "story-120"
+   ],
+   "example": "She showed that stronger packaging would cost one extra yuan per parcel but save far more in replacements."
+  },
+  {
+   "word": "participant",
+   "phonetic": "/pɑːrˈtɪsɪpənt/",
+   "meaning": "n. 参与者；参加者",
+   "storyIds": [
+    "story-032"
+   ],
+   "example": "Each participant memorized a list of twenty words in the afternoon."
+  },
+  {
+   "word": "participate",
+   "phonetic": "/pɑːrˈtɪsɪpeɪt/",
+   "meaning": "v. 参与；参加",
+   "storyIds": [
+    "story-017"
+   ],
+   "example": "Mei suggested that everyone participate by drawing diagrams instead of writing long paragraphs."
+  },
+  {
+   "word": "patience",
+   "phonetic": "/ˈpeɪʃns/",
+   "meaning": "n. 耐心；忍耐",
+   "storyIds": [
+    "story-002",
+    "story-108",
+    "story-116"
+   ],
+   "example": "The work demanded patience and steady hands."
+  },
+  {
+   "word": "pattern",
+   "phonetic": "/ˈpætərn/",
+   "meaning": "n. 模式；规律；图案",
+   "storyIds": [
+    "story-052"
+   ],
+   "example": "The data revealed a clear pattern: many birds were beginning to migrate later each year, and some species had shifted their routes north."
+  },
+  {
+   "word": "pavement",
+   "phonetic": "/ˈpeɪvmənt/",
+   "meaning": "n. 人行道；铺砌路面",
+   "storyIds": [
+    "story-103"
+   ],
+   "example": "Each summer, heavy rain flooded the basketball court at a neighborhood school because water poured off the surrounding pavement."
+  },
+  {
+   "word": "pedestrian",
+   "phonetic": "/pəˈdestriən/",
+   "meaning": "n. 行人；adj. 步行的",
+   "storyIds": [
+    "story-088"
+   ],
+   "example": "The city added pedestrian crossings and repaired broken sidewalks."
+  },
+  {
+   "word": "perceive",
+   "phonetic": "/pərˈsiːv/",
+   "meaning": "v. 感知；认为",
+   "storyIds": [
+    "story-072"
+   ],
+   "example": "Participants who believed strongly in the treatment tended to perceive greater improvement."
+  },
+  {
+   "word": "permanent",
+   "phonetic": "/ˈpɜːrmənənt/",
+   "meaning": "adj. 永久的；持久的",
+   "storyIds": [
+    "story-045"
+   ],
+   "example": "The audiologist explained that prolonged exposure to sounds above eighty-five decibels can damage delicate cells in the inner ear, and the loss may be permanent."
+  },
+  {
+   "word": "perseverance",
+   "phonetic": "/ˌpɜːrsəˈvɪrəns/",
+   "meaning": "n. 坚持不懈；毅力",
+   "storyIds": [
+    "story-009"
+   ],
+   "example": "Hannah realized that perseverance matters more than talent, and that good work is rarely produced alone."
+  },
+  {
+   "word": "persistent",
+   "phonetic": "/pərˈsɪstənt/",
+   "meaning": "adj. 持续的；坚持不懈的",
+   "storyIds": [
+    "story-037"
+   ],
+   "example": "Within a month, a persistent pain in her knee made every step feel like punishment."
+  },
+  {
+   "word": "perspective",
+   "phonetic": "/pərˈspektɪv/",
+   "meaning": "n. 视角；观点",
+   "storyIds": [
+    "story-046"
+   ],
+   "example": "Later, she wrote in her journal that the reflection had given her a new perspective: problems that seemed enormous could look small beneath such an open sky."
+  },
+  {
+   "word": "persuade",
+   "phonetic": "/pərˈsweɪd/",
+   "meaning": "v. 说服；劝说",
+   "storyIds": [
+    "story-001"
+   ],
+   "example": "Her mentor advised her to rehearse every argument aloud and to persuade the audience with clear evidence rather than loud emotion."
+  },
+  {
+   "word": "pesticide",
+   "phonetic": "/ˈpestɪsaɪd/",
+   "meaning": "n. 杀虫剂；农药",
+   "storyIds": [
+    "story-024"
+   ],
+   "example": "Scientists had warned that intensive farming and widespread pesticide use were causing a decline in insects that pollinate crops, threatening food supplies."
+  },
+  {
+   "word": "petition",
+   "phonetic": "/pəˈtɪʃn/",
+   "meaning": "n. 请愿书；请愿",
+   "storyIds": [
+    "story-012",
+    "story-097"
+   ],
+   "example": "A young teacher started a petition, and a local charity donated shelves of books."
+  },
+  {
+   "word": "pharmacist",
+   "phonetic": "/ˈfɑːrməsɪst/",
+   "meaning": "n. 药剂师",
+   "storyIds": [
+    "story-104"
+   ],
+   "example": "He spoke with a pharmacist, read the clinic's official information, and learned that the vaccine contains only inactivated fragments of the virus."
+  },
+  {
+   "word": "phrase",
+   "phonetic": "/freɪz/",
+   "meaning": "n. 短语；说法",
+   "storyIds": [
+    "story-102"
+   ],
+   "example": "The app worked offline and produced a phrase that seemed clear, so he repeated it to a shopkeeper."
+  },
+  {
+   "word": "physician",
+   "phonetic": "/fɪˈzɪʃn/",
+   "meaning": "n. 医生；内科医生",
+   "storyIds": [
+    "story-085"
+   ],
+   "example": "When Marta's knee pain failed to improve, her physician recommended surgery."
+  },
+  {
+   "word": "placebo",
+   "phonetic": "/pləˈsiːboʊ/",
+   "meaning": "n. 安慰剂",
+   "storyIds": [
+    "story-072"
+   ],
+   "example": "One received a new drug, while the other received a placebo: a sugar pill with no active ingredient."
+  },
+  {
+   "word": "plagiarize",
+   "phonetic": "/ˈpleɪdʒəraɪz/",
+   "meaning": "v. 剽窃；抄袭",
+   "storyIds": [
+    "story-021"
+   ],
+   "example": "A tempting shortcut was to copy passages from an online article, but he knew that to plagiarize would violate academic integrity."
+  },
+  {
+   "word": "pollinate",
+   "phonetic": "/ˈpɑːləneɪt/",
+   "meaning": "v. 给……授粉",
+   "storyIds": [
+    "story-024"
+   ],
+   "example": "Scientists had warned that intensive farming and widespread pesticide use were causing a decline in insects that pollinate crops, threatening food supplies."
+  },
+  {
+   "word": "pollution",
+   "phonetic": "/pəˈluːʃn/",
+   "meaning": "n. 污染；污染物",
+   "storyIds": [
+    "story-088"
+   ],
+   "example": "Parents also noticed that the daily commute gave them time to talk, and that less pollution and more exercise benefited everyone."
+  },
+  {
+   "word": "portfolio",
+   "phonetic": "/pɔːrtˈfoʊlioʊ/",
+   "meaning": "n. 作品集；投资组合",
+   "storyIds": [
+    "story-090"
+   ],
+   "example": "He built an online portfolio and waited for clients to write."
+  },
+  {
+   "word": "portion",
+   "phonetic": "/ˈpɔːrʃn/",
+   "meaning": "n. 一份；部分",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "Its success rested on trust, careful hygiene, and the quiet belief that a portion of abundance belongs to everyone."
+  },
+  {
+   "word": "portrait",
+   "phonetic": "/ˈpɔːrtrət/",
+   "meaning": "n. 肖像；画像",
+   "storyIds": [
+    "story-099"
+   ],
+   "example": "For forty years, the painter Eva kept a portrait hidden in her studio."
+  },
+  {
+   "word": "postpone",
+   "phonetic": "/poʊˈspoʊn/",
+   "meaning": "v. 推迟；延期",
+   "storyIds": [
+    "story-028"
+   ],
+   "example": "Half an hour before sunset, however, a violent storm forced organizers to postpone the event."
+  },
+  {
+   "word": "posture",
+   "phonetic": "/ˈpɑːstʃər/",
+   "meaning": "n. 姿势；态度",
+   "storyIds": [
+    "story-037"
+   ],
+   "example": "She also learned exercises to strengthen her hips and improve her posture."
+  },
+  {
+   "word": "precaution",
+   "phonetic": "/prɪˈkɔːʃn/",
+   "meaning": "n. 预防措施；防备",
+   "storyIds": [
+    "story-045"
+   ],
+   "example": "He also warned his younger brother to take the same precautions."
+  },
+  {
+   "word": "precision",
+   "phonetic": "/prɪˈsɪʒn/",
+   "meaning": "n. 精确；精密",
+   "storyIds": [
+    "story-108"
+   ],
+   "example": "As she practiced for weeks, she found that the precision calmed her racing thoughts."
+  },
+  {
+   "word": "predator",
+   "phonetic": "/ˈpredətər/",
+   "meaning": "n. 捕食者；掠夺者",
+   "storyIds": [
+    "story-064",
+    "story-113"
+   ],
+   "example": "Unlike a predator, the beaver would not threaten their sheep, but it might flood fields or damage trees used as livestock shelter."
+  },
+  {
+   "word": "preference",
+   "phonetic": "/ˈprefrəns/",
+   "meaning": "n. 偏爱；偏好",
+   "storyIds": [
+    "story-053"
+   ],
+   "example": "Emma designed her own small study with forty classmates, testing both retention and reading speed, and asked each participant about their preference."
+  },
+  {
+   "word": "prerequisite",
+   "phonetic": "/ˌpriːˈrekwəzɪt/",
+   "meaning": "n. 先修课程；前提",
+   "storyIds": [
+    "story-101"
+   ],
+   "example": "The adviser noticed that Maya had also missed a prerequisite that would have opened another section."
+  },
+  {
+   "word": "presence",
+   "phonetic": "/ˈprezns/",
+   "meaning": "n. 在场；存在",
+   "storyIds": [
+    "story-087"
+   ],
+   "example": "Later, Daniel said that Sam's calm presence had been more powerful than any medicine."
+  },
+  {
+   "word": "preserve",
+   "phonetic": "/prɪˈzɜːrv/",
+   "meaning": "v. 保存；保护",
+   "storyIds": [
+    "story-008"
+   ],
+   "example": "Families had worked for centuries to preserve the practice, not as a rigid rule, but as a way of showing respect."
+  },
+  {
+   "word": "privacy",
+   "phonetic": "/ˈpraɪvəsi/",
+   "meaning": "n. 隐私；私密",
+   "storyIds": [
+    "story-083"
+   ],
+   "example": "Care workers insist that technology must not replace human interaction, and that cameras and sensors should never threaten residents' privacy or autonomy."
+  },
+  {
+   "word": "processed",
+   "phonetic": "/ˈprɑːsest/",
+   "meaning": "adj. 加工过的；处理过的",
+   "storyIds": [
+    "story-094"
+   ],
+   "example": "Much of it came from processed foods that did not taste particularly salty."
+  },
+  {
+   "word": "procession",
+   "phonetic": "/prəˈseʃn/",
+   "meaning": "n. 队伍；游行",
+   "storyIds": [
+    "story-028"
+   ],
+   "example": "The mountain festival was famous for its lantern procession, and visitors had traveled for hours to watch the spectacle."
+  },
+  {
+   "word": "procrastinate",
+   "phonetic": "/proʊˈkræstɪneɪt/",
+   "meaning": "v. 拖延；耽搁",
+   "storyIds": [
+    "story-021"
+   ],
+   "example": "Liam promised himself that next semester he would not procrastinate again."
+  },
+  {
+   "word": "profit",
+   "phonetic": "/ˈprɑːfɪt/",
+   "meaning": "n. 利润；收益",
+   "storyIds": [
+    "story-050"
+   ],
+   "example": "The first year brought steady profit, so he accepted money from an eager investor and opened three new kitchens at once."
+  },
+  {
+   "word": "profound",
+   "phonetic": "/prəˈfaʊnd/",
+   "meaning": "adj. 深刻的；深远的",
+   "storyIds": [
+    "story-108"
+   ],
+   "example": "The ceremony, she wrote in her journal, had taught her something profound about silence."
+  },
+  {
+   "word": "promotion",
+   "phonetic": "/prəˈmoʊʃn/",
+   "meaning": "n. 晋升；推广",
+   "storyIds": [
+    "story-100"
+   ],
+   "example": "For months, Priya pursued a promotion to management because she assumed that was the only way to advance."
+  },
+  {
+   "word": "proposal",
+   "phonetic": "/prəˈpoʊzl/",
+   "meaning": "n. 提案；建议",
+   "storyIds": [
+    "story-120"
+   ],
+   "example": "The supervisor invited her to present a short proposal."
+  },
+  {
+   "word": "protocol",
+   "phonetic": "/ˈproʊtəkɔːl/",
+   "meaning": "n. 实验方案；规程",
+   "storyIds": [
+    "story-007"
+   ],
+   "example": "Instead of hiding the error, she reported it to her supervisor and repeated the protocol with fresh materials."
+  },
+  {
+   "word": "prototype",
+   "phonetic": "/ˈproʊtətaɪp/",
+   "meaning": "n. 原型；样机",
+   "storyIds": [
+    "story-033"
+   ],
+   "example": "On campus, a small delivery robot prototype rolled along the pavement carrying sandwiches and letters."
+  },
+  {
+   "word": "puncture",
+   "phonetic": "/ˈpʌŋktʃər/",
+   "meaning": "n. 轮胎刺孔；刺破",
+   "storyIds": [
+    "story-016"
+   ],
+   "example": "One afternoon, a puncture left him stranded on a remote road with no repair shop in sight."
+  },
+  {
+   "word": "purify",
+   "phonetic": "/ˈpjʊrɪfaɪ/",
+   "meaning": "v. 净化；提纯",
+   "storyIds": [
+    "story-084"
+   ],
+   "example": "New regulations forced companies to treat their sewage before releasing it, and the city rebuilt wetlands that naturally purify the water."
+  },
+  {
+   "word": "qualification",
+   "phonetic": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+   "meaning": "n. 资格；资历",
+   "storyIds": [
+    "story-019"
+   ],
+   "example": "She met every qualification and was clearly competent, yet the vacancy went to another candidate."
+  },
+  {
+   "word": "quote",
+   "phonetic": "/kwoʊt/",
+   "meaning": "n. 报价；引文；v. 引用",
+   "storyIds": [
+    "story-090"
+   ],
+   "example": "His former art director advised him to calculate his costs, add a fair profit, and send a clear quote."
+  },
+  {
+   "word": "random",
+   "phonetic": "/ˈrændəm/",
+   "meaning": "adj. 随机的；任意的",
+   "storyIds": [
+    "story-032"
+   ],
+   "example": "The students repeated the test with more volunteers and carefully avoided choosing friends at random."
+  },
+  {
+   "word": "reasonable",
+   "phonetic": "/ˈriːznəbl/",
+   "meaning": "adj. 合理的；通情达理的",
+   "storyIds": [
+    "story-080"
+   ],
+   "example": "A colleague advised her to speak with her supervisor about reasonable limits."
+  },
+  {
+   "word": "reassure",
+   "phonetic": "/ˌriːəˈʃʊr/",
+   "meaning": "v. 使安心；使放心",
+   "storyIds": [
+    "story-087"
+   ],
+   "example": "Sam did not try to reassure Daniel with empty words or pretend that fear was silly."
+  },
+  {
+   "word": "recall",
+   "phonetic": "/rɪˈkɔːl/",
+   "meaning": "v. 回忆起；召回",
+   "storyIds": [
+    "story-032"
+   ],
+   "example": "In the evening, everyone tried to recall as many words as possible."
+  },
+  {
+   "word": "reconcile",
+   "phonetic": "/ˈrekənsaɪl/",
+   "meaning": "v. 和解；使和好",
+   "storyIds": [
+    "story-006"
+   ],
+   "example": "Their decision to reconcile taught them that honesty can heal wounds that silence only deepens, and that true friendship requires humility."
+  },
+  {
+   "word": "recruit",
+   "phonetic": "/rɪˈkruːt/",
+   "meaning": "v. 招募；招收",
+   "storyIds": [
+    "story-051"
+   ],
+   "example": "Her goal was not to recruit experts overnight but to raise awareness of a community too often ignored."
+  },
+  {
+   "word": "reflect",
+   "phonetic": "/rɪˈflekt/",
+   "meaning": "v. 反思；反映",
+   "storyIds": [
+    "story-070"
+   ],
+   "example": "Alvarez began asking students for feedback and taking ten minutes each evening to reflect on what to keep and what to change."
+  },
+  {
+   "word": "reflection",
+   "phonetic": "/rɪˈflekʃn/",
+   "meaning": "n. 倒影；反思",
+   "storyIds": [
+    "story-046"
+   ],
+   "example": "Later, she wrote in her journal that the reflection had given her a new perspective: problems that seemed enormous could look small beneath such an open sky."
+  },
+  {
+   "word": "refrigerate",
+   "phonetic": "/rɪˈfrɪdʒəreɪt/",
+   "meaning": "v. 冷藏；冷冻",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "A volunteer explained the rules: all food had to be edible, properly wrapped, and far from its expire date, and dishes containing meat had to refrigerate quickly."
+  },
+  {
+   "word": "regulate",
+   "phonetic": "/ˈreɡjuleɪt/",
+   "meaning": "v. 规范；管理",
+   "storyIds": [
+    "story-078"
+   ],
+   "example": "Public sympathy grew, and the council created a legal night market zone with modest fees and simple rules to regulate noise and waste."
+  },
+  {
+   "word": "rehearsal",
+   "phonetic": "/rɪˈhɜːrsl/",
+   "meaning": "n. 排练；彩排",
+   "storyIds": [
+    "story-039"
+   ],
+   "example": "As a shy teenager, Jun often hid behind the curtains during the village opera rehearsals."
+  },
+  {
+   "word": "rehearse",
+   "phonetic": "/rɪˈhɜːrs/",
+   "meaning": "v. 排练；预演",
+   "storyIds": [
+    "story-001"
+   ],
+   "example": "Her mentor advised her to rehearse every argument aloud and to persuade the audience with clear evidence rather than loud emotion."
+  },
+  {
+   "word": "reintroduce",
+   "phonetic": "/ˌriːɪntrəˈduːs/",
+   "meaning": "v. 重新引入；再次推出",
+   "storyIds": [
+    "story-064"
+   ],
+   "example": "In a valley where streams had dried up, conservationists proposed to reintroduce beavers."
+  },
+  {
+   "word": "rejection",
+   "phonetic": "/rɪˈdʒekʃn/",
+   "meaning": "n. 拒绝；驳回",
+   "storyIds": [
+    "story-019"
+   ],
+   "example": "The rejection email was polite but brief, and Nora spent the evening doubting her abilities."
+  },
+  {
+   "word": "reliable",
+   "phonetic": "/rɪˈlaɪəbl/",
+   "meaning": "adj. 可靠的；可信赖的",
+   "storyIds": [
+    "story-107"
+   ],
+   "example": "A person will change how they travel only when every part of the journey feels safe, affordable, and reliable."
+  },
+  {
+   "word": "reluctant",
+   "phonetic": "/rɪˈlʌktənt/",
+   "meaning": "adj. 不情愿的；勉强的",
+   "storyIds": [
+    "story-031",
+    "story-095"
+   ],
+   "example": "Kevin was diligent and comprehended the readings well, yet he remained reluctant to speak."
+  },
+  {
+   "word": "remedy",
+   "phonetic": "/ˈremədi/",
+   "meaning": "n. 疗法；补救办法",
+   "storyIds": [
+    "story-015"
+   ],
+   "example": "He likes to say that the simplest remedy for a sedentary job is often right outside the door."
+  },
+  {
+   "word": "remote",
+   "phonetic": "/rɪˈmoʊt/",
+   "meaning": "adj. 偏远的；遥远的",
+   "storyIds": [
+    "story-016"
+   ],
+   "example": "One afternoon, a puncture left him stranded on a remote road with no repair shop in sight."
+  },
+  {
+   "word": "repatriate",
+   "phonetic": "/riːˈpeɪtrieɪt/",
+   "meaning": "v. 遣返；将文物归还本国",
+   "storyIds": [
+    "story-049"
+   ],
+   "example": "The museum was negotiating with international lawyers to repatriate several artifacts."
+  },
+  {
+   "word": "replicate",
+   "phonetic": "/ˈreplɪkeɪt/",
+   "meaning": "v. 重复（实验）；复制",
+   "storyIds": [
+    "story-007"
+   ],
+   "example": "She learned that a laboratory advances not by avoiding mistakes but by documenting them carefully so that others can replicate the work and trust its conclusions."
+  },
+  {
+   "word": "resentment",
+   "phonetic": "/rɪˈzentmənt/",
+   "meaning": "n. 怨恨；愤恨",
+   "storyIds": [
+    "story-006"
+   ],
+   "example": "Carlos felt a quiet resentment that soon poisoned their friendship."
+  },
+  {
+   "word": "reservoir",
+   "phonetic": "/ˈrezərvwɑːr/",
+   "meaning": "n. 水库；蓄水池",
+   "storyIds": [
+    "story-018"
+   ],
+   "example": "After three dry winters, the city reservoir dropped to its lowest level in memory."
+  },
+  {
+   "word": "residue",
+   "phonetic": "/ˈrezɪduː/",
+   "meaning": "n. 残留物；剩余物",
+   "storyIds": [
+    "story-091"
+   ],
+   "example": "Instead of repeating the same procedure, her supervisor asked her to examine the residue left in the flasks."
+  },
+  {
+   "word": "resilient",
+   "phonetic": "/rɪˈzɪliənt/",
+   "meaning": "adj. 有韧性的；适应力强的",
+   "storyIds": [
+    "story-011"
+   ],
+   "example": "Nature, the rangers explained, is far more resilient than we imagine, provided that people give it time and space."
+  },
+  {
+   "word": "resonate",
+   "phonetic": "/ˈrezəneɪt/",
+   "meaning": "v. 引起共鸣；回响",
+   "storyIds": [
+    "story-010"
+   ],
+   "example": "One rainy day, a tired nurse paused for a full minute, and something in the music seemed to resonate with her grief."
+  },
+  {
+   "word": "respect",
+   "phonetic": "/rɪˈspekt/",
+   "meaning": "v. 尊重；n. 尊重",
+   "storyIds": [
+    "story-077"
+   ],
+   "example": "Gradually, Marcus came to respect his new rival and even to enjoy losing, because every defeat taught him something."
+  },
+  {
+   "word": "restless",
+   "phonetic": "/ˈrestləs/",
+   "meaning": "adj. 焦躁的；坐立不安的",
+   "storyIds": [
+    "story-112"
+   ],
+   "example": "She picked up the phone out of habit, put it down, and felt a wave of restlessness."
+  },
+  {
+   "word": "restore",
+   "phonetic": "/rɪˈstɔːr/",
+   "meaning": "v. 恢复；修复",
+   "storyIds": [
+    "story-003"
+   ],
+   "example": "Marine biologists later explained that removing such waste could restore the habitat of nesting turtles."
+  },
+  {
+   "word": "restraint",
+   "phonetic": "/rɪˈstreɪnt/",
+   "meaning": "n. 克制；约束",
+   "storyIds": [
+    "story-119"
+   ],
+   "example": "A professor praised her restraint, noting that a subtle gesture could carry more feeling than a page of dialogue."
+  },
+  {
+   "word": "resume",
+   "phonetic": "/ˈrezjumeɪ/",
+   "meaning": "n. 简历",
+   "storyIds": [
+    "story-060"
+   ],
+   "example": "He rewrote his resume to emphasize the skills he could transfer: managing budgets, organizing events, and speaking to groups."
+  },
+  {
+   "word": "retain",
+   "phonetic": "/rɪˈteɪn/",
+   "meaning": "v. 记住；保留",
+   "storyIds": [
+    "story-081"
+   ],
+   "example": "Each person had to answer questions without looking at the textbook, which helped them retain far more than passive review."
+  },
+  {
+   "word": "retention",
+   "phonetic": "/rɪˈtenʃn/",
+   "meaning": "n. 保持；记忆",
+   "storyIds": [
+    "story-053"
+   ],
+   "example": "Emma designed her own small study with forty classmates, testing both retention and reading speed, and asked each participant about their preference."
+  },
+  {
+   "word": "reunion",
+   "phonetic": "/riˈjuːniən/",
+   "meaning": "n. 重逢；团聚",
+   "storyIds": [
+    "story-025"
+   ],
+   "example": "When Leo finally visited two years later, their reunion at the airport felt completely natural, as if the absence had never happened."
+  },
+  {
+   "word": "revenue",
+   "phonetic": "/ˈrevənuː/",
+   "meaning": "n. 收入；税收",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "Hotel owners protested, arguing that tourists would simply buy drinks elsewhere and that local revenue would suffer."
+  },
+  {
+   "word": "revise",
+   "phonetic": "/rɪˈvaɪz/",
+   "meaning": "v. 修改；修订",
+   "storyIds": [
+    "story-009"
+   ],
+   "example": "She decided to revise the plan five times, interviewed local residents, and learned to defend each decision with evidence."
+  },
+  {
+   "word": "revive",
+   "phonetic": "/rɪˈvaɪv/",
+   "meaning": "v. （使）复苏；重新使用",
+   "storyIds": [
+    "story-002",
+    "story-118"
+   ],
+   "example": "Leo realized that old objects do not lose their value merely because technology moves on; sometimes they simply need someone willing to revive them."
+  },
+  {
+   "word": "ridge",
+   "phonetic": "/rɪdʒ/",
+   "meaning": "n. 山脊；脊",
+   "storyIds": [
+    "story-095"
+   ],
+   "example": "Jonah missed the ridge, but he returned safely."
+  },
+  {
+   "word": "ripple",
+   "phonetic": "/ˈrɪpl/",
+   "meaning": "n. 涟漪；连锁反应",
+   "storyIds": [
+    "story-113"
+   ],
+   "example": "This story has become a famous example of how one species can create a ripple through an entire ecosystem."
+  },
+  {
+   "word": "ritual",
+   "phonetic": "/ˈrɪtʃuəl/",
+   "meaning": "n. 仪式；礼节",
+   "storyIds": [
+    "story-008",
+    "story-108"
+   ],
+   "example": "A guide demonstrated an old ritual: warming the cup, measuring the leaves, and pouring slowly."
+  },
+  {
+   "word": "rival",
+   "phonetic": "/ˈraɪvl/",
+   "meaning": "n. 对手；竞争者",
+   "storyIds": [
+    "story-077"
+   ],
+   "example": "Gradually, Marcus came to respect his new rival and even to enjoy losing, because every defeat taught him something."
+  },
+  {
+   "word": "rivalry",
+   "phonetic": "/ˈraɪvlri/",
+   "meaning": "n. 竞争；对抗",
+   "storyIds": [
+    "story-057"
+   ],
+   "example": "Nina realized that rivalry between friends is natural, but it becomes destructive only when we refuse to congratulate each other."
+  },
+  {
+   "word": "routine",
+   "phonetic": "/ruːˈtiːn/",
+   "meaning": "n. 常规；日常事务；adj. 常规的",
+   "storyIds": [
+    "story-083"
+   ],
+   "example": "Staff members say the machine is useful for routine tasks, especially for residents with early dementia who benefit from gentle prompts."
+  },
+  {
+   "word": "rumor",
+   "phonetic": "/ˈruːmər/",
+   "meaning": "n. 谣言；传闻",
+   "storyIds": [
+    "story-047",
+    "story-106"
+   ],
+   "example": "She confronted her roommate, who admitted to sharing the rumor without thinking."
+  },
+  {
+   "word": "runoff",
+   "phonetic": "/ˈrʌnɔːf/",
+   "meaning": "n. 径流；雨水冲刷",
+   "storyIds": [
+    "story-103"
+   ],
+   "example": "The project was copied by two nearby schools, and the students began measuring how much runoff their gardens could hold."
+  },
+  {
+   "word": "rural",
+   "phonetic": "/ˈrʊrəl/",
+   "meaning": "adj. 乡村的；农村的",
+   "storyIds": [
+    "story-048"
+   ],
+   "example": "A teacher in a rural school posted a short video showing her students sharing three torn textbooks."
+  },
+  {
+   "word": "sacrifice",
+   "phonetic": "/ˈsækrɪfaɪs/",
+   "meaning": "n. 牺牲；v. 牺牲",
+   "storyIds": [
+    "story-067"
+   ],
+   "example": "Years later, Ben still says it was the best decision of the trip: some sacrifices matter more than any view."
+  },
+  {
+   "word": "sample",
+   "phonetic": "/ˈsæmpl/",
+   "meaning": "n. 样本；样品",
+   "storyIds": [
+    "story-082"
+   ],
+   "example": "By comparing these samples with modern air, they can estimate how quickly the climate has changed."
+  },
+  {
+   "word": "sanitation",
+   "phonetic": "/ˌsænɪˈteɪʃn/",
+   "meaning": "n. 环境卫生；公共卫生设施",
+   "storyIds": [
+    "story-026"
+   ],
+   "example": "At midnight, while most of the city slept, a small bus traveled through empty streets picking up hospital cleaners, sanitation workers, and security guards."
+  },
+  {
+   "word": "savor",
+   "phonetic": "/ˈseɪvər/",
+   "meaning": "v. 细细品味；尽情享受",
+   "storyIds": [
+    "story-066"
+   ],
+   "example": "When the meal began, Jonah was told to savor every dish and accept second helpings; refusing might seem impolite."
+  },
+  {
+   "word": "scarce",
+   "phonetic": "/skers/",
+   "meaning": "adj. 稀缺的；不足的",
+   "storyIds": [
+    "story-018"
+   ],
+   "example": "Officials warned that water would become scarce unless residents changed their habits."
+  },
+  {
+   "word": "scarcity",
+   "phonetic": "/ˈskersəti/",
+   "meaning": "n. 短缺；不足",
+   "storyIds": [
+    "story-034"
+   ],
+   "example": "As water scarcity worsened across the region, neighboring communities came to learn from them."
+  },
+  {
+   "word": "schedule",
+   "phonetic": "/ˈskedʒuːl/",
+   "meaning": "n. 课表；日程",
+   "storyIds": [
+    "story-101"
+   ],
+   "example": "Together they rearranged her schedule, moving a required seminar to next semester and adding an independent study."
+  },
+  {
+   "word": "scholarship",
+   "phonetic": "/ˈskɑːlərʃɪp/",
+   "meaning": "n. 奖学金；学术研究",
+   "storyIds": [
+    "story-041"
+   ],
+   "example": "When she applied for a scholarship, she feared her humble background would make her seem unprepared."
+  },
+  {
+   "word": "screen",
+   "phonetic": "/skriːn/",
+   "meaning": "n. 屏幕；屏风",
+   "storyIds": [
+    "story-053"
+   ],
+   "example": "Yet she noticed that she remembered less after reading on a screen than on paper."
+  },
+  {
+   "word": "seasick",
+   "phonetic": "/ˈsiːsɪk/",
+   "meaning": "adj. 晕船的",
+   "storyIds": [
+    "story-105"
+   ],
+   "example": "Jonah felt seasick and sat down beside the rail."
+  },
+  {
+   "word": "seasonal",
+   "phonetic": "/ˈsiːzənl/",
+   "meaning": "adj. 季节性的；时令的",
+   "storyIds": [
+    "story-075"
+   ],
+   "example": "A doctor explained that some people experience a seasonal mood disorder when their internal clock falls out of step with the reduced sunlight."
+  },
+  {
+   "word": "seasoned",
+   "phonetic": "/ˈsiːznd/",
+   "meaning": "adj. 经验丰富的；老练的",
+   "storyIds": [
+    "story-070"
+   ],
+   "example": "A seasoned colleague noticed her exhaustion and invited her to observe his classes."
+  },
+  {
+   "word": "sector",
+   "phonetic": "/ˈsektər/",
+   "meaning": "n. 行业；部门",
+   "storyIds": [
+    "story-060"
+   ],
+   "example": "His friends warned that he was too old to change sectors."
+  },
+  {
+   "word": "sedentary",
+   "phonetic": "/ˈsednteri/",
+   "meaning": "adj. 久坐的；缺少活动的",
+   "storyIds": [
+    "story-015"
+   ],
+   "example": "He likes to say that the simplest remedy for a sedentary job is often right outside the door."
+  },
+  {
+   "word": "semester",
+   "phonetic": "/sɪˈmestər/",
+   "meaning": "n. 学期",
+   "storyIds": [
+    "story-101"
+   ],
+   "example": "Together they rearranged her schedule, moving a required seminar to next semester and adding an independent study."
+  },
+  {
+   "word": "seminar",
+   "phonetic": "/ˈsemɪnɑːr/",
+   "meaning": "n. 研讨课；研讨会",
+   "storyIds": [
+    "story-031"
+   ],
+   "example": "In Professor Wu's seminar, participation counted for a third of the final grade."
+  },
+  {
+   "word": "sensor",
+   "phonetic": "/ˈsensər/",
+   "meaning": "n. 传感器",
+   "storyIds": [
+    "story-033"
+   ],
+   "example": "Its sensors could detect an obstacle and navigate around it, but the machine had never met a flock of ducks."
+  },
+  {
+   "word": "sentimental",
+   "phonetic": "/ˌsentɪˈmentl/",
+   "meaning": "adj. 有纪念意义的；多愁善感的",
+   "storyIds": [
+    "story-035"
+   ],
+   "example": "His friend paused, visibly upset, then said that the camera had been sentimental rather than expensive; it had belonged to her late father."
+  },
+  {
+   "word": "sewage",
+   "phonetic": "/ˈsuːɪdʒ/",
+   "meaning": "n. 污水；污物",
+   "storyIds": [
+    "story-084"
+   ],
+   "example": "New regulations forced companies to treat their sewage before releasing it, and the city rebuilt wetlands that naturally purify the water."
+  },
+  {
+   "word": "shelter",
+   "phonetic": "/ˈʃeltər/",
+   "meaning": "n. 避难所；庇护所；v. 庇护",
+   "storyIds": [
+    "story-117"
+   ],
+   "example": "During the hottest week of summer, the city opened cooling shelters in libraries and community halls."
+  },
+  {
+   "word": "shift",
+   "phonetic": "/ʃɪft/",
+   "meaning": "v. 转移；改变；n. 转变",
+   "storyIds": [
+    "story-052"
+   ],
+   "example": "The data revealed a clear pattern: many birds were beginning to migrate later each year, and some species had shifted their routes north."
+  },
+  {
+   "word": "shipment",
+   "phonetic": "/ˈʃɪpmənt/",
+   "meaning": "n. 运输；一批货物",
+   "storyIds": [
+    "story-048"
+   ],
+   "example": "Strangers mailed boxes of novels, and a publishing house arranged a shipment of new dictionaries."
+  },
+  {
+   "word": "shortage",
+   "phonetic": "/ˈʃɔːrtɪdʒ/",
+   "meaning": "n. 短缺；不足",
+   "storyIds": [
+    "story-048"
+   ],
+   "example": "The school had no library and faced a serious shortage of reading materials."
+  },
+  {
+   "word": "sincere",
+   "phonetic": "/sɪnˈsɪr/",
+   "meaning": "adj. 真诚的；诚恳的",
+   "storyIds": [
+    "story-047"
+   ],
+   "example": "The roommate did not offer excuses; she apologized in a sincere letter and asked what she could do to rebuild trust."
+  },
+  {
+   "word": "sincerity",
+   "phonetic": "/sɪnˈserəti/",
+   "meaning": "n. 真诚；诚挚",
+   "storyIds": [
+    "story-106"
+   ],
+   "example": "As the weeks passed, his quiet sincerity won over everyone."
+  },
+  {
+   "word": "skeptical",
+   "phonetic": "/ˈskeptɪkl/",
+   "meaning": "adj. 怀疑的；持疑态度的",
+   "storyIds": [
+    "story-044"
+   ],
+   "example": "Some businesses remained skeptical, yet many discovered that selling reusable bottles and filtered water could bring in new income."
+  },
+  {
+   "word": "sketch",
+   "phonetic": "/sketʃ/",
+   "meaning": "n. 速写；素描",
+   "storyIds": [
+    "story-099"
+   ],
+   "example": "It was a rough sketch of her sister at sixteen, made with quick strokes before her sister left for another city."
+  },
+  {
+   "word": "sodium",
+   "phonetic": "/ˈsoʊdiəm/",
+   "meaning": "n. 钠",
+   "storyIds": [
+    "story-094"
+   ],
+   "example": "The results startled him: bread, noodles, and sauces contained far more sodium than he expected."
+  },
+  {
+   "word": "solitary",
+   "phonetic": "/ˈsɑːləteri/",
+   "meaning": "adj. 孤独的；独自的",
+   "storyIds": [
+    "story-076"
+   ],
+   "example": "At first, everyone kept to themselves, each wrapped in a solitary silence."
+  },
+  {
+   "word": "solitude",
+   "phonetic": "/ˈsɑːlɪtuːd/",
+   "meaning": "n. 独处；孤独",
+   "storyIds": [
+    "story-046"
+   ],
+   "example": "Clara had come to escape a difficult year, and the silence and solitude felt like medicine."
+  },
+  {
+   "word": "souvenir",
+   "phonetic": "/ˌsuːvəˈnɪr/",
+   "meaning": "n. 纪念品",
+   "storyIds": [
+    "story-086"
+   ],
+   "example": "As a tourist, he realized, the real souvenir is often the conversation, not the object wrapped in paper."
+  },
+  {
+   "word": "spare",
+   "phonetic": "/sper/",
+   "meaning": "adj. 备用的；空闲的",
+   "storyIds": [
+    "story-068"
+   ],
+   "example": "Volunteers keep boxes of spare parts and teach visitors how to make simple repairs themselves."
+  },
+  {
+   "word": "species",
+   "phonetic": "/ˈspiːʃiːz/",
+   "meaning": "n. 物种；种类",
+   "storyIds": [
+    "story-052"
+   ],
+   "example": "The data revealed a clear pattern: many birds were beginning to migrate later each year, and some species had shifted their routes north."
+  },
+  {
+   "word": "specimen",
+   "phonetic": "/ˈspesɪmən/",
+   "meaning": "n. 样本；标本",
+   "storyIds": [
+    "story-007",
+    "story-110"
+   ],
+   "example": "She suspected that a careless touch had managed to contaminate the specimen by the edge of the dish."
+  },
+  {
+   "word": "spectacle",
+   "phonetic": "/ˈspektəkl/",
+   "meaning": "n. 壮观场面；景象",
+   "storyIds": [
+    "story-028"
+   ],
+   "example": "The mountain festival was famous for its lantern procession, and visitors had traveled for hours to watch the spectacle."
+  },
+  {
+   "word": "spectator",
+   "phonetic": "/ˈspekteɪtər/",
+   "meaning": "n. 观众；旁观者",
+   "storyIds": [
+    "story-028"
+   ],
+   "example": "Wet spectators agreed that the unexpected delay had made the night more memorable than any perfect program could have."
+  },
+  {
+   "word": "spontaneous",
+   "phonetic": "/spɑːnˈteɪniəs/",
+   "meaning": "adj. 自发的；即兴的",
+   "storyIds": [
+    "story-005"
+   ],
+   "example": "Spontaneous detours, she learned, often offer the richest memories."
+  },
+  {
+   "word": "stimulant",
+   "phonetic": "/ˈstɪmjələnt/",
+   "meaning": "n. 兴奋剂；刺激物",
+   "storyIds": [
+    "story-004"
+   ],
+   "example": "Gradually, his sleep improved, and he discovered that energy depends less on stimulants than on discipline in daily rest."
+  },
+  {
+   "word": "storage",
+   "phonetic": "/ˈstɔːrɪdʒ/",
+   "meaning": "n. 储存；贮藏",
+   "storyIds": [
+    "story-110"
+   ],
+   "example": "Yet storage alone cannot protect a heritage fully: farmers must keep planting and selecting seeds in real fields."
+  },
+  {
+   "word": "strategy",
+   "phonetic": "/ˈstrætədʒi/",
+   "meaning": "n. 策略；战略",
+   "storyIds": [
+    "story-030"
+   ],
+   "example": "His empathy surprised those who expected a harsh boss, and his strategy of open communication reduced turnover."
+  },
+  {
+   "word": "stroke",
+   "phonetic": "/stroʊk/",
+   "meaning": "n. 笔画；中风；一击",
+   "storyIds": [
+    "story-098"
+   ],
+   "example": "His first lesson was a disaster: the brush shook in his hand, and his strokes looked like tangled roots."
+  },
+  {
+   "word": "sturdy",
+   "phonetic": "/ˈstɜːrdi/",
+   "meaning": "adj. 结实的；坚固的",
+   "storyIds": [
+    "story-002"
+   ],
+   "example": "Most people would have thrown it away, but Leo admired its intricate dials and sturdy wooden casing."
+  },
+  {
+   "word": "subtitle",
+   "phonetic": "/ˈsʌbtaɪtl/",
+   "meaning": "n. 字幕；副标题",
+   "storyIds": [
+    "story-089"
+   ],
+   "example": "Every Friday, a campus film club screens a foreign movie with original dialogue and English subtitles."
+  },
+  {
+   "word": "subtle",
+   "phonetic": "/ˈsʌtl/",
+   "meaning": "adj. 微妙的；细微的",
+   "storyIds": [
+    "story-119"
+   ],
+   "example": "A professor praised her restraint, noting that a subtle gesture could carry more feeling than a page of dialogue."
+  },
+  {
+   "word": "sufficient",
+   "phonetic": "/səˈfɪʃnt/",
+   "meaning": "adj. 足够的；充分的",
+   "storyIds": [
+    "story-021"
+   ],
+   "example": "The paper was not perfect, but it was honest and well supported by sufficient evidence."
+  },
+  {
+   "word": "summit",
+   "phonetic": "/ˈsʌmɪt/",
+   "meaning": "n. 山顶；峰会",
+   "storyIds": [
+    "story-067"
+   ],
+   "example": "Ben and Leo had trained for months to reach the summit of Mount Adams."
+  },
+  {
+   "word": "supervisor",
+   "phonetic": "/ˈsuːpərvaɪzər/",
+   "meaning": "n. 主管；导师",
+   "storyIds": [
+    "story-080"
+   ],
+   "example": "A colleague advised her to speak with her supervisor about reasonable limits."
+  },
+  {
+   "word": "surgery",
+   "phonetic": "/ˈsɜːrdʒəri/",
+   "meaning": "n. 外科手术",
+   "storyIds": [
+    "story-085"
+   ],
+   "example": "When Marta's knee pain failed to improve, her physician recommended surgery."
+  },
+  {
+   "word": "surplus",
+   "phonetic": "/ˈsɜːrpləs/",
+   "meaning": "n. 剩余；过剩；adj. 剩余的",
+   "storyIds": [
+    "story-036"
+   ],
+   "example": "Local bakeries donated surplus bread, and families brought vegetables that would otherwise go bad."
+  },
+  {
+   "word": "surveillance",
+   "phonetic": "/sɜːrˈveɪləns/",
+   "meaning": "n. 监视；监控",
+   "storyIds": [
+    "story-013"
+   ],
+   "example": "The incident sparked a heated debate about surveillance and hidden bias."
+  },
+  {
+   "word": "survey",
+   "phonetic": "/ˈsɜːrveɪ/",
+   "meaning": "n. 调查；v. 调查",
+   "storyIds": [
+    "story-107"
+   ],
+   "example": "A survey revealed two barriers: fear of accidents and fear of theft."
+  },
+  {
+   "word": "suspicious",
+   "phonetic": "/səˈspɪʃəs/",
+   "meaning": "adj. 可疑的；怀疑的",
+   "storyIds": [
+    "story-023",
+    "story-093"
+   ],
+   "example": "His niece noticed the suspicious address and stopped him."
+  },
+  {
+   "word": "sustain",
+   "phonetic": "/səˈsteɪn/",
+   "meaning": "v. 维持；支撑",
+   "storyIds": [
+    "story-025"
+   ],
+   "example": "Leo learned that friendship is not sustained by proximity but by the choice to cherish someone even from a distance."
+  },
+  {
+   "word": "sustainable",
+   "phonetic": "/səˈsteɪnəbl/",
+   "meaning": "adj. 可持续的；不破坏环境的",
+   "storyIds": [
+    "story-034"
+   ],
+   "example": "The farmers proudly called their nets a sustainable answer to a problem that governments had long ignored."
+  },
+  {
+   "word": "symbolize",
+   "phonetic": "/ˈsɪmbəlaɪz/",
+   "meaning": "v. 象征；代表",
+   "storyIds": [
+    "story-069"
+   ],
+   "example": "Aisha proved that a living tradition can symbolize new confidence while honoring the past."
+  },
+  {
+   "word": "sympathetic",
+   "phonetic": "/ˌsɪmpəˈθetɪk/",
+   "meaning": "adj. 同情的；体谅的",
+   "storyIds": [
+    "story-056"
+   ],
+   "example": "The paperwork was slow and full of bureaucracy, but a sympathetic clerk arranged a temporary travel document."
+  },
+  {
+   "word": "symptom",
+   "phonetic": "/ˈsɪmptəm/",
+   "meaning": "n. 症状；征兆",
+   "storyIds": [
+    "story-072",
+    "story-114"
+   ],
+   "example": "All participants rated their symptoms before and after treatment."
+  },
+  {
+   "word": "temporary",
+   "phonetic": "/ˈtempəreri/",
+   "meaning": "adj. 临时的；暂时的",
+   "storyIds": [
+    "story-056"
+   ],
+   "example": "The paperwork was slow and full of bureaucracy, but a sympathetic clerk arranged a temporary travel document."
+  },
+  {
+   "word": "tempt",
+   "phonetic": "/tempt/",
+   "meaning": "v. 诱惑；吸引",
+   "storyIds": [
+    "story-067"
+   ],
+   "example": "Ben was tempted, but he refused to leave his companion alone on the cold slope."
+  },
+  {
+   "word": "temptation",
+   "phonetic": "/tempˈteɪʃn/",
+   "meaning": "n. 诱惑；引诱",
+   "storyIds": [
+    "story-112"
+   ],
+   "example": "Attention, she discovered, grows stronger when temptation is out of reach."
+  },
+  {
+   "word": "theft",
+   "phonetic": "/θeft/",
+   "meaning": "n. 偷窃；盗窃",
+   "storyIds": [
+    "story-107"
+   ],
+   "example": "A survey revealed two barriers: fear of accidents and fear of theft."
+  },
+  {
+   "word": "therapy",
+   "phonetic": "/ˈθerəpi/",
+   "meaning": "n. 治疗；疗法",
+   "storyIds": [
+    "story-037"
+   ],
+   "example": "Mira reluctantly rested for three weeks and attended physical therapy twice a week."
+  },
+  {
+   "word": "thermometer",
+   "phonetic": "/θərˈmɑːmɪtər/",
+   "meaning": "n. 温度计",
+   "storyIds": [
+    "story-117"
+   ],
+   "example": "A neighborhood group used a simple thermometer and humidity readings to map streets where concrete held the heat and few trees offered shade."
+  },
+  {
+   "word": "threshold",
+   "phonetic": "/ˈθreʃhoʊld/",
+   "meaning": "n. 阈值；门槛",
+   "storyIds": [
+    "story-043"
+   ],
+   "example": "Sensors monitored the soil and released water whenever moisture fell below a set threshold."
+  },
+  {
+   "word": "thrive",
+   "phonetic": "/θraɪv/",
+   "meaning": "v. 兴旺；茁壮成长",
+   "storyIds": [
+    "story-059"
+   ],
+   "example": "Genuine skill, he says, can still thrive in a world of machines."
+  },
+  {
+   "word": "tolerate",
+   "phonetic": "/ˈtɑːləreɪt/",
+   "meaning": "v. 忍受；耐受",
+   "storyIds": [
+    "story-011"
+   ],
+   "example": "Certain shrubs could tolerate poor soil and would soon cover the slopes with green."
+  },
+  {
+   "word": "tradition",
+   "phonetic": "/trəˈdɪʃn/",
+   "meaning": "n. 传统；惯例",
+   "storyIds": [
+    "story-098"
+   ],
+   "example": "She explained that calligraphy was less about perfect shapes than about discipline and respect for tradition."
+  },
+  {
+   "word": "transaction",
+   "phonetic": "/trænˈzækʃn/",
+   "meaning": "n. 交易；业务",
+   "storyIds": [
+    "story-038"
+   ],
+   "example": "The transaction took ten minutes, yet it left Mei with far more than spices."
+  },
+  {
+   "word": "transfer",
+   "phonetic": "/trænsˈfɜːr/",
+   "meaning": "v. 迁移；转移",
+   "storyIds": [
+    "story-060"
+   ],
+   "example": "He rewrote his resume to emphasize the skills he could transfer: managing budgets, organizing events, and speaking to groups."
+  },
+  {
+   "word": "transition",
+   "phonetic": "/trænˈzɪʃn/",
+   "meaning": "n. 过渡；转变",
+   "storyIds": [
+    "story-060"
+   ],
+   "example": "Daniel accepted the transition, grateful that experience, when framed well, can open doors that a job title alone never could."
+  },
+  {
+   "word": "translation",
+   "phonetic": "/trænsˈleɪʃn/",
+   "meaning": "n. 翻译；译文",
+   "storyIds": [
+    "story-102"
+   ],
+   "example": "During a trip to rural Japan, Ben relied on a translation app to ask where he could find a hot spring."
+  },
+  {
+   "word": "transparency",
+   "phonetic": "/trænsˈpærənsi/",
+   "meaning": "n. 透明度；公开性",
+   "storyIds": [
+    "story-050"
+   ],
+   "example": "He had learned that growth without discipline is dangerous and that transparency after failure can preserve respect."
+  },
+  {
+   "word": "transparent",
+   "phonetic": "/trænsˈpærənt/",
+   "meaning": "adj. 透明的；公开的",
+   "storyIds": [
+    "story-013"
+   ],
+   "example": "The mayor then demanded a transparent review and stricter rules: cameras could remain, but a human had to verify any match before action."
+  },
+  {
+   "word": "trial",
+   "phonetic": "/ˈtraɪəl/",
+   "meaning": "n. 试验；审判",
+   "storyIds": [
+    "story-072"
+   ],
+   "example": "In a medical trial, patients with chronic pain were divided into two groups."
+  },
+  {
+   "word": "trigger",
+   "phonetic": "/ˈtrɪɡər/",
+   "meaning": "n. 诱因；v. 触发",
+   "storyIds": [
+    "story-114"
+   ],
+   "example": "Rather than eliminate every possible trigger at once, his doctor advised a careful test, removing one food group at a time."
+  },
+  {
+   "word": "tuition",
+   "phonetic": "/tuˈɪʃn/",
+   "meaning": "n. 学费；教学",
+   "storyIds": [
+    "story-041"
+   ],
+   "example": "Instead of exaggerating her achievements, she described how she had tutored younger children and saved money for her tuition."
+  },
+  {
+   "word": "unbearable",
+   "phonetic": "/ʌnˈberəbl/",
+   "meaning": "adj. 难以忍受的",
+   "storyIds": [
+    "story-112"
+   ],
+   "example": "The first evening felt unbearable."
+  },
+  {
+   "word": "underpass",
+   "phonetic": "/ˈʌndərpæs/",
+   "meaning": "n. 地下通道",
+   "storyIds": [
+    "story-097"
+   ],
+   "example": "Every evening, commuters hurried through the dark underpass beneath the railway, their footsteps echoing off the concrete."
+  },
+  {
+   "word": "unfamiliar",
+   "phonetic": "/ˌʌnfəˈmɪliər/",
+   "meaning": "adj. 不熟悉的；陌生的",
+   "storyIds": [
+    "story-066"
+   ],
+   "example": "He found the unfamiliar custom challenging at first, but the warm aroma of soup and the family's generous laughter soon made him feel at home."
+  },
+  {
+   "word": "upstream",
+   "phonetic": "/ˌʌpˈstriːm/",
+   "meaning": "adv. 向上游；adj. 上游的",
+   "storyIds": [
+    "story-084"
+   ],
+   "example": "Last spring, a biologist filmed an otter swimming upstream for the first time in decades."
+  },
+  {
+   "word": "urban",
+   "phonetic": "/ˈɜːrbən/",
+   "meaning": "adj. 城市的；都市的",
+   "storyIds": [
+    "story-054"
+   ],
+   "example": "On the roof of an old parking garage, a community group transformed a concrete space into a small urban farm."
+  },
+  {
+   "word": "urgent",
+   "phonetic": "/ˈɜːrdʒənt/",
+   "meaning": "adj. 紧急的；急迫的",
+   "storyIds": [
+    "story-093"
+   ],
+   "example": "The voice on the phone sounded exactly like him: he was in trouble and needed money urgently."
+  },
+  {
+   "word": "vacancy",
+   "phonetic": "/ˈveɪkənsi/",
+   "meaning": "n. 空缺；空职",
+   "storyIds": [
+    "story-019"
+   ],
+   "example": "She met every qualification and was clearly competent, yet the vacancy went to another candidate."
+  },
+  {
+   "word": "vaccine",
+   "phonetic": "/vækˈsiːn/",
+   "meaning": "n. 疫苗",
+   "storyIds": [
+    "story-104"
+   ],
+   "example": "Rumors spread that the vaccine could cause the illness it prevented."
+  },
+  {
+   "word": "variety",
+   "phonetic": "/vəˈraɪəti/",
+   "meaning": "n. 品种；多样性",
+   "storyIds": [
+    "story-110"
+   ],
+   "example": "In a quiet vault far from any farm, a seed bank stores thousands of crop varieties in sealed, cold rooms."
+  },
+  {
+   "word": "vast",
+   "phonetic": "/væst/",
+   "meaning": "adj. 广阔的；巨大的",
+   "storyIds": [
+    "story-046"
+   ],
+   "example": "The vast white plain stretched to the horizon without a single tree or building."
+  },
+  {
+   "word": "vendor",
+   "phonetic": "/ˈvendər/",
+   "meaning": "n. 小贩；摊主",
+   "storyIds": [
+    "story-078"
+   ],
+   "example": "For generations, street vendors sold noodles and fruit in the old night market."
+  },
+  {
+   "word": "verify",
+   "phonetic": "/ˈverɪfaɪ/",
+   "meaning": "v. 核实；证实",
+   "storyIds": [
+    "story-013",
+    "story-093"
+   ],
+   "example": "The mayor then demanded a transparent review and stricter rules: cameras could remain, but a human had to verify any match before action."
+  },
+  {
+   "word": "versatile",
+   "phonetic": "/ˈvɜːrsətl/",
+   "meaning": "adj. 多才多艺的；多用途的",
+   "storyIds": [
+    "story-009"
+   ],
+   "example": "She worked eagerly, proud of her versatile drawing skills, yet her first draft was returned covered in red notes."
+  },
+  {
+   "word": "vibrant",
+   "phonetic": "/ˈvaɪbrənt/",
+   "meaning": "adj. 鲜艳的；充满活力的",
+   "storyIds": [
+    "story-020"
+   ],
+   "example": "Some wanted scenes of local history; others preferred abstract shapes in vibrant colors."
+  },
+  {
+   "word": "viral",
+   "phonetic": "/ˈvaɪrəl/",
+   "meaning": "adj. 病毒式传播的；病毒的",
+   "storyIds": [
+    "story-063"
+   ],
+   "example": "A short video of a mayor shouting insults at voters went viral, and millions shared it before anyone checked the source."
+  },
+  {
+   "word": "virus",
+   "phonetic": "/ˈvaɪrəs/",
+   "meaning": "n. 病毒",
+   "storyIds": [
+    "story-104"
+   ],
+   "example": "He spoke with a pharmacist, read the clinic's official information, and learned that the vaccine contains only inactivated fragments of the virus."
+  },
+  {
+   "word": "visibility",
+   "phonetic": "/ˌvɪzəˈbɪləti/",
+   "meaning": "n. 能见度；可见性",
+   "storyIds": [
+    "story-095"
+   ],
+   "example": "After an hour, the path vanished in fog and visibility fell to a few meters."
+  },
+  {
+   "word": "visual",
+   "phonetic": "/ˈvɪʒuəl/",
+   "meaning": "adj. 视觉的；视力的",
+   "storyIds": [
+    "story-073",
+    "story-119"
+   ],
+   "example": "Engineers have designed a pair of smart glasses to assist people with visual impairments."
+  },
+  {
+   "word": "vocabulary",
+   "phonetic": "/vəˈkæbjəleri/",
+   "meaning": "n. 词汇；词汇量",
+   "storyIds": [
+    "story-079"
+   ],
+   "example": "Linguists study such journeys to understand how trade, migration, and conquest reshape vocabulary."
+  },
+  {
+   "word": "vulnerable",
+   "phonetic": "/ˈvʌlnərəbl/",
+   "meaning": "adj. 易受攻击的；脆弱的",
+   "storyIds": [
+    "story-023",
+    "story-099"
+   ],
+   "example": "She also advised him to encrypt important files and to update his software regularly, since outdated programs are vulnerable to attacks."
+  },
+  {
+   "word": "waitlist",
+   "phonetic": "/ˈweɪtlɪst/",
+   "meaning": "n. 等候名单",
+   "storyIds": [
+    "story-101"
+   ],
+   "example": "The system placed her on a waitlist with forty other students."
+  },
+  {
+   "word": "wearable",
+   "phonetic": "/ˈwerəbl/",
+   "meaning": "adj. 可穿戴的；n. 可穿戴设备",
+   "storyIds": [
+    "story-073"
+   ],
+   "example": "Developers are now testing a wearable version that reads street signs aloud."
+  },
+  {
+   "word": "wellbeing",
+   "phonetic": "/ˈwelbiːɪŋ/",
+   "meaning": "n. 健康；幸福",
+   "storyIds": [
+    "story-080"
+   ],
+   "example": "Priya now leaves on time most days, and she has started a lunchtime walking group to support everyone's wellbeing."
+  },
+  {
+   "word": "wetland",
+   "phonetic": "/ˈwetlənd/",
+   "meaning": "n. 湿地",
+   "storyIds": [
+    "story-064"
+   ],
+   "example": "Within five years, the beaver dams had created small wetlands that stored water through the dry season."
+  },
+  {
+   "word": "withdrawal",
+   "phonetic": "/wɪðˈdrɔːəl/",
+   "meaning": "n. 戒断；撤回；取款",
+   "storyIds": [
+    "story-055"
+   ],
+   "example": "A nurse explained that he had developed a mild dependency; quitting in an abrupt way can trigger withdrawal symptoms such as fatigue and poor concentration."
+  },
+  {
+   "word": "workload",
+   "phonetic": "/ˈwɜːrkloʊd/",
+   "meaning": "n. 工作量；工作负担",
+   "storyIds": [
+    "story-080"
+   ],
+   "example": "Her workload had doubled, yet her salary had not changed."
+  },
+  {
+   "word": "yeast",
+   "phonetic": "/jiːst/",
+   "meaning": "n. 酵母",
+   "storyIds": [
+    "story-115"
+   ],
+   "example": "The class also learned that fresh yeast needs time and warmth, not hurry."
+  },
+  {
+   "word": "yield",
+   "phonetic": "/jiːld/",
+   "meaning": "n. 产量；收益率；v. 产生",
+   "storyIds": [
+    "story-091"
+   ],
+   "example": "Mei spent months trying to raise the yield of a chemical reaction."
+  }
+ ]
+}

@@ -1,0 +1,1416 @@
+{
+  "meta": {
+    "title": "药丸星球 · 349 思维导图",
+    "generator": "jsMind 0.9.1",
+    "count": 7
+  },
+  "maps": [
+    {
+      "id": "pharmacology",
+      "title": "药理学 · 知识骨架",
+      "description": "按系统梳理 349 药理学高频框架，适合先搭骨架再填细节。",
+      "tag": "药理",
+      "root": {
+        "id": "root",
+        "topic": "药理学",
+        "children": [
+          {
+            "topic": "总论",
+            "children": [
+              {
+                "topic": "药效学",
+                "children": [
+                  {
+                    "topic": "作用机制与受体理论",
+                    "children": [],
+                    "id": "pharmacology-3"
+                  },
+                  {
+                    "topic": "量效关系（效价强度/效能）",
+                    "children": [],
+                    "id": "pharmacology-4"
+                  },
+                  {
+                    "topic": "不良反应分类",
+                    "children": [],
+                    "id": "pharmacology-5"
+                  },
+                  {
+                    "topic": "竞争性与非竞争性拮抗",
+                    "children": [],
+                    "id": "pharmacology-6"
+                  }
+                ],
+                "id": "pharmacology-2"
+              },
+              {
+                "topic": "药动学",
+                "children": [
+                  {
+                    "topic": "体内过程 ADME",
+                    "children": [],
+                    "id": "pharmacology-8"
+                  },
+                  {
+                    "topic": "房室模型",
+                    "children": [],
+                    "id": "pharmacology-9"
+                  },
+                  {
+                    "topic": "一级与零级消除",
+                    "children": [],
+                    "id": "pharmacology-10"
+                  },
+                  {
+                    "topic": "关键参数：t½、CL、Vd、AUC、F",
+                    "children": [],
+                    "id": "pharmacology-11"
+                  }
+                ],
+                "id": "pharmacology-7"
+              },
+              {
+                "topic": "影响因素",
+                "children": [
+                  {
+                    "topic": "药物因素",
+                    "children": [],
+                    "id": "pharmacology-13"
+                  },
+                  {
+                    "topic": "机体因素",
+                    "children": [],
+                    "id": "pharmacology-14"
+                  },
+                  {
+                    "topic": "时间与配伍",
+                    "children": [],
+                    "id": "pharmacology-15"
+                  }
+                ],
+                "id": "pharmacology-12"
+              }
+            ],
+            "id": "pharmacology-1"
+          },
+          {
+            "topic": "传出神经系统",
+            "children": [
+              {
+                "topic": "胆碱受体激动药与阻断药",
+                "children": [],
+                "id": "pharmacology-17"
+              },
+              {
+                "topic": "肾上腺素受体激动药与阻断药",
+                "children": [],
+                "id": "pharmacology-18"
+              },
+              {
+                "topic": "传出神经药分类与代表药",
+                "children": [],
+                "id": "pharmacology-19"
+              }
+            ],
+            "id": "pharmacology-16"
+          },
+          {
+            "topic": "中枢神经系统",
+            "children": [
+              {
+                "topic": "镇静催眠与抗癫痫",
+                "children": [],
+                "id": "pharmacology-21"
+              },
+              {
+                "topic": "抗精神失常药",
+                "children": [],
+                "id": "pharmacology-22"
+              },
+              {
+                "topic": "镇痛药",
+                "children": [],
+                "id": "pharmacology-23"
+              },
+              {
+                "topic": "解热镇痛抗炎药",
+                "children": [],
+                "id": "pharmacology-24"
+              },
+              {
+                "topic": "中枢兴奋药",
+                "children": [],
+                "id": "pharmacology-25"
+              }
+            ],
+            "id": "pharmacology-20"
+          },
+          {
+            "topic": "心血管系统",
+            "children": [
+              {
+                "topic": "抗高血压药",
+                "children": [],
+                "id": "pharmacology-27"
+              },
+              {
+                "topic": "抗心绞痛药",
+                "children": [],
+                "id": "pharmacology-28"
+              },
+              {
+                "topic": "抗心律失常药",
+                "children": [],
+                "id": "pharmacology-29"
+              },
+              {
+                "topic": "抗心力衰竭药",
+                "children": [],
+                "id": "pharmacology-30"
+              },
+              {
+                "topic": "调血脂与抗凝血药",
+                "children": [],
+                "id": "pharmacology-31"
+              }
+            ],
+            "id": "pharmacology-26"
+          },
+          {
+            "topic": "内分泌系统",
+            "children": [
+              {
+                "topic": "糖皮质激素",
+                "children": [],
+                "id": "pharmacology-33"
+              },
+              {
+                "topic": "甲状腺激素与抗甲状腺药",
+                "children": [],
+                "id": "pharmacology-34"
+              },
+              {
+                "topic": "胰岛素与口服降糖药",
+                "children": [],
+                "id": "pharmacology-35"
+              },
+              {
+                "topic": "性激素类",
+                "children": [],
+                "id": "pharmacology-36"
+              }
+            ],
+            "id": "pharmacology-32"
+          },
+          {
+            "topic": "化学治疗药物",
+            "children": [
+              {
+                "topic": "β-内酰胺类",
+                "children": [],
+                "id": "pharmacology-38"
+              },
+              {
+                "topic": "大环内酯类",
+                "children": [],
+                "id": "pharmacology-39"
+              },
+              {
+                "topic": "氨基糖苷类",
+                "children": [],
+                "id": "pharmacology-40"
+              },
+              {
+                "topic": "四环素与氯霉素",
+                "children": [],
+                "id": "pharmacology-41"
+              },
+              {
+                "topic": "喹诺酮与磺胺类",
+                "children": [],
+                "id": "pharmacology-42"
+              },
+              {
+                "topic": "抗结核药",
+                "children": [],
+                "id": "pharmacology-43"
+              },
+              {
+                "topic": "抗真菌与抗病毒药",
+                "children": [],
+                "id": "pharmacology-44"
+              },
+              {
+                "topic": "抗肿瘤药",
+                "children": [],
+                "id": "pharmacology-45"
+              }
+            ],
+            "id": "pharmacology-37"
+          },
+          {
+            "topic": "其他系统",
+            "children": [
+              {
+                "topic": "组胺与抗过敏药",
+                "children": [],
+                "id": "pharmacology-47"
+              },
+              {
+                "topic": "平喘药",
+                "children": [],
+                "id": "pharmacology-48"
+              },
+              {
+                "topic": "消化系统药",
+                "children": [],
+                "id": "pharmacology-49"
+              },
+              {
+                "topic": "子宫兴奋药与解毒药",
+                "children": [],
+                "id": "pharmacology-50"
+              }
+            ],
+            "id": "pharmacology-46"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pharmaceutics",
+      "title": "药剂学 · 剂型与方法",
+      "description": "剂型—辅料—工艺—质量—体内过程一条线串起药剂学。",
+      "tag": "药剂",
+      "root": {
+        "id": "root",
+        "topic": "药剂学",
+        "children": [
+          {
+            "topic": "基础",
+            "children": [
+              {
+                "topic": "剂型分类与作用",
+                "children": [],
+                "id": "pharmaceutics-2"
+              },
+              {
+                "topic": "表面活性剂（HLB/CMC）",
+                "children": [],
+                "id": "pharmaceutics-3"
+              },
+              {
+                "topic": "流变学与粉体学",
+                "children": [],
+                "id": "pharmaceutics-4"
+              },
+              {
+                "topic": "药典与质量标准",
+                "children": [],
+                "id": "pharmaceutics-5"
+              }
+            ],
+            "id": "pharmaceutics-1"
+          },
+          {
+            "topic": "液体剂型",
+            "children": [
+              {
+                "topic": "溶液剂与糖浆剂",
+                "children": [],
+                "id": "pharmaceutics-7"
+              },
+              {
+                "topic": "混悬剂（沉降/絮凝）",
+                "children": [],
+                "id": "pharmaceutics-8"
+              },
+              {
+                "topic": "乳剂（O/W、W/O、乳化剂）",
+                "children": [],
+                "id": "pharmaceutics-9"
+              },
+              {
+                "topic": "注射剂（溶剂/附加剂/渗透压）",
+                "children": [],
+                "id": "pharmaceutics-10"
+              },
+              {
+                "topic": "滴眼剂与洗剂",
+                "children": [],
+                "id": "pharmaceutics-11"
+              }
+            ],
+            "id": "pharmaceutics-6"
+          },
+          {
+            "topic": "灭菌与无菌",
+            "children": [
+              {
+                "topic": "物理灭菌法",
+                "children": [],
+                "id": "pharmaceutics-13"
+              },
+              {
+                "topic": "无菌操作与无菌检查",
+                "children": [],
+                "id": "pharmaceutics-14"
+              },
+              {
+                "topic": "F0 值与灭菌验证",
+                "children": [],
+                "id": "pharmaceutics-15"
+              },
+              {
+                "topic": "热原与内毒素",
+                "children": [],
+                "id": "pharmaceutics-16"
+              }
+            ],
+            "id": "pharmaceutics-12"
+          },
+          {
+            "topic": "固体剂型",
+            "children": [
+              {
+                "topic": "散剂与颗粒剂",
+                "children": [],
+                "id": "pharmaceutics-18"
+              },
+              {
+                "topic": "片剂：辅料与制备",
+                "children": [],
+                "id": "pharmaceutics-19"
+              },
+              {
+                "topic": "片剂：包衣与质量检查",
+                "children": [],
+                "id": "pharmaceutics-20"
+              },
+              {
+                "topic": "胶囊剂",
+                "children": [],
+                "id": "pharmaceutics-21"
+              },
+              {
+                "topic": "滴丸与膜剂",
+                "children": [],
+                "id": "pharmaceutics-22"
+              }
+            ],
+            "id": "pharmaceutics-17"
+          },
+          {
+            "topic": "半固体与腔道",
+            "children": [
+              {
+                "topic": "软膏剂与乳膏剂",
+                "children": [],
+                "id": "pharmaceutics-24"
+              },
+              {
+                "topic": "凝胶剂",
+                "children": [],
+                "id": "pharmaceutics-25"
+              },
+              {
+                "topic": "栓剂",
+                "children": [],
+                "id": "pharmaceutics-26"
+              },
+              {
+                "topic": "气雾剂与喷雾剂",
+                "children": [],
+                "id": "pharmaceutics-27"
+              }
+            ],
+            "id": "pharmaceutics-23"
+          },
+          {
+            "topic": "新型给药系统",
+            "children": [
+              {
+                "topic": "缓控释制剂",
+                "children": [],
+                "id": "pharmaceutics-29"
+              },
+              {
+                "topic": "靶向制剂",
+                "children": [],
+                "id": "pharmaceutics-30"
+              },
+              {
+                "topic": "经皮给药",
+                "children": [],
+                "id": "pharmaceutics-31"
+              },
+              {
+                "topic": "脂质体与包合物",
+                "children": [],
+                "id": "pharmaceutics-32"
+              },
+              {
+                "topic": "微囊、微球与纳米粒",
+                "children": [],
+                "id": "pharmaceutics-33"
+              }
+            ],
+            "id": "pharmaceutics-28"
+          },
+          {
+            "topic": "生物药剂学与药动学",
+            "children": [
+              {
+                "topic": "吸收与生物利用度",
+                "children": [],
+                "id": "pharmaceutics-35"
+              },
+              {
+                "topic": "分布与蛋白结合",
+                "children": [],
+                "id": "pharmaceutics-36"
+              },
+              {
+                "topic": "代谢与排泄",
+                "children": [],
+                "id": "pharmaceutics-37"
+              },
+              {
+                "topic": "生物等效性",
+                "children": [],
+                "id": "pharmaceutics-38"
+              },
+              {
+                "topic": "房室模型与给药方案",
+                "children": [],
+                "id": "pharmaceutics-39"
+              }
+            ],
+            "id": "pharmaceutics-34"
+          },
+          {
+            "topic": "稳定性与配伍",
+            "children": [
+              {
+                "topic": "水解与氧化",
+                "children": [],
+                "id": "pharmaceutics-41"
+              },
+              {
+                "topic": "稳定化措施",
+                "children": [],
+                "id": "pharmaceutics-42"
+              },
+              {
+                "topic": "配伍变化",
+                "children": [],
+                "id": "pharmaceutics-43"
+              }
+            ],
+            "id": "pharmaceutics-40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "analysis",
+      "title": "药物分析 · 方法体系",
+      "description": "从药典标准到方法学验证与典型药物分析。",
+      "tag": "药分",
+      "root": {
+        "id": "root",
+        "topic": "药物分析",
+        "children": [
+          {
+            "topic": "药品标准",
+            "children": [
+              {
+                "topic": "中国药典结构：凡例、正文、通则、索引",
+                "children": [],
+                "id": "analysis-2"
+              },
+              {
+                "topic": "国家药品标准与注册标准",
+                "children": [],
+                "id": "analysis-3"
+              },
+              {
+                "topic": "检验工作基本程序",
+                "children": [],
+                "id": "analysis-4"
+              }
+            ],
+            "id": "analysis-1"
+          },
+          {
+            "topic": "鉴别",
+            "children": [
+              {
+                "topic": "化学鉴别法",
+                "children": [],
+                "id": "analysis-6"
+              },
+              {
+                "topic": "紫外-可见与红外光谱",
+                "children": [],
+                "id": "analysis-7"
+              },
+              {
+                "topic": "薄层色谱与高效液相色谱",
+                "children": [],
+                "id": "analysis-8"
+              },
+              {
+                "topic": "生物学鉴别",
+                "children": [],
+                "id": "analysis-9"
+              }
+            ],
+            "id": "analysis-5"
+          },
+          {
+            "topic": "杂质检查",
+            "children": [
+              {
+                "topic": "一般杂质的检查方法",
+                "children": [],
+                "id": "analysis-11"
+              },
+              {
+                "topic": "特殊杂质与有关物质",
+                "children": [],
+                "id": "analysis-12"
+              },
+              {
+                "topic": "杂质限量计算",
+                "children": [],
+                "id": "analysis-13"
+              },
+              {
+                "topic": "重金属、砷盐、氯化物、硫酸盐",
+                "children": [],
+                "id": "analysis-14"
+              }
+            ],
+            "id": "analysis-10"
+          },
+          {
+            "topic": "含量测定",
+            "children": [
+              {
+                "topic": "容量分析法",
+                "children": [],
+                "id": "analysis-16"
+              },
+              {
+                "topic": "紫外-可见分光光度法",
+                "children": [],
+                "id": "analysis-17"
+              },
+              {
+                "topic": "荧光分析法",
+                "children": [],
+                "id": "analysis-18"
+              },
+              {
+                "topic": "高效液相色谱法",
+                "children": [],
+                "id": "analysis-19"
+              },
+              {
+                "topic": "气相色谱与联用技术",
+                "children": [],
+                "id": "analysis-20"
+              }
+            ],
+            "id": "analysis-15"
+          },
+          {
+            "topic": "方法学验证",
+            "children": [
+              {
+                "topic": "准确度与精密度",
+                "children": [],
+                "id": "analysis-22"
+              },
+              {
+                "topic": "专属性与线性范围",
+                "children": [],
+                "id": "analysis-23"
+              },
+              {
+                "topic": "检测限与定量限",
+                "children": [],
+                "id": "analysis-24"
+              },
+              {
+                "topic": "耐用性与系统适用性",
+                "children": [],
+                "id": "analysis-25"
+              }
+            ],
+            "id": "analysis-21"
+          },
+          {
+            "topic": "制剂分析与体内分析",
+            "children": [
+              {
+                "topic": "片剂分析",
+                "children": [],
+                "id": "analysis-27"
+              },
+              {
+                "topic": "注射剂分析",
+                "children": [],
+                "id": "analysis-28"
+              },
+              {
+                "topic": "溶出度与释放度",
+                "children": [],
+                "id": "analysis-29"
+              },
+              {
+                "topic": "含量均匀度",
+                "children": [],
+                "id": "analysis-30"
+              },
+              {
+                "topic": "生物样品前处理与方法验证",
+                "children": [],
+                "id": "analysis-31"
+              }
+            ],
+            "id": "analysis-26"
+          },
+          {
+            "topic": "典型药物",
+            "children": [
+              {
+                "topic": "芳酸与芳胺类",
+                "children": [],
+                "id": "analysis-33"
+              },
+              {
+                "topic": "巴比妥类",
+                "children": [],
+                "id": "analysis-34"
+              },
+              {
+                "topic": "抗生素类",
+                "children": [],
+                "id": "analysis-35"
+              },
+              {
+                "topic": "生物碱类",
+                "children": [],
+                "id": "analysis-36"
+              },
+              {
+                "topic": "维生素与甾体激素",
+                "children": [],
+                "id": "analysis-37"
+              }
+            ],
+            "id": "analysis-32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "medchem",
+      "title": "药物化学 · 结构与活性",
+      "description": "抓住结构、构效关系、作用机制和代谢四条主线。",
+      "tag": "药化",
+      "root": {
+        "id": "root",
+        "topic": "药物化学",
+        "children": [
+          {
+            "topic": "总论",
+            "children": [
+              {
+                "topic": "药物靶点与作用方式",
+                "children": [],
+                "id": "medchem-2"
+              },
+              {
+                "topic": "构效关系与结构优化",
+                "children": [],
+                "id": "medchem-3"
+              },
+              {
+                "topic": "前药与软药",
+                "children": [],
+                "id": "medchem-4"
+              },
+              {
+                "topic": "手性药物",
+                "children": [],
+                "id": "medchem-5"
+              },
+              {
+                "topic": "药物代谢与成药性",
+                "children": [],
+                "id": "medchem-6"
+              }
+            ],
+            "id": "medchem-1"
+          },
+          {
+            "topic": "新药研究",
+            "children": [
+              {
+                "topic": "先导化合物发现",
+                "children": [],
+                "id": "medchem-8"
+              },
+              {
+                "topic": "先导化合物优化",
+                "children": [],
+                "id": "medchem-9"
+              },
+              {
+                "topic": "临床试验分期",
+                "children": [],
+                "id": "medchem-10"
+              },
+              {
+                "topic": "新药开发流程",
+                "children": [],
+                "id": "medchem-11"
+              }
+            ],
+            "id": "medchem-7"
+          },
+          {
+            "topic": "中枢神经系统药物",
+            "children": [
+              {
+                "topic": "镇静催眠药",
+                "children": [],
+                "id": "medchem-13"
+              },
+              {
+                "topic": "抗癫痫药",
+                "children": [],
+                "id": "medchem-14"
+              },
+              {
+                "topic": "抗精神病药",
+                "children": [],
+                "id": "medchem-15"
+              },
+              {
+                "topic": "抗抑郁药",
+                "children": [],
+                "id": "medchem-16"
+              },
+              {
+                "topic": "镇痛药",
+                "children": [],
+                "id": "medchem-17"
+              },
+              {
+                "topic": "局麻药",
+                "children": [],
+                "id": "medchem-18"
+              }
+            ],
+            "id": "medchem-12"
+          },
+          {
+            "topic": "外周与心血管",
+            "children": [
+              {
+                "topic": "拟胆碱药与抗胆碱药",
+                "children": [],
+                "id": "medchem-20"
+              },
+              {
+                "topic": "肾上腺素受体药",
+                "children": [],
+                "id": "medchem-21"
+              },
+              {
+                "topic": "ACEI 与 ARB",
+                "children": [],
+                "id": "medchem-22"
+              },
+              {
+                "topic": "钙通道阻滞剂",
+                "children": [],
+                "id": "medchem-23"
+              },
+              {
+                "topic": "β受体阻断剂",
+                "children": [],
+                "id": "medchem-24"
+              },
+              {
+                "topic": "调血脂药",
+                "children": [],
+                "id": "medchem-25"
+              },
+              {
+                "topic": "抗凝与抗血小板药",
+                "children": [],
+                "id": "medchem-26"
+              }
+            ],
+            "id": "medchem-19"
+          },
+          {
+            "topic": "抗感染药",
+            "children": [
+              {
+                "topic": "磺胺类与抗菌增效剂",
+                "children": [],
+                "id": "medchem-28"
+              },
+              {
+                "topic": "喹诺酮类",
+                "children": [],
+                "id": "medchem-29"
+              },
+              {
+                "topic": "β-内酰胺类",
+                "children": [],
+                "id": "medchem-30"
+              },
+              {
+                "topic": "四环素与大环内酯类",
+                "children": [],
+                "id": "medchem-31"
+              },
+              {
+                "topic": "氨基糖苷类",
+                "children": [],
+                "id": "medchem-32"
+              },
+              {
+                "topic": "抗结核药",
+                "children": [],
+                "id": "medchem-33"
+              },
+              {
+                "topic": "抗真菌与抗病毒药",
+                "children": [],
+                "id": "medchem-34"
+              }
+            ],
+            "id": "medchem-27"
+          },
+          {
+            "topic": "抗肿瘤药",
+            "children": [
+              {
+                "topic": "烷化剂",
+                "children": [],
+                "id": "medchem-36"
+              },
+              {
+                "topic": "抗代谢药",
+                "children": [],
+                "id": "medchem-37"
+              },
+              {
+                "topic": "铂类配合物",
+                "children": [],
+                "id": "medchem-38"
+              },
+              {
+                "topic": "抗肿瘤抗生素",
+                "children": [],
+                "id": "medchem-39"
+              },
+              {
+                "topic": "微管蛋白抑制剂",
+                "children": [],
+                "id": "medchem-40"
+              },
+              {
+                "topic": "分子靶向药",
+                "children": [],
+                "id": "medchem-41"
+              }
+            ],
+            "id": "medchem-35"
+          },
+          {
+            "topic": "激素与维生素",
+            "children": [
+              {
+                "topic": "甾体激素",
+                "children": [],
+                "id": "medchem-43"
+              },
+              {
+                "topic": "降糖药",
+                "children": [],
+                "id": "medchem-44"
+              },
+              {
+                "topic": "甲状腺与抗甲状腺药",
+                "children": [],
+                "id": "medchem-45"
+              },
+              {
+                "topic": "维生素类",
+                "children": [],
+                "id": "medchem-46"
+              }
+            ],
+            "id": "medchem-42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "admin",
+      "title": "药事管理学 · 法规地图",
+      "description": "按药品全生命周期串联药事管理核心制度。",
+      "tag": "药管",
+      "root": {
+        "id": "root",
+        "topic": "药事管理学",
+        "children": [
+          {
+            "topic": "总论",
+            "children": [
+              {
+                "topic": "药品的定义、分类与特殊性",
+                "children": [],
+                "id": "admin-2"
+              },
+              {
+                "topic": "药事管理的原则与作用",
+                "children": [],
+                "id": "admin-3"
+              },
+              {
+                "topic": "药品监督管理体制",
+                "children": [],
+                "id": "admin-4"
+              },
+              {
+                "topic": "《药品管理法》与法律责任",
+                "children": [],
+                "id": "admin-5"
+              }
+            ],
+            "id": "admin-1"
+          },
+          {
+            "topic": "注册与研发",
+            "children": [
+              {
+                "topic": "药品注册分类",
+                "children": [],
+                "id": "admin-7"
+              },
+              {
+                "topic": "临床试验 I–IV 期",
+                "children": [],
+                "id": "admin-8"
+              },
+              {
+                "topic": "GLP 与 GCP",
+                "children": [],
+                "id": "admin-9"
+              },
+              {
+                "topic": "上市许可持有人 MAH",
+                "children": [],
+                "id": "admin-10"
+              }
+            ],
+            "id": "admin-6"
+          },
+          {
+            "topic": "生产与经营",
+            "children": [
+              {
+                "topic": "GMP 核心要求",
+                "children": [],
+                "id": "admin-12"
+              },
+              {
+                "topic": "GSP 核心要求",
+                "children": [],
+                "id": "admin-13"
+              },
+              {
+                "topic": "许可证与委托生产",
+                "children": [],
+                "id": "admin-14"
+              },
+              {
+                "topic": "药品追溯制度",
+                "children": [],
+                "id": "admin-15"
+              }
+            ],
+            "id": "admin-11"
+          },
+          {
+            "topic": "医疗机构药事管理",
+            "children": [
+              {
+                "topic": "药事管理与药物治疗学委员会",
+                "children": [],
+                "id": "admin-17"
+              },
+              {
+                "topic": "处方管理与调剂",
+                "children": [],
+                "id": "admin-18"
+              },
+              {
+                "topic": "静脉用药集中调配",
+                "children": [],
+                "id": "admin-19"
+              },
+              {
+                "topic": "临床药学与合理用药",
+                "children": [],
+                "id": "admin-20"
+              }
+            ],
+            "id": "admin-16"
+          },
+          {
+            "topic": "使用与监测",
+            "children": [
+              {
+                "topic": "基本药物制度",
+                "children": [],
+                "id": "admin-22"
+              },
+              {
+                "topic": "处方药与非处方药分类",
+                "children": [],
+                "id": "admin-23"
+              },
+              {
+                "topic": "药品不良反应监测",
+                "children": [],
+                "id": "admin-24"
+              },
+              {
+                "topic": "药品召回与药物警戒",
+                "children": [],
+                "id": "admin-25"
+              }
+            ],
+            "id": "admin-21"
+          },
+          {
+            "topic": "特殊管理药品",
+            "children": [
+              {
+                "topic": "麻醉药品与精神药品",
+                "children": [],
+                "id": "admin-27"
+              },
+              {
+                "topic": "医疗用毒性药品",
+                "children": [],
+                "id": "admin-28"
+              },
+              {
+                "topic": "放射性药品",
+                "children": [],
+                "id": "admin-29"
+              },
+              {
+                "topic": "药品类易制毒化学品",
+                "children": [],
+                "id": "admin-30"
+              }
+            ],
+            "id": "admin-26"
+          },
+          {
+            "topic": "中药与生物制品",
+            "children": [
+              {
+                "topic": "中药品种保护",
+                "children": [],
+                "id": "admin-32"
+              },
+              {
+                "topic": "中药材与中药饮片管理",
+                "children": [],
+                "id": "admin-33"
+              },
+              {
+                "topic": "生物制品批签发",
+                "children": [],
+                "id": "admin-34"
+              }
+            ],
+            "id": "admin-31"
+          },
+          {
+            "topic": "人员与机构",
+            "children": [
+              {
+                "topic": "执业药师资格制度",
+                "children": [],
+                "id": "admin-36"
+              },
+              {
+                "topic": "药师职责与药学服务",
+                "children": [],
+                "id": "admin-37"
+              },
+              {
+                "topic": "药学职业道德",
+                "children": [],
+                "id": "admin-38"
+              }
+            ],
+            "id": "admin-35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "english",
+      "title": "英语 · 六级备考",
+      "description": "单词放进故事里记，输入和输出一起练。",
+      "tag": "英语",
+      "root": {
+        "id": "root",
+        "topic": "英语六级",
+        "children": [
+          {
+            "topic": "词汇",
+            "children": [
+              {
+                "topic": "六级核心词",
+                "children": [],
+                "id": "english-2"
+              },
+              {
+                "topic": "词根词缀",
+                "children": [],
+                "id": "english-3"
+              },
+              {
+                "topic": "熟词僻义",
+                "children": [],
+                "id": "english-4"
+              },
+              {
+                "topic": "故事语境记忆",
+                "children": [],
+                "id": "english-5"
+              }
+            ],
+            "id": "english-1"
+          },
+          {
+            "topic": "题型",
+            "children": [
+              {
+                "topic": "写作",
+                "children": [],
+                "id": "english-7"
+              },
+              {
+                "topic": "听力",
+                "children": [],
+                "id": "english-8"
+              },
+              {
+                "topic": "阅读：选词填空",
+                "children": [],
+                "id": "english-9"
+              },
+              {
+                "topic": "阅读：长篇匹配",
+                "children": [],
+                "id": "english-10"
+              },
+              {
+                "topic": "阅读：仔细阅读",
+                "children": [],
+                "id": "english-11"
+              },
+              {
+                "topic": "翻译",
+                "children": [],
+                "id": "english-12"
+              }
+            ],
+            "id": "english-6"
+          },
+          {
+            "topic": "复习方法",
+            "children": [
+              {
+                "topic": "每日新词 + 旧词复习",
+                "children": [],
+                "id": "english-14"
+              },
+              {
+                "topic": "真题精读",
+                "children": [],
+                "id": "english-15"
+              },
+              {
+                "topic": "错题词汇本",
+                "children": [],
+                "id": "english-16"
+              },
+              {
+                "topic": "输出：造句与复述",
+                "children": [],
+                "id": "english-17"
+              }
+            ],
+            "id": "english-13"
+          },
+          {
+            "topic": "349 备考节奏",
+            "children": [
+              {
+                "topic": "碎片时间背词",
+                "children": [],
+                "id": "english-19"
+              },
+              {
+                "topic": "睡前读一篇故事",
+                "children": [],
+                "id": "english-20"
+              },
+              {
+                "topic": "写作与翻译每周各 2 篇",
+                "children": [],
+                "id": "english-21"
+              }
+            ],
+            "id": "english-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "title": "349 冲刺 · 复习规划",
+      "description": "把刷题、错题、速记卡和每日速递组合成日计划。",
+      "tag": "规划",
+      "root": {
+        "id": "root",
+        "topic": "349 冲刺规划",
+        "children": [
+          {
+            "topic": "五套卷使用策略",
+            "children": [
+              {
+                "topic": "第一轮：分科分题型刷",
+                "children": [],
+                "id": "plan-2"
+              },
+              {
+                "topic": "第二轮：限时套卷",
+                "children": [],
+                "id": "plan-3"
+              },
+              {
+                "topic": "第三轮：错题回炉",
+                "children": [],
+                "id": "plan-4"
+              },
+              {
+                "topic": "考前：速记卡与思维导图",
+                "children": [],
+                "id": "plan-5"
+              }
+            ],
+            "id": "plan-1"
+          },
+          {
+            "topic": "每日节奏",
+            "children": [
+              {
+                "topic": "早晨：速记卡 15 分钟",
+                "children": [],
+                "id": "plan-7"
+              },
+              {
+                "topic": "上午：药分/药化填空与简答",
+                "children": [],
+                "id": "plan-8"
+              },
+              {
+                "topic": "下午：药理/药剂选择题与判断题",
+                "children": [],
+                "id": "plan-9"
+              },
+              {
+                "topic": "晚上：错题本 + 每日速递 + 英语故事",
+                "children": [],
+                "id": "plan-10"
+              }
+            ],
+            "id": "plan-6"
+          },
+          {
+            "topic": "考前一周",
+            "children": [
+              {
+                "topic": "高频考点过一遍",
+                "children": [],
+                "id": "plan-12"
+              },
+              {
+                "topic": "错题本只看标记题",
+                "children": [],
+                "id": "plan-13"
+              },
+              {
+                "topic": "限时练手保持题感",
+                "children": [],
+                "id": "plan-14"
+              },
+              {
+                "topic": "规律作息，拒绝熬夜",
+                "children": [],
+                "id": "plan-15"
+              }
+            ],
+            "id": "plan-11"
+          },
+          {
+            "topic": "配套工具",
+            "children": [
+              {
+                "topic": "错题本",
+                "children": [],
+                "id": "plan-17"
+              },
+              {
+                "topic": "速记卡",
+                "children": [],
+                "id": "plan-18"
+              },
+              {
+                "topic": "每日速递",
+                "children": [],
+                "id": "plan-19"
+              },
+              {
+                "topic": "Pixel 宠物陪伴",
+                "children": [],
+                "id": "plan-20"
+              }
+            ],
+            "id": "plan-16"
+          }
+        ]
+      }
+    }
+  ]
+}

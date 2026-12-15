@@ -1,0 +1,95 @@
+/* ========== 主题色板：8 套高级撞色，html[data-theme] 切换 ========== */
+html[data-theme="songmo"] {
+  color-scheme: light;
+  --bg: #f4ecdc; --bg-2: #efe2ca; --surface: #fffaf0; --surface-2: #f8eedb; --surface-3: #f0e2c8;
+  --ink: #221a2b; --ink-2: #4d4358; --muted: #7a6e80; --line: #221a2b; --line-soft: #d8c9b2;
+  --accent: #e4573d; --accent-2: #2f8f83; --accent-3: #f2c14e; --on-accent: #fffaf0; --on-accent-2: #fffaf0;
+  --accent-soft: #ffe0d4; --accent-2-soft: #d5efea; --accent-3-soft: #fff0c2;
+  --shadow: #221a2b; --shadow-soft: rgba(34,26,43,.16);
+  --ok: #1f8a5b; --ok-bg: #dff4e6; --bad: #c53b3b; --bad-bg: #ffe2de; --warn: #8a5a00; --warn-bg: #fff0cc; --info: #2563a8; --info-bg: #e2efff;
+  --hero-grad: linear-gradient(135deg, #ffd66b 0%, #ff9d6b 46%, #e4573d 100%);
+  --highlight: #ffe27a; --star: #e8a400; --dot-pattern: rgba(34,26,43,.07);
+}
+html[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #0d1022; --bg-2: #131735; --surface: #181d40; --surface-2: #212855; --surface-3: #2b3368;
+  --ink: #f4f1e8; --ink-2: #c9c7e0; --muted: #9391b4; --line: #a7a4ea; --line-soft: #343b72;
+  --accent: #64f4ff; --accent-2: #ff4fa3; --accent-3: #d6ff4b; --on-accent: #07131f; --on-accent-2: #260719;
+  --accent-soft: #123a4a; --accent-2-soft: #44132c; --accent-3-soft: #2f3a12;
+  --shadow: #03040c; --shadow-soft: rgba(0,0,0,.45);
+  --ok: #6fe6a8; --ok-bg: #123a2b; --bad: #ff8095; --bad-bg: #431421; --warn: #ffd166; --warn-bg: #3a2d0c; --info: #7cc6ff; --info-bg: #102f4c;
+  --hero-grad: linear-gradient(135deg, #2b2dff 0%, #64f4ff 46%, #ff4fa3 100%);
+  --highlight: #d6ff4b; --star: #ffd166; --dot-pattern: rgba(255,255,255,.06);
+}
+html[data-theme="klein"] {
+  color-scheme: light;
+  --bg: #efe9dc; --bg-2: #e5ddcb; --surface: #fffaf2; --surface-2: #f5eddf; --surface-3: #e9dec9;
+  --ink: #111233; --ink-2: #3c3f70; --muted: #6d7099; --line: #111233; --line-soft: #cec6b4;
+  --accent: #1f2fc4; --accent-2: #ff6a2b; --accent-3: #ffdf4d; --on-accent: #fffaf2; --on-accent-2: #1c0e06;
+  --accent-soft: #d9ddff; --accent-2-soft: #ffe1d2; --accent-3-soft: #fff4bd;
+  --shadow: #111233; --shadow-soft: rgba(17,18,51,.18);
+  --ok: #167a55; --ok-bg: #d9f2e5; --bad: #c03232; --bad-bg: #ffe1dc; --warn: #8a5a00; --warn-bg: #fff0c4; --info: #1f2fc4; --info-bg: #e0e4ff;
+  --hero-grad: linear-gradient(135deg, #1f2fc4 0%, #3f57ff 45%, #7a5cff 76%, #ff6a2b 100%);
+  --highlight: #ffe45c; --star: #d99a00; --dot-pattern: rgba(17,18,51,.07);
+}
+html[data-theme="berry"] {
+  color-scheme: dark;
+  --bg: #1b111c; --bg-2: #251624; --surface: #2b1b2d; --surface-2: #39223a; --surface-3: #482c46;
+  --ink: #fff3e4; --ink-2: #e7cede; --muted: #b89cb0; --line: #ffd23f; --line-soft: #553a55;
+  --accent: #ffd23f; --accent-2: #ff6b9a; --accent-3: #b18cff; --on-accent: #2a1424; --on-accent-2: #2a0b17;
+  --accent-soft: #4a3a17; --accent-2-soft: #4c1e33; --accent-3-soft: #33255a;
+  --shadow: #070308; --shadow-soft: rgba(0,0,0,.4);
+  --ok: #7ee0a3; --ok-bg: #173829; --bad: #ff8ea1; --bad-bg: #481a29; --warn: #ffd23f; --warn-bg: #3d3115; --info: #9bc8ff; --info-bg: #1f2c4a;
+  --hero-grad: linear-gradient(135deg, #ff6b9a 0%, #ffd23f 52%, #b18cff 100%);
+  --highlight: #ffd23f; --star: #ffd23f; --dot-pattern: rgba(255,210,63,.06);
+}
+html[data-theme="lab"] {
+  color-scheme: dark;
+  --bg: #0b0c0b; --bg-2: #111411; --surface: #161916; --surface-2: #1e231e; --surface-3: #272e27;
+  --ink: #f2f5ee; --ink-2: #c7cec2; --muted: #8d9787; --line: #c8ff3d; --line-soft: #2f3a2c;
+  --accent: #c8ff3d; --accent-2: #ff3ec8; --accent-3: #3de8ff; --on-accent: #10140a; --on-accent-2: #1d0518;
+  --accent-soft: #2a3612; --accent-2-soft: #3f1034; --accent-3-soft: #0f2e36;
+  --shadow: #000; --shadow-soft: rgba(0,0,0,.5);
+  --ok: #a3f472; --ok-bg: #1c2e13; --bad: #ff6b8e; --bad-bg: #3b1120; --warn: #ffd23f; --warn-bg: #30290d; --info: #5fe1ff; --info-bg: #102b33;
+  --hero-grad: linear-gradient(135deg, #c8ff3d 0%, #3de8ff 50%, #ff3ec8 100%);
+  --highlight: #ff3ec8; --star: #c8ff3d; --dot-pattern: rgba(200,255,61,.05);
+}
+html[data-theme="terracotta"] {
+  color-scheme: light;
+  --bg: #f2e1ce; --bg-2: #ead4bd; --surface: #fff7ee; --surface-2: #f7e8d9; --surface-3: #edd8c2;
+  --ink: #2c1e19; --ink-2: #5b4337; --muted: #8b7061; --line: #2c1e19; --line-soft: #d6bfa7;
+  --accent: #c65a2e; --accent-2: #1c8c86; --accent-3: #e9b44c; --on-accent: #fff8f0; --on-accent-2: #fff8f0;
+  --accent-soft: #fbdccc; --accent-2-soft: #cdebe6; --accent-3-soft: #fcecc7;
+  --shadow: #2c1e19; --shadow-soft: rgba(44,30,25,.18);
+  --ok: #1c7f5e; --ok-bg: #d9efe3; --bad: #b84030; --bad-bg: #fbe0d8; --warn: #86590b; --warn-bg: #fbeecb; --info: #22628f; --info-bg: #dcebf5;
+  --hero-grad: linear-gradient(135deg, #e9b44c 0%, #dd8150 42%, #c65a2e 68%, #1c8c86 100%);
+  --highlight: #f7d47a; --star: #c98a00; --dot-pattern: rgba(44,30,25,.07);
+}
+html[data-theme="sakura"] {
+  color-scheme: light;
+  --bg: #fbe7ed; --bg-2: #f6d9e3; --surface: #fffaf8; --surface-2: #fdeef2; --surface-3: #f5dbe4;
+  --ink: #1c2048; --ink-2: #454a7d; --muted: #837b9e; --line: #1c2048; --line-soft: #e4c7d4;
+  --accent: #e24f7a; --accent-2: #24306f; --accent-3: #ffc0d0; --on-accent: #fffaf8; --on-accent-2: #fffaf8;
+  --accent-soft: #ffdbe5; --accent-2-soft: #d7dbf5; --accent-3-soft: #ffe8ee;
+  --shadow: #1c2048; --shadow-soft: rgba(28,32,72,.18);
+  --ok: #1a7d5c; --ok-bg: #d9f1e5; --bad: #bf3349; --bad-bg: #ffe0e5; --warn: #87590a; --warn-bg: #fff0cc; --info: #24306f; --info-bg: #e0e5ff;
+  --hero-grad: linear-gradient(135deg, #ffc0d0 0%, #ff8fae 44%, #e24f7a 64%, #24306f 100%);
+  --highlight: #ffd0dc; --star: #d98a00; --dot-pattern: rgba(28,32,72,.06);
+}
+html[data-theme="citrus"] {
+  color-scheme: light;
+  --bg: #f7f0cd; --bg-2: #efe5b5; --surface: #fffbea; --surface-2: #f7f0d3; --surface-3: #ece2bd;
+  --ink: #261c40; --ink-2: #4f426f; --muted: #7f739a; --line: #261c40; --line-soft: #d5cb9c;
+  --accent: #6b3fd4; --accent-2: #a9cc22; --accent-3: #ffb02e; --on-accent: #fffbea; --on-accent-2: #1f2900;
+  --accent-soft: #e0d4fb; --accent-2-soft: #e7f3bc; --accent-3-soft: #ffe7bd;
+  --shadow: #261c40; --shadow-soft: rgba(38,28,64,.18);
+  --ok: #1e7d4f; --ok-bg: #daf2df; --bad: #b83a37; --bad-bg: #ffe1da; --warn: #86590a; --warn-bg: #ffefc2; --info: #4a39a8; --info-bg: #e7e1ff;
+  --hero-grad: linear-gradient(135deg, #ffe84f 0%, #b6d92c 38%, #6b3fd4 100%);
+  --highlight: #ffe84f; --star: #d99300; --dot-pattern: rgba(38,28,64,.07);
+}
+
+/* ========== 字体：思源黑体 / 思源宋体 / 站酷快乐体 / 瘦金体 ========== */
+html[data-font="sans"] { --font-base: 'Noto Sans SC Variable', 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif; --font-display: 'Noto Sans SC Variable', 'Microsoft YaHei', sans-serif; --font-weight-display: 900; --font-tracking: 0; }
+html[data-font="serif"] { --font-base: 'Noto Serif SC Variable', 'Noto Serif SC', 'Songti SC', 'SimSun', serif; --font-display: 'Noto Serif SC Variable', 'SimSun', serif; --font-weight-display: 800; --font-tracking: .01em; }
+html[data-font="kuai"] { --font-base: 'ZCOOL KuaiLe', 'Noto Sans SC Variable', 'Microsoft YaHei', sans-serif; --font-display: 'ZCOOL KuaiLe', 'Noto Sans SC Variable', sans-serif; --font-weight-display: 400; --font-tracking: .02em; }
+html[data-font="qi"] { --font-base: 'QIJIC', 'Noto Serif SC Variable', 'SimSun', serif; --font-display: 'QIJIC', 'Noto Serif SC Variable', serif; --font-weight-display: 400; --font-tracking: .03em; }
